@@ -31,6 +31,10 @@ above the title. Each has two views:
   player arrived (drafted, signed, traded for). NFL roles: starter, spot starter, backup,
   dead cap. NBA roles: starter, rotation, bench, didn't play, dead money after a waiver;
   NBA deal types: rookie, max-level, veteran, near-minimum.
+- **Salary cap timeline (NBA page, both views):** the cap each season beside the highest
+  and median salary, its big moves (a rise of 10% or more, a fall or a flat year) with what
+  drove them and the biggest deals that started that season. Each player's salary chart
+  shades the same seasons, so a pay jump can be read against the cap jump behind it.
 
 It is a static site: plain HTML, CSS and JavaScript in `site/` (no build tools), with d3
 vendored in `site/vendor/`. `site/js/runtime.js` loads a page's JSON and redraws its views
@@ -130,7 +134,8 @@ python3 nba/refresh_current_season.py   # ~35 min; then commit data/ and push
 It re-downloads this season's league pages, every team's payroll page and the page of
 everyone who has played this season, then this season's game logs, and rebuilds
 `data/dashboard/nba/`. The salary cap comes from Basketball-Reference's cap history, so a new
-season needs no edits. `data/bbref_html/` and `data/sdv_cache/` are not committed.
+season needs no edits. The notes on what drove a big cap move are `CAP_NOTES` in
+`nba/build_dashboard_data.py`; add one when a new CBA or media deal moves the cap. `data/bbref_html/` and `data/sdv_cache/` are not committed.
 
 ## Coverage and caveats
 
@@ -165,6 +170,9 @@ season needs no edits. `data/bbref_html/` and `data/sdv_cache/` are not committe
   second-round or undrafted player's first contract) are rookie deals; after that, 22% of the
   cap or more is max-level pay and 2.4% or less is near-minimum pay.
 - Seasons with no salary on record (some 10-day contracts) are left out of the money rankings.
+- The cap timeline has the cap only: Basketball-Reference has no history of the luxury tax
+  line or the aprons. Its highest and median salary count each player once a season and
+  leave dead money out.
 
 `research/` holds one-off analyses, such as how fourth-quarter comebacks and
 game-winning drives are detected.

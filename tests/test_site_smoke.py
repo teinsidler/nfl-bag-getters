@@ -134,6 +134,19 @@ def test_nba_players_view(nba_page):
     assert page.outside == [], f"requests outside the site: {page.outside}"
 
 
+def test_nba_cap_timeline(nba_page):
+    page = nba_page
+    assert page.locator('[data-draw="capchart"] svg > g').nth(3).locator("rect").count() >= 27, "one cap bar a season"
+    assert page.locator('[data-draw="cap-table"] tr').count() >= 27
+    moves = page.locator('[data-draw="cap-moves"]').inner_text()
+    assert "2016-17" in moves and "+34.5%" in moves, "the 2016 cap spike is listed"
+    chart = page.locator('[data-draw="capchart"]')
+    chart.scroll_into_view_if_needed()
+    chart.locator("svg > g").last.locator("rect").nth(17).hover()
+    assert "2016-17" in chart.locator(".bg-tip").inner_text()
+    assert_clean(page)
+
+
 def test_nba_player_page(nba_page):
     page = nba_page
     page.locator('[data-draw="board"] tr').first.click()

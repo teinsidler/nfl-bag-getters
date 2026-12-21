@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 SRC, DATA, OUT = ROOT / "site", ROOT / "data" / "dashboard", ROOT / "_site"
 DATASETS = ["meta", "seasons", "dead_money", "contracts", "players", "team_seasons", "game_log"]
-NBA_DATASETS = ["meta", "seasons", "contracts", "players", "team_seasons", "game_log"]
+NBA_DATASETS = ["meta", "cap_history", "seasons", "contracts", "players", "team_seasons", "game_log"]
 PAGES = ["index.html", "nba.html"]
 
 

@@ -359,3 +359,14 @@
 .bg-sport a[aria-current="page"] { background-color: var(--seg-thumb); background-image: var(--glass-gloss); color: var(--seg-thumb-fg); box-shadow: var(--seg-thumb-shadow); }
 .bg-sport a:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .bg-sport a { transition: none; } }
+/* salary cap timeline (NBA page): big moves list, every-season table, tooltip note */
+.bg-h3 { margin: 0 0 var(--cds-gap-xs); font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); }
+.bg-capmoves li { align-items: baseline; }
+.bg-capmoves .bg-sub { max-width: 90ch; }
+.bg-capmove { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+.bg-capmove.down { color: var(--color-fg-muted); }
+.bg-tip .bg-tip-note { margin-top: 4px; color: var(--color-fg-muted); }
+.bg-table tr.bg-faded td { opacity: .45; }
+details.bg-more > summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-bottom: var(--cds-gap-sm); }
+.bg-mini .bg-capmark { fill: var(--color-fg-muted); opacity: .1; }
+.bg-mini .bg-capmark-lbl { fill: var(--color-fg-muted); font-size: 9px; }

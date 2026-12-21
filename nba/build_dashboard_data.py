@@ -3,7 +3,9 @@
 Run after parse_bbref.py and fetch_game_logs.py. Writes data/dashboard/nba/:
 
   meta.json          seasons, current cap, "data through" date
-  cap_factors.json   the cap by season and how much it has grown since (inflation factor)
+  cap_history.json   the cap by season: change from the season before, how much it has grown
+                     since (inflation factor), a note on its biggest moves, and the league's
+                     highest and median salary that season
   seasons.json       one row per player, season and team: salary that team paid (if any), the
                      player's regular-season and playoff production for that team, his role,
                      deal type and how he arrived. Column-packed to keep the file small.
@@ -47,6 +49,21 @@ ARRIVE = {"drafted": "homegrown", "rights_traded": "homegrown", "traded": "trade
           "two_way": "signed", "claimed": "signed", "converted": "signed", "extension": "signed"}
 SIGNINGS = {"signed", "extension", "ten_day", "two_way", "claimed", "converted"}
 
+# What was behind the cap's biggest moves, shown beside the cap timeline. Keep each to league
+# history that is on record; leave a season out rather than guess at a cause.
+CAP_NOTES = {
+    1999: "First full season under the 1999 CBA, which ended the 1998-99 lockout and set maximum salaries for the first time.",
+    2005: "First season of the 2005 CBA.",
+    2009: "League revenue dipped in the recession, and the cap fell.",
+    2011: "The lockout cut the season to 66 games. The new CBA kept the cap where it was.",
+    2016: "New national TV deals with ESPN and Turner, about $24 billion over nine years, began. "
+          "The players' union turned down the league's plan to phase the jump in.",
+    2017: "First season of the 2017 CBA, which added the \"supermax\" extension for stars who stay with their team.",
+    2020: "COVID-19 cut league revenue: the season started in late December and the cap stayed flat.",
+    2023: "First season of the 2023 CBA, which added a second, stricter tax apron and limits the cap's growth to 10% a season.",
+    2025: "New 11-year national media deals with Disney, NBC and Amazon began. The cap rose the 10% the CBA allows.",
+}
+
 
 def clean(v):
     if v is None:
@@ -86,6 +103,31 @@ SEASON_DATES = {2011: ((12, 25), (4, 26)), 2019: ((10, 22), (8, 14)), 2020: ((12
 def season_span(s: int) -> tuple[dt.date, dt.date]:
     a, b = SEASON_DATES.get(s, ((10, 24), (4, 13)))
     return dt.date(s, *a), dt.date(s + 1, *b)
+
+
+def cap_history(cap: dict, factor: dict, seasons: pd.DataFrame, name: dict, cur: int) -> list[dict]:
+    """The cap by season, its change, and what the league paid players that season.
+
+    League pay counts each player once per season (summed across teams), dead money left out;
+    league_pay adds dead money back in. Seasons before FIRST_SEASON carry the cap alone.
+    """
+    live = seasons[(seasons.role != "dead") & (seasons.salary.fillna(0) > 0)].groupby(["season", "pid"]).salary.sum()
+    dead = seasons[seasons.role == "dead"].groupby("season").salary.sum()
+    out = []
+    for s in sorted(cap):
+        prev = cap.get(s - 1)
+        row = {"season": s, "cap": int(cap[s]), "change": int(cap[s] - prev) if prev else None,
+               "change_pct": round(100 * (cap[s] / prev - 1), 2) if prev else None,
+               "inflation_factor": round(factor[s], 4), "note": CAP_NOTES.get(s),
+               "paid": None, "median": None, "top_pid": None, "top_player": None, "top_salary": None, "max_n": None, "league_pay": None}
+        if FIRST_SEASON <= s <= cur and s in live.index.get_level_values(0):
+            pay = live.loc[s]
+            top = pay.idxmax()
+            row.update(paid=int(len(pay)), median=round(float(pay.median())), top_pid=top, top_player=name.get(top),
+                       top_salary=round(float(pay.max())), max_n=int((pay >= MAX_SHARE / 100 * cap[s]).sum()),
+                       league_pay=round(float(pay.sum() + dead.get(s, 0))))
+        out.append(row)
+    return out
 
 
 def main() -> None:
@@ -507,7 +549,7 @@ def main() -> None:
     print(f"Season rows: {len(seasons):,} ({seasons.paid.sum():,} in paid seasons); roles {seasons.role.value_counts().to_dict()}")
     print(f"Deal types: {seasons[seasons.paid == 1].cls.value_counts().to_dict()}; arrivals {seasons.arrival.value_counts().to_dict()}")
     write("meta", [meta])
-    write("cap_factors", [{"season": s, "cap": c, "inflation_factor": round(factor[s], 4)} for s, c in sorted(cap.items())])
+    write("cap_history", cap_history(cap, factor, seasons, name, cur), note="Cap from Basketball-Reference's salary cap history; notes from CAP_NOTES in this script.")
     write("seasons", seasons.to_dict("records"), packed=True)
     write("contracts", contracts, packed=True)
     write("players", prow, packed=True)

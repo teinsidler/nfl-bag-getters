@@ -89,12 +89,13 @@
       (rank >= 0 ? `, ranking ${rank + 1} of ${rows.length} for bag getting.` : ' (not ranked: below the minutes minimum or outside the filters).');
   });
 
-  function seasonChart(el, made, valueOf, fmt, colorOf, label) {
+  // capMarks: shade the seasons where the salary cap rose 10%+, fell or stayed flat, labelled with the change
+  function seasonChart(el, made, valueOf, fmt, colorOf, label, capMarks) {
     const { svg, tip } = made;
     svg.selectAll('*').remove();
     const rows = bySeason();
     if (!rows || !rows.length) { svg.attr('height', 30); return; }
-    const W = el.clientWidth || 600, H = 180, m = { top: 8, right: 8, bottom: 22, left: 52 };
+    const W = el.clientWidth || 600, H = capMarks ? 192 : 180, m = { top: capMarks ? 20 : 8, right: 8, bottom: 22, left: 52 };
     svg.attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('height', null).attr('aria-label', label);
     const x = d3.scaleBand().domain(rows.map((r) => r.season)).range([m.left, W - m.right]).padding(0.2);
     const vals = rows.map(valueOf).filter((v) => v != null);
@@ -105,6 +106,14 @@
     svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(fmt));
     const every = Math.ceil(rows.length / Math.max(1, Math.floor((W - m.left) / 42)));
     svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${y(0)})`).call(d3.axisBottom(x).tickValues(rows.map((r) => r.season).filter((v, i) => i % every === 0)).tickFormat((v) => "'" + String((+v + 1) % 100).padStart(2, '0')));
+    if (capMarks) {
+      const marks = rows.filter((r) => BG.isCapMove(BG.capRow(r.season)));
+      const g = svg.append('g');
+      g.selectAll('rect').data(marks).join('rect').attr('class', 'bg-capmark').attr('x', (r) => x(r.season) - x.step() * x.paddingInner() / 2).attr('width', x.step())
+        .attr('y', m.top - 14).attr('height', H - m.bottom - m.top + 14);
+      if (x.step() >= 24) g.selectAll('text').data(marks).join('text').attr('class', 'bg-capmark-lbl').attr('x', (r) => x(r.season) + x.bandwidth() / 2).attr('y', m.top - 4)
+        .attr('text-anchor', 'middle').text((r) => BG.capChange(BG.capRow(r.season), 0));
+    }
     const bw = Math.min(x.bandwidth(), 36);
     svg.append('g').selectAll('rect').data(rows.filter((r) => valueOf(r) != null)).join('rect')
       .attr('x', (r) => x(r.season) + (x.bandwidth() - bw) / 2).attr('width', bw)
@@ -115,6 +124,7 @@
         tip.append('b').text(BG.season(r.season) + ' · ' + r.teams.join(', '));
         tip.append('div').text(r.paid ? 'Salary ' + BG.money(r.salary) + ' (' + BG.pct(r.cap_pct) + ' of the cap) · ' + BG.DEAL_LABEL[r.cls] : 'No salary on record');
         if (r.dead) tip.append('div').text('Dead money ' + BG.money(r.dead) + ' (paid after a waiver)');
+        if (capMarks) { const c = BG.capRow(r.season); if (c) tip.append('div').text(BG.capLine(c)); }
         tip.append('div').text(r.g ? BG.num(r.g) + ' games · ' + per(r.pts, r.g) + ' pts · ' + per(r.trb, r.g) + ' reb · ' + per(r.ast, r.g) + ' ast' : 'No games');
         tip.append('div').text(BG.num(r.ws, 1) + ' WS · ' + BG.num(r.vorp, 1) + ' VORP' + (r.po_g ? ' · playoffs ' + r.po_g + ' G, ' + BG.num(r.po_ws, 1) + ' WS' : '') + (r.title ? ' · won the title' : r.finals ? ' · reached the Finals' : ''));
         BG.tipAt(tip, el, event);
@@ -125,9 +135,9 @@
 
   dash.draw('pl-money-note', (el) => {
     const M = (dash.data('meta').data || [])[0];
-    el.textContent = 'Salary each season, colored by deal: sage a rookie deal, amber max-level pay (' + (M ? M.max_share : 22) + '%+ of the cap), slate a veteran deal, violet near-minimum pay. Seasons your filters leave out are faded.';
+    el.textContent = 'Salary each season, colored by deal: sage a rookie deal, amber max-level pay (' + (M ? M.max_share : 22) + '%+ of the cap), slate a veteran deal, violet near-minimum pay. Shaded seasons are ones where the salary cap rose 10% or more, fell or stayed flat; the label gives the change. Seasons your filters leave out are faded.';
   });
-  dash.draw('pl-money', { mount: mountChart, update: (el, made) => seasonChart(el, made, (r) => r.paid ? r.salary : null, (v) => BG.money(v).replace('.00', ''), dealColor, 'Salary by season') });
+  dash.draw('pl-money', { mount: mountChart, update: (el, made) => seasonChart(el, made, (r) => r.paid ? r.salary : null, (v) => BG.money(v).replace('.00', ''), dealColor, 'Salary by season', true) });
   dash.draw('pl-perf-title', (el) => { const p = P(); el.textContent = PERF[p.perf].label + ' by season' + (p.part === 'reg' ? '' : ' (' + BG.PART[p.part] + ')'); });
   dash.draw('pl-perf', { mount: mountChart, update: (el, made) => {
     const p = P(), v = (r) => BG.perfOf(r, p.perf, p.part);
