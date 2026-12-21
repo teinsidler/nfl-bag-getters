@@ -237,6 +237,12 @@ def parse_player(pid: str, soup):
             row.update({k: num(a.get(k)) for k in ADV_KEYS})
             row["awards"] = ",".join(awards) if part == "reg" else ""
             stats.append(row)
+    # a few salary rows have an empty team cell (Ray McCallum's 2013-14): use the one team he played for that season
+    for x in salaries:
+        if not x["code"]:
+            played = {r["code"] for r in stats if r["season"] == x["season"] and r["part"] == "reg"}
+            if len(played) == 1:
+                x["code"] = played.pop()
     return info, salaries, stats, parse_transactions(soup, pid)
 
 

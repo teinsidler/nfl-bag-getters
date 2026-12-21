@@ -177,7 +177,11 @@ season needs no edits. The notes on what drove a big cap move are `CAP_NOTES` in
 - Deal types are set per season: a first-round pick's four rookie-scale seasons (or a
   second-round or undrafted player's first contract) are rookie deals; after that, 22% of the
   cap or more is max-level pay and 2.4% or less is near-minimum pay.
-- Seasons with no salary on record (some 10-day contracts) are left out of the money rankings.
+- Seasons with no salary on record are left out of the money rankings. Most seasons miss 5 to
+  25 players who played (10-day contracts and other short stints); from 2017-18 on it is 40 to
+  85, mostly two-way contracts, whose pay Basketball-Reference doesn't list. 2013-14 is the
+  outlier: it misses 84 players, mostly minimum and non-guaranteed deals, so that season's
+  median salary reads high.
 - The cap timeline has the cap only: Basketball-Reference has no history of the luxury tax
   line or the aprons. Its highest and median salary count each player once a season and
   leave dead money out.
