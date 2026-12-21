@@ -110,6 +110,18 @@ def test_teams_view(page):
     assert_clean(page)
 
 
+def test_cap_timeline(page):
+    assert page.locator('[data-draw="capchart"] svg > g').nth(3).locator("rect").count() >= 26, "a cap bar a season, none in 2010"
+    moves = page.locator('[data-draw="cap-moves"]').inner_text()
+    assert "2010" in moves and "No salary cap" in moves, "the uncapped year is listed"
+    assert "2021" in moves and "−7.9%" in moves, "the COVID-19 drop is listed"
+    chart = page.locator('[data-draw="capchart"]')
+    chart.scroll_into_view_if_needed()
+    chart.locator("svg > g").last.locator("rect").nth(25).hover()
+    assert "2024" in chart.locator(".bg-tip").inner_text()
+    assert_clean(page)
+
+
 @pytest.mark.parametrize("path", ["", "nba.html"])
 def test_phone_width(base_url, browser, path):
     pg = browser.new_page(viewport={"width": 375, "height": 812})

@@ -4,7 +4,7 @@
 // default params and data folder; the NFL page uses the built-in values below.
 (function () {
   const CFG = window.DASH_CONFIG || {};
-  const DATASETS = CFG.datasets || ['meta', 'seasons', 'dead_money', 'contracts', 'players', 'team_seasons', 'game_log'];
+  const DATASETS = CFG.datasets || ['meta', 'cap_history', 'seasons', 'dead_money', 'contracts', 'players', 'team_seasons', 'game_log'];
   const DEFAULTS = CFG.defaults || { mode: 'all', money: 'cash', perf: 'total_tds', from: null, to: null, minatt: 500, sort: 'most', qb: '',
     csort: 'inflated_apy', view: 'qbs', part: 'reg', team: '', color: 'role', posort: 'po_wins', minstart: 0, sb: 'any' };
   const DATA_DIR = CFG.dataDir || 'data/';

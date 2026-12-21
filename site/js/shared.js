@@ -71,6 +71,11 @@
   };
 
   // SVG name link: underlined name tspan + muted chevron tspan (text only, no markup)
+  // place a chart tooltip beside the pointer, kept inside the chart
+  BG.tipAt = (tip, el, event) => {
+    const [mx, my] = d3.pointer(event, el), tw = tip.node().offsetWidth, th = tip.node().offsetHeight;
+    tip.style('left', Math.max(4, Math.min(el.clientWidth - tw - 4, mx + 12)) + 'px').style('top', Math.max(4, my - th - 10) + 'px');
+  };
   BG.svgName = (t, name) => { t.text(null); t.append('tspan').attr('class', 'bg-nm').text(name); t.append('tspan').attr('class', 'bg-chev').text(' ›'); return t; };
   BG.span = (text, source, field, where, cls) => {
     const s = document.createElement('span');

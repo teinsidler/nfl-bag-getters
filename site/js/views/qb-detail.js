@@ -65,13 +65,14 @@
       (rank >= 0 ? `, ranking ${rank + 1} of ${rows.length} for bag getting.` : ' (not ranked: below the attempts minimum).');
   });
 
-  function seasonChart(el, made, valueOf, fmt, colorOf, label) {
+  // capMarks: shade the seasons where the salary cap rose 10%+, fell, stayed flat or wasn't there, labelled with the change
+  function seasonChart(el, made, valueOf, fmt, colorOf, label, capMarks) {
     const { svg, tip } = made;
     svg.selectAll('*').remove();
     const rows = mine('seasons');
     if (!rows || !rows.length) { svg.attr('height', 30); return; }
     rows.sort((a, b) => a.year - b.year);
-    const W = el.clientWidth || 600, H = 180, m = { top: 8, right: 8, bottom: 22, left: 52 };
+    const W = el.clientWidth || 600, H = capMarks ? 192 : 180, m = { top: capMarks ? 20 : 8, right: 8, bottom: 22, left: 52 };
     svg.attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('height', null).attr('aria-label', label);
     const x = d3.scaleBand().domain(rows.map((r) => r.year)).range([m.left, W - m.right]).padding(0.2);
     const vals = rows.map(valueOf).filter((v) => v != null);
@@ -82,6 +83,14 @@
     svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(fmt));
     const every = Math.ceil(rows.length / Math.max(1, Math.floor((W - m.left) / 42)));
     svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${y(0)})`).call(d3.axisBottom(x).tickValues(rows.map((r) => r.year).filter((yv, i) => i % every === 0)).tickFormat((v) => "'" + String(v).slice(2)));
+    if (capMarks) {
+      const marks = [...new Set(rows.map((r) => r.year))].filter((yr) => BG.isCapMove(BG.capRow(yr)));
+      const g = svg.append('g');
+      g.selectAll('rect').data(marks).join('rect').attr('class', 'bg-capmark').attr('x', (yr) => x(yr) - x.step() * x.paddingInner() / 2).attr('width', x.step())
+        .attr('y', m.top - 14).attr('height', H - m.bottom - m.top + 14);
+      if (x.step() >= 24) g.selectAll('text').data(marks).join('text').attr('class', 'bg-capmark-lbl').attr('x', (yr) => x(yr) + x.bandwidth() / 2).attr('y', m.top - 4)
+        .attr('text-anchor', 'middle').text((yr) => BG.capChange(BG.capRow(yr), 0));
+    }
     svg.append('g').selectAll('rect').data(rows.filter((r) => valueOf(r) != null)).join('rect')
       .attr('x', (r) => x(r.year) + (x.bandwidth() - Math.min(x.bandwidth(), 36)) / 2).attr('width', Math.min(x.bandwidth(), 36))
       .attr('y', (r) => y(Math.max(0, valueOf(r)))).attr('height', (r) => Math.max(1, Math.abs(y(valueOf(r)) - y(0))))
@@ -91,6 +100,7 @@
         tip.append('b').text(r.year + ' · ' + r.team);
         tip.append('div').text('Cash ' + BG.money(r.cash_paid) + ' · cap hit ' + BG.money(r.cap_number) + (r.cap_pct != null ? ' (' + BG.pct(r.cap_pct) + ')' : ''));
         tip.append('div').text('Deal: ' + (r.contract_type || 'unknown') + (r.contract_class === 'rookie' ? ' (rookie)' : ''));
+        if (capMarks) { const c = BG.capRow(r.year); if (c) tip.append('div').text(BG.capLine(c)); }
         if (r.stats_known) {
           tip.append('div').text(BG.num(r.games) + ' games · ' + BG.num(r.total_tds) + ' TD · ' + BG.num(r.passing_yards) + ' yds · ' + BG.num(r.total_epa, 1) + ' EPA');
           tip.append('div').text((r.starts ? BG.wl(r.wins, r.losses, r.ties) + ' as starter' : 'No starts') + (r.po_starts ? ' · playoffs ' + BG.wl(r.po_wins, r.po_losses) : '') + ' · WPA ' + BG.num(r.wpa, 2) + ' · ' + BG.num(r.turnovers) + ' TO');
@@ -104,7 +114,7 @@
   const mountChart = (el) => ({ svg: d3.select(el).append('svg').attr('role', 'img'), tip: d3.select(el).append('div').attr('class', 'bg-tip').attr('hidden', true) });
   const dealColor = (r) => r.contract_class === 'rookie' ? 'var(--dd-rookie)' : r.contract_class === 'unknown' ? 'var(--dd-nodeal)' : 'var(--dd-veteran)';
 
-  dash.draw('qb-money', { mount: mountChart, update: (el, made) => seasonChart(el, made, (r) => r.cash_paid, (v) => BG.money(v).replace('.00', ''), dealColor, 'Cash paid by season') });
+  dash.draw('qb-money', { mount: mountChart, update: (el, made) => seasonChart(el, made, (r) => r.cash_paid, (v) => BG.money(v).replace('.00', ''), dealColor, 'Cash paid by season', true) });
   dash.draw('qb-perf-title', (el) => { const p = P(); el.textContent = BG.PERF[p.perf].label + ' by season' + (BG.PERF[p.perf].part ? ' (' + BG.PART[p.part] + ')' : ''); });
   dash.draw('qb-perf', { mount: mountChart, update: (el, made) => {
     const k = P().perf;

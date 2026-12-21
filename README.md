@@ -31,10 +31,12 @@ above the title. Each has two views:
   player arrived (drafted, signed, traded for). NFL roles: starter, spot starter, backup,
   dead cap. NBA roles: starter, rotation, bench, didn't play, dead money after a waiver;
   NBA deal types: rookie, max-level, veteran, near-minimum.
-- **Salary cap timeline (NBA page, both views):** the cap each season beside the highest
-  and median salary, its big moves (a rise of 10% or more, a fall or a flat year) with what
-  drove them and the biggest deals that started that season. Each player's salary chart
-  shades the same seasons, so a pay jump can be read against the cap jump behind it.
+- **Salary cap timeline (both pages, both views):** the cap each season beside the most any
+  player was paid (and, for the NBA, the median salary), its big moves (a rise of 10% or more,
+  a fall, a flat year, or no cap at all, as in the NFL's 2010) with what drove them and the
+  biggest deals that started that season. Each player's salary chart shades the same seasons,
+  so a pay jump can be read against the cap jump behind it. `site/js/cap.js` draws it for both
+  pages; each page's `core.js` sets `BG.CAP` (season labels, which deals count as new).
 
 It is a static site: plain HTML, CSS and JavaScript in `site/` (no build tools), with d3
 vendored in `site/vendor/`. `site/js/runtime.js` loads a page's JSON and redraws its views
@@ -104,7 +106,10 @@ contracts. The site header shows the last game in the data and the refresh date.
 Downloads are cached under `data/nflverse_cache/` and `data/otc_profiles_html/`, which
 are not committed.
 
-Each March, update `LEAGUE_CAP` in `build_dashboard_data.py` to the new league cap.
+Each March, update `LEAGUE_CAP` in `build_dashboard_data.py` to the new league cap. The cap
+timeline (`cap_history.json`) scales it back through Over The Cap's inflation factors, which
+reproduces the published caps; the notes on what drove a big move are `CAP_NOTES` in the same
+script.
 
 ## Data pipeline (NBA)
 
@@ -150,6 +155,9 @@ season needs no edits. The notes on what drove a big cap move are `CAP_NOTES` in
   slightly from Pro-Football-Reference.
 - Contract figures are Over The Cap's. Cash paid includes signing bonuses in the year paid;
   cap numbers prorate them.
+- The cap timeline's "most paid to a QB" is the most cash any quarterback in this data was
+  paid. Before about 2012 the data holds only quarterbacks whose careers reached Over The
+  Cap's records, so a few earlier top earners may be missing.
 
 ### NBA
 

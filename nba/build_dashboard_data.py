@@ -108,24 +108,22 @@ def season_span(s: int) -> tuple[dt.date, dt.date]:
 def cap_history(cap: dict, factor: dict, seasons: pd.DataFrame, name: dict, cur: int) -> list[dict]:
     """The cap by season, its change, and what the league paid players that season.
 
-    League pay counts each player once per season (summed across teams), dead money left out;
-    league_pay adds dead money back in. Seasons before FIRST_SEASON carry the cap alone.
+    Pay counts each player once per season (summed across teams), dead money left out.
+    Seasons before FIRST_SEASON carry the cap alone. prev is the season the change compares with.
     """
     live = seasons[(seasons.role != "dead") & (seasons.salary.fillna(0) > 0)].groupby(["season", "pid"]).salary.sum()
-    dead = seasons[seasons.role == "dead"].groupby("season").salary.sum()
     out = []
     for s in sorted(cap):
         prev = cap.get(s - 1)
-        row = {"season": s, "cap": int(cap[s]), "change": int(cap[s] - prev) if prev else None,
+        row = {"season": s, "cap": int(cap[s]), "prev": s - 1 if prev else None, "change": int(cap[s] - prev) if prev else None,
                "change_pct": round(100 * (cap[s] / prev - 1), 2) if prev else None,
                "inflation_factor": round(factor[s], 4), "note": CAP_NOTES.get(s),
-               "paid": None, "median": None, "top_pid": None, "top_player": None, "top_salary": None, "max_n": None, "league_pay": None}
+               "paid": None, "median": None, "top_pid": None, "top_player": None, "top_salary": None, "max_n": None}
         if FIRST_SEASON <= s <= cur and s in live.index.get_level_values(0):
             pay = live.loc[s]
             top = pay.idxmax()
             row.update(paid=int(len(pay)), median=round(float(pay.median())), top_pid=top, top_player=name.get(top),
-                       top_salary=round(float(pay.max())), max_n=int((pay >= MAX_SHARE / 100 * cap[s]).sum()),
-                       league_pay=round(float(pay.sum() + dead.get(s, 0))))
+                       top_salary=round(float(pay.max())), max_n=int((pay >= MAX_SHARE / 100 * cap[s]).sum()))
         out.append(row)
     return out
 

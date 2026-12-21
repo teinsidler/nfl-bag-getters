@@ -145,6 +145,14 @@
     const g = dash.data('league');
     return g.status === 'ok' && g.data && g.data[0] ? g.data[0] : null;
   };
+  // the salary cap timeline (js/cap.js)
+  BG.CAP = {
+    label: (y) => String(y), tick: (v) => "'" + String(v % 100).padStart(2, '0'),
+    intro: 'The salary cap each season (bars), beside the most cash any quarterback was paid (line).',
+    topLabel: 'Most paid to a QB', topWord: 'the most paid to a QB', median: false, maxShare: () => null,
+    first: (c) => c.year_signed, pid: (c) => c.player_url, newDeal: (c) => c.contract_class !== 'rookie',
+    dealsWord: 'Biggest deals signed that year'
+  };
   BG.where = (url) => 'player_url=' + encodeURIComponent(url).replace(/%2F/g, '/').replace(/%3A/g, ':');
   // team now (latest roster week of the current season), for labels like "Falcons · 2024–2025 · now Vikings"
   let nowMap = null, nowSrc = null;

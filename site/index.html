@@ -13,6 +13,7 @@
 <script defer src="js/runtime.js"></script>
 <script defer src="js/shared.js"></script>
 <script defer src="js/views/core.js"></script>
+<script defer src="js/cap.js"></script>
 <script defer src="js/views/league.js"></script>
 <script defer src="js/views/qb-detail.js"></script>
 <script defer src="js/views/teams.js"></script>
@@ -129,7 +130,7 @@
     <p class="bg-sub" data-draw="qb-verdict">—</p>
     <div>
       <h2>Money by season</h2>
-      <p class="bg-sub">Cash paid each season. Slate blue is a veteran deal, sage a rookie deal, grey-violet a season with no contract on record. Seasons your filters leave out are faded.</p>
+      <p class="bg-sub">Cash paid each season. Slate blue is a veteran deal, sage a rookie deal, grey-violet a season with no contract on record. Shaded seasons are ones where the salary cap rose 10% or more, fell, stayed flat or wasn't there; the label gives the change. Seasons your filters leave out are faded.</p>
       <div class="bg-mini" data-draw="qb-money" data-source="seasons"></div>
     </div>
     <div>
@@ -350,6 +351,34 @@
     <div class="bg-card bg-chart" data-draw="team-bars" data-source="team_totals" style="min-height: 400px"></div>
   </section>
 
+  <section class="bg-section" id="cap">
+    <div>
+      <h2>The salary cap, season by season</h2>
+      <p class="bg-sub" data-draw="cap-note">—</p>
+    </div>
+    <div class="bg-legend" data-draw="cap-legend"></div>
+    <div class="bg-card bg-chart" data-draw="capchart" data-source="cap_history"></div>
+    <div class="bg-card">
+      <h3 class="bg-h3">Big moves: the cap rose 10% or more, fell, stayed flat or wasn't there</h3>
+      <ul class="bg-list bg-capmoves" data-draw="cap-moves" data-source="cap_history contracts"></ul>
+    </div>
+    <details class="bg-more">
+      <summary>Every season's cap</summary>
+      <div class="bg-card bg-tablewrap">
+        <table class="bg-table">
+          <thead><tr>
+            <th>Season</th>
+            <th class="num">Cap</th>
+            <th class="num">Change</th>
+            <th class="num">Most paid to a QB</th>
+            <th class="bg-hide-sm">Paid to</th>
+          </tr></thead>
+          <tbody data-draw="cap-table" data-source="cap_history"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
   <section class="bg-section bg-only-qbs" id="contracts">
     <div>
       <h2>Contracts by cost</h2>
@@ -388,6 +417,7 @@
       <li>Each season counts under the latest contract the quarterback signed on or before that season, other than practice-squad deals. Drafted and undrafted-free-agent deals are rookie deals. An extension therefore counts from the year it was signed, including any seasons left on the rookie deal.</li>
       <li>Cash paid is the season's cash from Over The Cap plus cash paid out as dead money after a release or trade. Cap cost is the season's cap hit plus dead cap charged to the team.</li>
       <li><span data-capyear>2026</span> cap dollars multiply each year's money by how much the salary cap has grown since then, using Over The Cap's own inflation factors.</li>
+      <li>The salary cap each season is the current cap scaled back by Over The Cap's inflation factors, which matches the published caps. 2010 had no cap, so 2011's change is measured from 2009. A big move is a season where the cap rose 10% or more, fell or stayed flat. The notes on what drove a move cover CBAs, the 2011 lockout, TV deals and COVID-19, and they are left off where the cause isn't clear. "Most paid to a QB" is the most cash any quarterback here was paid that season; before about 2012 the data holds only quarterbacks whose careers reached Over The Cap's records, so a few earlier top earners may be missing.</li>
       <li>Share of team cap adds up each season's cap hit as a percentage of the cap, so three seasons at 10% count as 30%.</li>
       <li class="bg-only-qbs">Production comes from nflverse and starts in 1999. A paid season with no stats counts as zero production. EPA (expected points added) adds passing and rushing EPA.</li>
       <li class="bg-only-qbs">Wins and losses are the quarterback's record as the starter. nflverse credits a game to the quarterback who took most of the snaps, so a starter pulled early in a rest game loses that start. Regular-season and playoff wins are counted separately; "Games counted" picks which one wins, WPA and turnovers use. Other production stats are regular season only.</li>

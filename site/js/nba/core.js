@@ -51,6 +51,16 @@
   BG.DEALS = [['rookie', 'Rookie deal'], ['max', 'Max-level pay'], ['veteran', 'Veteran deal'], ['minimum', 'Near-minimum pay'], ['unknown', 'No pay on record']];
   BG.DEAL_LABEL = Object.fromEntries(BG.DEALS);
   BG.DEAL_VAR = { rookie: '--dd-rookie', max: '--dd-tradedfor', veteran: '--dd-veteran', minimum: '--dd-nodeal', unknown: '--dd-unknown' };
+  // the salary cap timeline (js/cap.js): seasons as "2016-17", ticks by the year a season ends
+  const ROOKIE_DEALS = new Set(['Rookie scale', 'Two-way', 'Drafted (2nd round)']);
+  BG.CAP = {
+    label: BG.season, tick: (v) => "'" + String((+v + 1) % 100).padStart(2, '0'),
+    intro: 'The salary cap each season (bars), beside the most any player was paid and the median salary (lines).',
+    topLabel: 'Highest salary', topWord: 'the top salary', median: true,
+    maxShare: () => ((dash.data('meta').data || [])[0] || { max_share: 22 }).max_share,
+    first: (c) => c.first, pid: (c) => c.pid, newDeal: (c) => !ROOKIE_DEALS.has(c.contract_type),
+    dealsWord: 'Biggest deals starting that season'
+  };
 
   // player names and positions, from players.json
   let pmap = null, psrc = null;
@@ -189,10 +199,6 @@
     tr.className = 'bg-row'; tr.dataset.key = pid; tr.tabIndex = 0;
     tr.onclick = () => BG.open(pid);
     tr.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); BG.open(pid); } };
-  };
-  BG.tipAt = (tip, el, event) => {
-    const [mx, my] = d3.pointer(event, el), tw = tip.node().offsetWidth, th = tip.node().offsetHeight;
-    tip.style('left', Math.max(4, Math.min(el.clientWidth - tw - 4, mx + 12)) + 'px').style('top', Math.max(4, my - th - 10) + 'px');
   };
 
   // ---- controls ----
