@@ -1,0 +1,563 @@
+pid,player,nba_id,position,pos_group,born,college,draft_year,draft_round,draft_pick,draft_code,entry,debut,career_salary,all_star
+wembavi01,Victor Wembanyama,1641705,Center and Power Forward,C,2004-01-04,,2023,1,1,SAS,"2023 Draft, Round 1, #1 overall (Spurs)",2023-10-25,38306520,2
+doncilu01,Luka Dončić,1629029,Point Guard and Shooting Guard,G,1999-02-28,,2018,1,3,ATL,"2018 Draft, Round 1, #3 overall (Hawks)",2018-10-17,198660071,6
+gilgesh01,Shai Gilgeous-Alexander,1628983,Point Guard and Shooting Guard,G,1998-07-12,Kentucky,2018,1,11,CHA,"2018 Draft, Round 1, #11 overall (Bobcats)",2018-10-17,155458732,4
+bookede01,Devin Booker,1626164,Shooting Guard and Point Guard,G,1996-10-30,Kentucky,2015,1,13,PHO,"2015 Draft, Round 1, #13 overall (Suns)",2015-10-28,270586229,5
+tatumja01,Jayson Tatum,1628369,Small Forward and Power Forward,F,1998-03-03,Duke,2017,1,3,BOS,"2017 Draft, Round 1, #3 overall (Celtics)",2017-10-17,210103500,6
+antetgi01,Giannis Antetokounmpo,203507,"Power Forward, Small Forward, Point Guard, and Shooting Guard",F,1994-12-06,,2013,1,15,MIL,"2013 Draft, Round 1, #15 overall (Bucks)",2013-10-30,339006812,10
+brunsja01,Jalen Brunson,1628973,Point Guard and Shooting Guard,G,1996-08-31,Villanova,2018,2,33,DAL,"2018 Draft, Round 2, #33 overall (Mavericks)",2018-10-17,120096770,3
+mitchdo01,Donovan Mitchell,1628378,Shooting Guard and Point Guard,G,1996-09-07,Louisville,2017,1,13,DEN,"2017 Draft, Round 1, #13 overall (Nuggets)",2017-10-18,188547711,7
+flaggco01,Cooper Flagg,1642843,Small Forward,F,2006-12-21,Duke,2025,1,1,DAL,"2025 Draft, Round 1, #1 overall (Mavericks)",2025-10-22,13825920,0
+acuffda01,Darius Acuff Jr.,1643411,Point Guard,G,2006-11-16,Arkansas,2026,1,7,SAC,"2026 Draft, Round 1, #7 overall (Kings)",2026-10-21,,0
+maxeyty01,Tyrese Maxey,1630178,Point Guard and Shooting Guard,G,2000-11-04,Kentucky,2020,1,21,PHI,"2020 Draft, Round 1, #21 overall (76ers)",2020-12-23,85258320,2
+murraja01,Jamal Murray,1627750,Point Guard and Shooting Guard,G,1997-02-23,Kentucky,2016,1,7,DEN,"2016 Draft, Round 1, #7 overall (Nuggets)",2016-10-26,219157806,1
+randlju01,Julius Randle,203944,Power Forward and Center,F,1994-11-29,Kentucky,2014,1,7,LAL,"2014 Draft, Round 1, #7 overall (Lakers)",2014-10-28,194811960,3
+jokicni01,Nikola Jokić,203999,Center,C,1995-02-19,,2014,2,41,DEN,"2014 Draft, Round 2, #41 overall (Nuggets)",2015-10-28,302656708,8
+duranke01,Kevin Durant,201142,"Small Forward, Power Forward, and Shooting Guard",F,1988-09-29,Texas,2007,1,2,OKC,"2007 Draft, Round 1, #2 overall (Thunder)",2007-10-31,505042776,16
+willizi01,Zion Williamson,1629627,Power Forward,F,2000-07-06,Duke,2019,1,1,NOH,"2019 Draft, Round 1, #1 overall (Hornets)",2020-01-22,154448147,2
+davisan02,Anthony Davis,203076,Power Forward and Center,F,1993-03-11,Kentucky,2012,1,1,NOH,"2012 Draft, Round 1, #1 overall (Hornets)",2012-10-31,365647597,10
+avdijde01,Deni Avdija,1630166,Small Forward,F,2001-01-03,,2020,1,9,WAS,"2020 Draft, Round 1, #9 overall (Wizards)",2020-12-23,50341348,1
+siakapa01,Pascal Siakam,1627783,Power Forward,F,1994-04-02,New Mexico State,2016,1,27,TOR,"2016 Draft, Round 1, #27 overall (Raptors)",2016-10-26,231037569,4
+georgke01,Keyonte George,1641718,Point Guard and Shooting Guard,G,2003-11-08,Baylor,2023,1,16,UTA,"2023 Draft, Round 1, #16 overall (Jazz)",2023-10-25,12252960,0
+alexani01,Nickeil Alexander-Walker,1629638,Shooting Guard,G,1998-09-02,Virginia Tech,2019,1,17,NJN,"2019 Draft, Round 1, #17 overall (Nets)",2019-10-22,38510913,0
+sengual01,Alperen Şengün,1630578,Center,C,2002-07-25,,2021,1,16,OKC,"2021 Draft, Round 1, #16 overall (Thunder)",2021-10-20,49495928,2
+reaveau01,Austin Reaves,1630559,Shooting Guard,G,1998-05-29,,,,,,Undrafted,2021-10-22,41417862,0
+wagnefr01,Franz Wagner,1630532,Small Forward,F,2001-08-27,Michigan,2021,1,8,ORL,"2021 Draft, Round 1, #8 overall (Magic)",2021-10-20,61443682,0
+barnesc01,Scottie Barnes,1630567,"Power Forward, Shooting Guard, and Small Forward",F,2001-08-01,Florida State,2021,1,4,TOR,"2021 Draft, Round 1, #4 overall (Raptors)",2021-10-20,71726410,2
+adebaba01,Bam Adebayo,1628389,Center and Power Forward,C,1997-07-18,Kentucky,2017,1,14,MIA,"2017 Draft, Round 1, #14 overall (Heat)",2017-10-18,177016122,3
+townska01,Karl-Anthony Towns,1626157,Center and Power Forward,C,1995-11-15,Kentucky,2015,1,1,MIN,"2015 Draft, Round 1, #1 overall (Timberwolves)",2015-10-28,286321099,6
+herroty01,Tyler Herro,1629639,Shooting Guard,G,2000-01-20,Kentucky,2019,1,13,MIA,"2019 Draft, Round 1, #13 overall (Heat)",2019-10-23,104188836,1
+portemi01,Michael Porter Jr.,1629008,Small Forward,F,1998-06-29,Missouri,2018,1,14,DEN,"2018 Draft, Round 1, #14 overall (Nuggets)",2019-10-31,153586695,0
+dosunay01,Ayo Dosunmu,1630245,Shooting Guard,G,2000-01-17,Illinois,2021,2,38,CHI,"2021 Draft, Round 2, #38 overall (Bulls)",2021-10-20,23488776,0
+garlada01,Darius Garland,1629636,Point Guard and Shooting Guard,G,2000-01-26,Vanderbilt,2019,1,5,CLE,"2019 Draft, Round 1, #5 overall (Cavaliers)",2019-10-23,139260325,2
+lendeya01,Yaxel Lendeborg,1642865,Small Forward,F,2002-09-30,,2026,1,11,GSW,"2026 Draft, Round 1, #11 overall (Warriors)",2026-10-21,,0
+hardeja01,James Harden,201935,Point Guard and Shooting Guard,G,1989-08-26,Arizona State,2009,1,3,OKC,"2009 Draft, Round 1, #3 overall (Thunder)",2009-10-28,413777033,11
+castlst01,Stephon Castle,1642264,Shooting Guard and Point Guard,G,2004-11-01,UConn,2024,1,4,SAS,"2024 Draft, Round 1, #4 overall (Spurs)",2024-10-24,18665640,0
+cowarce01,Cedric Coward,1642907,Shooting Guard,G,2003-09-11,,2025,1,11,POR,"2025 Draft, Round 1, #11 overall (Trail Blazers)",2025-10-22,5715120,0
+youngtr01,Trae Young,1629027,Point Guard,G,1998-09-19,Oklahoma,2018,1,5,DAL,"2018 Draft, Round 1, #5 overall (Mavericks)",2018-10-17,193114471,4
+georgky01,Kyshawn George,1642273,Shooting Guard and Small Forward,G,2003-12-12,Miami (FL),2024,1,24,NYK,"2024 Draft, Round 1, #24 overall (Knicks)",2024-10-24,5792280,0
+mcdanja02,Jaden McDaniels,1630183,Power Forward and Small Forward,F,2000-09-29,Washington,2020,1,28,LAL,"2020 Draft, Round 1, #28 overall (Lakers)",2020-12-27,57501225,0
+banede01,Desmond Bane,1630217,Shooting Guard,G,1998-06-25,TCU,2020,1,30,BOS,"2020 Draft, Round 1, #30 overall (Celtics)",2020-12-23,80675843,0
+millebr02,Brandon Miller,1641706,Small Forward,F,2002-11-22,Alabama,2023,1,2,CHA,"2023 Draft, Round 1, #2 overall (Bobcats)",2023-10-25,34273800,0
+brookdi01,Dillon Brooks,1628415,Small Forward and Shooting Guard,F,1996-01-22,Oregon,2017,2,45,HOU,"2017 Draft, Round 2, #45 overall (Rockets)",2017-10-18,104819651,0
+thompam01,Amen Thompson,1641708,Small Forward and Point Guard,F,2003-01-30,,2023,1,4,HOU,"2023 Draft, Round 1, #4 overall (Rockets)",2023-10-25,27749880,0
+curryst01,Stephen Curry,201939,Point Guard,G,1988-03-14,Davidson,2009,1,7,GSW,"2009 Draft, Round 1, #7 overall (Warriors)",2009-10-28,473212714,12
+reidna01,Naz Reid,1629675,Center and Power Forward,C,1999-08-26,LSU,,,,,Undrafted,2019-12-08,54618149,0
+fearsje01,Jeremiah Fears,1642847,Point Guard,G,2006-10-14,Oklahoma,2025,1,7,NOH,"2025 Draft, Round 1, #7 overall (Hornets)",2025-10-22,7520040,0
+buzelma01,Matas Buzelis,1641824,Small Forward and Power Forward,F,2004-10-13,,2024,1,11,CHI,"2024 Draft, Round 1, #11 overall (Bulls)",2024-10-23,10651080,0
+smithja05,Jabari Smith Jr.,1631095,Power Forward,F,2003-05-13,Auburn,2022,1,3,HOU,"2022 Draft, Round 1, #3 overall (Rockets)",2022-10-19,40330432,0
+baileac01,Ace Bailey,1642846,Small Forward,F,2006-08-13,Rutgers University,2025,1,5,UTA,"2025 Draft, Round 1, #5 overall (Jazz)",2025-10-22,9069840,0
+georgpa01,Paul George,202331,"Small Forward, Power Forward, and Shooting Guard",F,1990-05-02,Fresno State,2010,1,10,IND,"2010 Draft, Round 1, #10 overall (Pacers)",2010-10-27,408736103,9
+harpedy01,Dylan Harper,1642844,Shooting Guard,G,2006-03-02,Rutgers University,2025,1,2,SAS,"2025 Draft, Round 1, #2 overall (Spurs)",2025-10-22,12370320,0
+podzibr01,Brandin Podziemski,1641764,Shooting Guard,G,2003-02-25,,2023,1,19,GSW,"2023 Draft, Round 1, #19 overall (Warriors)",2023-10-30,10560360,0
+mitchaj01,Ajay Mitchell,1642349,Shooting Guard,G,2002-06-25,UC Santa Barbara,2024,2,38,NYK,"2024 Draft, Round 2, #38 overall (Knicks)",2024-10-24,6000000,0
+quickim01,Immanuel Quickley,1630193,Point Guard and Shooting Guard,G,1999-06-17,Kentucky,2020,1,25,OKC,"2020 Draft, Round 1, #25 overall (Thunder)",2020-12-23,75803948,0
+jenkida01,Daniss Jenkins,1642450,Point Guard,G,2001-08-17,,,,,,Undrafted,2024-10-25,3809524,0
+mccaija01,Jared McCain,1642272,Shooting Guard and Point Guard,G,2004-02-20,Duke,2024,1,16,PHI,"2024 Draft, Round 1, #16 overall (76ers)",2024-10-23,8241720,0
+beysa01,Saddiq Bey,1630180,Small Forward,F,1999-04-09,Villanova,2020,1,19,NJN,"2020 Draft, Round 1, #19 overall (Nets)",2020-12-26,25589625,0
+bridgmi02,Miles Bridges,1628970,Power Forward and Small Forward,F,1998-03-21,Michigan State,2018,1,12,LAC,"2018 Draft, Round 1, #12 overall (Clippers)",2018-10-17,76413066,0
+embiijo01,Joel Embiid,203954,Center,C,1994-03-16,Kansas,2014,1,3,PHI,"2014 Draft, Round 1, #3 overall (76ers)",2016-10-26,321938890,7
+peterda02,Darryn Peterson,1643408,Shooting Guard,G,2007-01-17,Kansas,2026,1,2,UTA,"2026 Draft, Round 1, #2 overall (Jazz)",2026-10-21,,0
+dybanaj01,AJ Dybantsa,1643407,Small Forward,F,2007-01-29,BYU,2026,1,1,WAS,"2026 Draft, Round 1, #1 overall (Wizards)",2026-10-28,,0
+mitchda01,Davion Mitchell,1630558,Point Guard,G,1998-09-05,,2021,1,9,SAC,"2021 Draft, Round 1, #9 overall (Kings)",2021-10-20,32551517,0
+jeromty01,Ty Jerome,1629660,Shooting Guard and Point Guard,G,1997-07-08,Virginia,2019,1,24,PHI,"2019 Draft, Round 1, #24 overall (76ers)",2019-12-02,24910417,0
+spencca01,Cam Spencer,1642285,Point Guard and Shooting Guard,G,2000-04-06,,2024,2,53,DET,"2024 Draft, Round 2, #53 overall (Pistons)",2024-11-20,2537989,0
+johnsja05,Jalen Johnson,1630552,Small Forward and Power Forward,F,2001-12-18,Duke,2021,1,20,ATL,"2021 Draft, Round 1, #20 overall (Hawks)",2021-10-21,42888465,1
+okongon01,Onyeka Okongwu,1630168,Center,C,2000-12-11,USC,2020,1,6,ATL,"2020 Draft, Round 1, #6 overall (Hawks)",2021-01-15,55422143,0
+ballla01,LaMelo Ball,1630163,Point Guard,G,2001-08-22,,2020,1,3,CHA,"2020 Draft, Round 1, #3 overall (Bobcats)",2020-12-23,108702035,1
+kuminjo01,Jonathan Kuminga,1630228,Power Forward and Small Forward,F,2002-10-06,,2021,1,7,GSW,"2021 Draft, Round 1, #7 overall (Warriors)",2021-10-30,48654916,0
+lavinza01,Zach LaVine,203897,"Shooting Guard, Small Forward, and Point Guard",G,1995-03-10,UCLA,2014,1,13,MIN,"2014 Draft, Round 1, #13 overall (Timberwolves)",2014-10-30,256839617,2
+jamesle01,LeBron James,2544,"Small Forward, Power Forward, Point Guard, Center, and Shooting Guard",F,1984-12-30,,2003,1,1,CLE,"2003 Draft, Round 1, #1 overall (Cavaliers)",2003-10-29,583949926,22
+irvinky01,Kyrie Irving,202681,Point Guard and Shooting Guard,G,1992-03-23,Duke,2011,1,1,CLE,"2011 Draft, Round 1, #1 overall (Cavaliers)",2011-12-26,348342853,9
+thompkl01,Klay Thompson,202691,Shooting Guard and Small Forward,G,1990-02-08,Washington State,2011,1,11,GSW,"2011 Draft, Round 1, #11 overall (Warriors)",2011-12-25,301228053,5
+barrerj01,RJ Barrett,1629628,Shooting Guard and Small Forward,G,2000-06-14,Duke,2019,1,3,NYK,"2019 Draft, Round 1, #3 overall (Knicks)",2019-10-23,112980204,0
+lillada01,Damian Lillard,203081,Point Guard,G,1990-07-15,Weber State,2012,1,6,POR,"2012 Draft, Round 1, #6 overall (Trail Blazers)",2012-10-31,366619367,9
+camarto01,Toumani Camara,1641739,Power Forward,F,2000-05-08,,2023,2,52,PHO,"2023 Draft, Round 2, #52 overall (Suns)",2023-10-25,5233097,0
+huntede01,De'Andre Hunter,1629631,Small Forward,F,1997-12-02,Virginia,2019,1,4,LAL,"2019 Draft, Round 1, #4 overall (Lakers)",2019-10-24,97190927,0
+powelno01,Norman Powell,1626181,Shooting Guard and Small Forward,G,1993-05-25,UCLA,2015,2,46,MIL,"2015 Draft, Round 2, #46 overall (Bucks)",2015-11-01,123345746,1
+sabondo01,Domantas Sabonis,1627734,Center and Power Forward,C,1996-05-03,Gonzaga,2016,1,11,ORL,"2016 Draft, Round 1, #11 overall (Magic)",2016-10-26,181415555,3
+greenja05,Jalen Green,1630224,Shooting Guard,G,2002-02-09,,2021,1,2,HOU,"2021 Draft, Round 1, #2 overall (Rockets)",2021-10-20,74393067,0
+sensabr01,Brice Sensabaugh,1641729,Small Forward,F,2003-10-30,Ohio State,2023,1,28,UTA,"2023 Draft, Round 1, #28 overall (Jazz)",2023-10-25,7713840,0
+whitede01,Derrick White,1628401,Shooting Guard and Point Guard,G,1994-07-02,,2017,1,29,SAS,"2017 Draft, Round 1, #29 overall (Spurs)",2017-10-18,107136124,0
+cunnica01,Cade Cunningham,1630595,Point Guard and Shooting Guard,G,2001-09-25,Oklahoma State,2021,1,1,DET,"2021 Draft, Round 1, #1 overall (Pistons)",2021-10-30,91993189,2
+burribr01,Brayden Burries,1643415,Shooting Guard,G,2005-09-18,Arizona,2026,1,10,MIL,"2026 Draft, Round 1, #10 overall (Bucks)",2026-10-21,,0
+edgecvj01,VJ Edgecombe,1642845,Shooting Guard,G,2005-07-30,Baylor,2025,1,3,PHI,"2025 Draft, Round 1, #3 overall (76ers)",2025-10-22,11108880,0
+brownmi02,Mikel Brown Jr.,1643414,Point Guard,G,2006-04-03,Louisville,2026,1,6,NJN,"2026 Draft, Round 1, #6 overall (Nets)",2026-10-21,,0
+anunoog01,OG Anunoby,1628384,Small Forward and Power Forward,F,1997-07-17,Indiana,2017,1,23,TOR,"2017 Draft, Round 1, #23 overall (Raptors)",2017-10-19,138030302,0
+hylanbo01,Bones Hyland,1630538,Point Guard and Shooting Guard,G,2000-09-14,VCU,2021,1,26,DEN,"2021 Draft, Round 1, #26 overall (Nuggets)",2021-10-25,13059513,0
+pritcpa01,Payton Pritchard,1630202,Point Guard and Shooting Guard,G,1998-01-28,Oregon,2020,1,26,BOS,"2020 Draft, Round 1, #26 overall (Celtics)",2020-12-23,24378289,0
+wiggiaa01,Aaron Wiggins,1630598,Shooting Guard,G,1999-01-02,Maryland,2021,2,55,OKC,"2021 Draft, Round 2, #55 overall (Thunder)",2021-11-14,25016434,0
+whiteco01,Coby White,1629632,Point Guard and Shooting Guard,G,2000-02-16,UNC,2019,1,7,CHI,"2019 Draft, Round 1, #7 overall (Bulls)",2019-10-23,60131515,0
+dasiltr01,Tristan Da Silva,1641783,Small Forward,F,2001-05-15,Colorado,2024,1,18,ORL,"2024 Draft, Round 1, #18 overall (Magic)",2024-10-23,7437960,0
+jaqueja01,Jaime Jaquez Jr.,1631170,Small Forward,F,2001-02-18,UCLA,2023,1,18,MIA,"2023 Draft, Round 1, #18 overall (Heat)",2023-10-25,11058000,0
+lopezbr01,Brook Lopez,201572,Center,C,1988-04-01,Stanford,2008,1,10,NJN,"2008 Draft, Round 1, #10 overall (Nets)",2008-10-29,229836487,1
+collijo01,John Collins,1628381,Power Forward,F,1997-09-23,Wake Forest,2017,1,19,ATL,"2017 Draft, Round 1, #19 overall (Hawks)",2017-10-18,136059862,0
+jonestr01,Tre Jones,1630200,Point Guard,G,2000-01-08,Duke,2020,2,41,SAS,"2020 Draft, Round 2, #41 overall (Spurs)",2020-12-30,31198912,0
+brownja02,Jaylen Brown,1627759,Small Forward and Shooting Guard,F,1996-10-24,California,2016,1,3,BOS,"2016 Draft, Round 1, #3 overall (Celtics)",2016-10-26,232591618,5
+queende01,Derik Queen,1642852,Center,C,2004-12-27,Maryland,2025,1,13,ATL,"2025 Draft, Round 1, #13 overall (Hawks)",2025-10-22,5157960,0
+oubreke01,Kelly Oubre Jr.,1626162,Small Forward,F,1995-12-09,Kansas,2015,1,15,ATL,"2015 Draft, Round 1, #15 overall (Hawks)",2015-10-30,82213406,0
+rolliry01,Ryan Rollins,1631157,Point Guard,G,2002-07-03,Toledo,2022,2,44,ATL,"2022 Draft, Round 2, #44 overall (Hawks)",2022-10-18,7829532,0
+vassede01,Devin Vassell,1630170,Shooting Guard and Small Forward,G,2000-08-23,Florida State,2020,1,11,SAS,"2020 Draft, Round 1, #11 overall (Spurs)",2020-12-23,74941325,0
+murphtr02,Trey Murphy III,1630530,Small Forward,F,2000-06-18,,2021,1,17,MEM,"2021 Draft, Round 1, #17 overall (Grizzlies)",2021-10-20,39779414,0
+wareke01,Kel'el Ware,1642276,Center,C,2004-04-20,,2024,1,15,MIA,"2024 Draft, Round 1, #15 overall (Heat)",2024-10-23,8675160,0
+grimequ01,Quentin Grimes,1629656,Shooting Guard,G,2000-05-08,,2021,1,25,LAC,"2021 Draft, Round 1, #25 overall (Clippers)",2021-10-20,19869371,0
+kesslwa01,Walker Kessler,1631117,Center,C,2001-07-26,,2022,1,22,MEM,"2022 Draft, Round 1, #22 overall (Grizzlies)",2022-10-19,13372418,0
+hendesc01,Scoot Henderson,1630703,Point Guard,G,2004-02-03,,2023,1,3,POR,"2023 Draft, Round 1, #3 overall (Trail Blazers)",2023-10-25,30778080,0
+allenja01,Jarrett Allen,1628386,Center,C,1998-04-21,Texas,2017,1,22,NJN,"2017 Draft, Round 1, #22 overall (Nets)",2017-10-20,110034582,1
+allengr01,Grayson Allen,1628960,Shooting Guard,G,1995-10-08,Duke,2018,1,21,UTA,"2018 Draft, Round 1, #21 overall (Jazz)",2018-10-22,60876898,0
+nembhan01,Andrew Nembhard,1629614,Shooting Guard and Point Guard,G,2000-01-16,,2022,2,31,IND,"2022 Draft, Round 2, #31 overall (Pacers)",2022-10-21,24497715,0
+robindu01,Duncan Robinson,1629130,Small Forward and Shooting Guard,F,1994-04-22,,,,,,Undrafted,2018-10-24,89946879,0
+champju02,Julian Champagnie,1630577,Small Forward,F,2001-06-29,St. John's,,,,,Undrafted,2022-11-22,9000000,0
+walteja01,Ja'Kobe Walter,1642266,Shooting Guard,G,2004-09-04,Baylor,2024,1,19,TOR,"2024 Draft, Round 1, #19 overall (Raptors)",2024-11-01,7103160,0
+braunch01,Christian Braun,1631128,Shooting Guard,G,2001-04-17,Kansas,2022,1,21,DEN,"2022 Draft, Round 1, #21 overall (Nuggets)",2022-10-19,13769157,0
+kuzmaky01,Kyle Kuzma,1628398,Power Forward and Small Forward,F,1995-07-24,Utah,2017,1,27,NJN,"2017 Draft, Round 1, #27 overall (Nets)",2017-10-19,107085026,0
+nesmiaa01,Aaron Nesmith,1630174,Small Forward,F,1999-10-16,Vanderbilt,2020,1,14,BOS,"2020 Draft, Round 1, #14 overall (Celtics)",2020-12-25,38528217,0
+hachiru01,Rui Hachimura,1629060,Power Forward,F,1998-02-08,Gonzaga,2019,1,9,WAS,"2019 Draft, Round 1, #9 overall (Wizards)",2019-10-23,71341348,0
+holidjr01,Jrue Holiday,201950,Point Guard and Shooting Guard,G,1990-06-12,UCLA,2009,1,17,PHI,"2009 Draft, Round 1, #17 overall (76ers)",2009-10-30,315288576,2
+shamela01,Landry Shamet,1629013,Shooting Guard,G,1997-03-13,Wichita State,2018,1,26,PHI,"2018 Draft, Round 1, #26 overall (76ers)",2018-10-16,32947106,0
+bridgmi01,Mikal Bridges,1628969,Small Forward and Shooting Guard,F,1996-08-30,Villanova,2018,1,10,PHI,"2018 Draft, Round 1, #10 overall (76ers)",2018-10-17,107630685,0
+easonta01,Tari Eason,1631106,Power Forward,F,2001-05-10,,2022,1,17,HOU,"2022 Draft, Round 1, #17 overall (Rockets)",2022-10-19,16257246,0
+cartewe01,Wendell Carter Jr.,1628976,Center and Power Forward,C,1999-04-16,Duke,2018,1,7,CHI,"2018 Draft, Round 1, #7 overall (Bulls)",2018-10-18,72011467,0
+thompau01,Ausar Thompson,1641709,Small Forward,F,2003-01-30,,2023,1,5,DET,"2023 Draft, Round 1, #5 overall (Pistons)",2023-10-25,25128480,0
+clingdo01,Donovan Clingan,1642270,Center,C,2004-02-23,UConn,2024,1,7,POR,"2024 Draft, Round 1, #7 overall (Trail Blazers)",2024-10-23,14014800,0
+smithja04,Jalen Smith,1630188,Center and Power Forward,C,2000-03-16,Maryland,2020,1,10,PHO,"2020 Draft, Round 1, #10 overall (Suns)",2020-12-23,35989082,0
+washipj01,P.J. Washington,1629023,Power Forward and Center,F,1998-08-23,Kentucky,2019,1,12,CHA,"2019 Draft, Round 1, #12 overall (Bobcats)",2019-10-23,64378995,0
+wagleke01,Keaton Wagler,1643413,Shooting Guard,G,2007-02-03,Illinois,2026,1,5,LAC,"2026 Draft, Round 1, #5 overall (Clippers)",2026-10-21,,0
+vanvlfr01,Fred VanVleet,1627832,Point Guard and Shooting Guard,G,1994-02-25,Wichita State,,,,,Undrafted,2016-11-09,190684923,1
+wellsja01,Jaylen Wells,1642377,Shooting Guard and Small Forward,G,2003-08-26,,2024,2,39,MEM,"2024 Draft, Round 2, #39 overall (Grizzlies)",2024-10-23,3112530,0
+blackan01,Anthony Black,1641710,Point Guard,G,2004-01-20,Arkansas,2023,1,6,ORL,"2023 Draft, Round 1, #6 overall (Magic)",2023-10-25,22823520,0
+shannte01,Terrence Shannon Jr.,1630545,Shooting Guard,G,2000-07-30,,2024,1,27,MIN,"2024 Draft, Round 1, #27 overall (Timberwolves)",2024-11-02,5220720,0
+sarral01,Alex Sarr,1642259,Center and Power Forward,C,2005-04-26,,2024,1,2,WAS,"2024 Draft, Round 1, #2 overall (Wizards)",2024-10-24,23053920,0
+mobleev01,Evan Mobley,1630596,Power Forward,F,2001-06-18,USC,2021,1,3,CLE,"2021 Draft, Round 1, #3 overall (Cavaliers)",2021-10-20,83058277,1
+toppiob01,Obi Toppin,1630167,Power Forward,F,1998-03-04,Dayton,2020,1,8,NYK,"2020 Draft, Round 1, #8 overall (Knicks)",2020-12-23,49093492,0
+watsope01,Peyton Watson,1631212,Small Forward and Shooting Guard,F,2002-09-11,UCLA,2022,1,30,OKC,"2022 Draft, Round 1, #30 overall (Thunder)",2022-10-19,11267516,0
+thomame01,Meleek Thomas,1643509,Shooting Guard,G,2006-08-06,Arkansas,2026,2,34,SAC,"2026 Draft, Round 2, #34 overall (Kings)",2026-10-26,,0
+foxde01,De'Aaron Fox,1628368,Point Guard,G,1997-12-20,Kentucky,2017,1,5,SAC,"2017 Draft, Round 1, #5 overall (Kings)",2017-10-18,187572807,2
+gaffoda01,Daniel Gafford,1629655,Center and Power Forward,C,1998-10-01,Arkansas,2019,2,38,CHI,"2019 Draft, Round 2, #38 overall (Bulls)",2019-10-26,46312073,0
+johnsca02,Cameron Johnson,1629661,Power Forward and Small Forward,F,1996-03-03,,2019,1,11,MIN,"2019 Draft, Round 1, #11 overall (Timberwolves)",2019-10-26,87829912,0
+quetane01,Neemias Queta,1629674,Center,C,1999-07-13,Utah State University,2021,2,39,SAC,"2021 Draft, Round 2, #39 overall (Kings)",2021-12-17,4843437,0
+huertke01,Kevin Huerter,1628989,Shooting Guard and Small Forward,G,1998-08-27,Maryland,2018,1,19,ATL,"2018 Draft, Round 1, #19 overall (Hawks)",2018-10-17,76902517,0
+zubaciv01,Ivica Zubac,1627826,Center,C,1997-03-18,,2016,2,32,LAL,"2016 Draft, Round 2, #32 overall (Lakers)",2016-11-02,76586498,0
+hieldbu01,Buddy Hield,1627741,Shooting Guard and Small Forward,G,1992-12-17,Oklahoma,2016,1,6,NOH,"2016 Draft, Round 1, #6 overall (Hornets)",2016-10-26,122089603,0
+sextoco01,Collin Sexton,1629012,Shooting Guard and Point Guard,G,1999-01-04,Alabama,2018,1,8,CLE,"2018 Draft, Round 1, #8 overall (Cavaliers)",2018-10-17,91325111,0
+jonesde02,Derrick Jones Jr.,1627884,Small Forward and Power Forward,F,1997-02-15,UNLV,,,,,Undrafted,2016-11-19,51184303,0
+poolejo01,Jordan Poole,1629673,Shooting Guard and Point Guard,G,1999-06-19,Michigan,2019,1,28,GSW,"2019 Draft, Round 1, #28 overall (Warriors)",2019-10-24,99046237,0
+giddejo01,Josh Giddey,1630581,"Point Guard, Shooting Guard, Power Forward, and Small Forward",G,2002-10-10,,2021,1,6,OKC,"2021 Draft, Round 1, #6 overall (Thunder)",2021-10-20,52214807,0
+boozeca02,Cameron Boozer,1643409,Power Forward,F,2007-07-18,Duke,2026,1,3,MEM,"2026 Draft, Round 1, #3 overall (Grizzlies)",2026-10-21,,0
+simonan01,Anfernee Simons,1629014,Shooting Guard,G,1999-06-08,,2018,1,24,POR,"2018 Draft, Round 1, #24 overall (Trail Blazers)",2018-10-30,110175938,0
+poeltja01,Jakob Poeltl,1627751,Center,C,1995-10-15,Utah,2016,1,9,TOR,"2016 Draft, Round 1, #9 overall (Raptors)",2016-10-26,96981806,0
+gilleco01,Collin Gillespie,1631221,Point Guard,G,1999-06-25,Villanova,,,,,Undrafted,2023-10-24,2296274,0
+daniedy01,Dyson Daniels,1630700,"Point Guard, Shooting Guard, and Small Forward",G,2003-03-17,,2022,1,8,NOH,"2022 Draft, Round 1, #8 overall (Hornets)",2022-10-19,25059949,0
+larsspe01,Pelle Larsson,1641796,Shooting Guard,G,2001-02-23,,2024,2,44,HOU,"2024 Draft, Round 2, #44 overall (Rockets)",2024-10-23,3112530,0
+battlja01,Jamison Battle,1642419,Small Forward,F,2001-05-10,,,,,,Undrafted,2024-10-23,2955377,0
+sharpda01,Day'Ron Sharpe,1630549,Center and Power Forward,C,2001-11-06,UNC,2021,1,29,PHO,"2021 Draft, Round 1, #29 overall (Suns)",2021-10-24,16567682,0
+dortlu01,Luguentz Dort,1629652,"Small Forward, Shooting Guard, and Power Forward",F,1999-04-19,Arizona State,,,,,Undrafted,2019-12-06,68734027,0
+hayesja02,Jaxson Hayes,1629637,Center,C,2000-05-23,Texas,2019,1,8,ATL,"2019 Draft, Round 1, #8 overall (Hawks)",2019-10-28,30196761,0
+maraad01,Aday Mara,1643530,Center,C,2005-04-07,,2026,1,12,OKC,"2026 Draft, Round 1, #12 overall (Thunder)",2026-10-20,,0
+marshna01,Naji Marshall,1630230,Small Forward,F,1998-01-24,Xavier,,,,,Undrafted,2021-01-15,22922712,0
+stewais01,Isaiah Stewart,1630191,Center and Power Forward,C,2001-05-22,Washington,2020,1,16,POR,"2020 Draft, Round 1, #16 overall (Trail Blazers)",2020-12-28,45098193,0
+risacza01,Zaccharie Risacher,1642258,Small Forward,F,2005-04-08,,2024,1,1,ATL,"2024 Draft, Round 1, #1 overall (Hawks)",2024-10-23,25766760,0
+bassech01,Charles Bassey,1629646,Center,C,2000-10-28,Western Kentucky,2021,2,53,PHI,"2021 Draft, Round 2, #53 overall (76ers)",2021-10-20,9052945,0
+stirtbe01,Bennett Stirtz,1642892,Point Guard,G,2003-10-03,,2026,1,16,MEM,"2026 Draft, Round 1, #16 overall (Grizzlies)",2026-10-20,,0
+derozde01,DeMar DeRozan,201942,"Shooting Guard, Small Forward, and Power Forward",G,1989-08-07,USC,2009,1,9,TOR,"2009 Draft, Round 1, #9 overall (Raptors)",2009-10-28,306575770,6
+suggsja01,Jalen Suggs,1630591,Point Guard and Shooting Guard,G,2001-06-03,Gonzaga,2021,1,5,ORL,"2021 Draft, Round 1, #5 overall (Magic)",2021-10-20,64955705,0
+moranja01,Ja Morant,1629630,Point Guard,G,1999-08-10,Murray State,2019,1,2,MEM,"2019 Draft, Round 1, #2 overall (Grizzlies)",2019-10-23,149796850,2
+diabamo01,Moussa Diabaté,1631217,Center,C,2002-01-21,Michigan,2022,2,43,LAC,"2022 Draft, Round 2, #43 overall (Clippers)",2022-10-27,3228498,0
+hausesa01,Sam Hauser,1630573,Power Forward and Small Forward,F,1997-12-08,,,,,,Undrafted,2021-11-20,16016587,0
+willike04,Kenrich Williams,1629026,Power Forward and Small Forward,F,1994-12-02,TCU,,,,,Undrafted,2018-10-17,28262316,0
+reedpa01,Paul Reed,1630194,Center and Power Forward,C,1999-06-14,DePaul,2020,2,58,PHI,"2020 Draft, Round 2, #58 overall (76ers)",2021-01-04,20881858,0
+achiupr01,Precious Achiuwa,1630173,Center and Power Forward,C,1999-09-19,Memphis,2020,1,20,MIA,"2020 Draft, Round 1, #20 overall (Heat)",2020-12-23,20624643,0
+markkla01,Lauri Markkanen,1628374,Power Forward and Small Forward,F,1997-05-22,Arizona,2017,1,7,MIN,"2017 Draft, Round 1, #7 overall (Timberwolves)",2017-10-19,158386530,1
+meltode01,De'Anthony Melton,1629001,Point Guard and Shooting Guard,G,1998-05-28,USC,2018,2,46,HOU,"2018 Draft, Round 2, #46 overall (Rockets)",2018-10-22,52896461,0
+goberru01,Rudy Gobert,203497,Center,C,1992-06-26,,2013,1,27,DEN,"2013 Draft, Round 1, #27 overall (Nuggets)",2013-10-30,296598196,3
+murraco01,Collin Murray-Boyles,1642867,Power Forward,F,2005-06-10,South Carolina,2025,1,9,TOR,"2025 Draft, Round 1, #9 overall (Raptors)",2025-10-26,6332520,0
+sheppre01,Reed Sheppard,1642263,Point Guard and Shooting Guard,G,2004-06-24,Kentucky,2024,1,3,HOU,"2024 Draft, Round 1, #3 overall (Rockets)",2024-10-23,20702520,0
+demineg01,Egor Dëmin,1642856,Point Guard,G,2006-03-03,BYU,2025,1,8,NJN,"2025 Draft, Round 1, #8 overall (Nets)",2025-10-22,6889200,0
+joeis01,Isaiah Joe,1630198,Shooting Guard,G,1999-07-02,Arkansas,2020,2,49,PHI,"2020 Draft, Round 2, #49 overall (76ers)",2020-12-27,31603607,0
+willibr03,Brandon Williams,1630314,Point Guard,G,1999-11-22,Arizona,,,,,Undrafted,2021-12-27,2371900,0
+gordoaa01,Aaron Gordon,203932,Power Forward and Small Forward,F,1995-09-16,Arizona,2014,1,4,ORL,"2014 Draft, Round 1, #4 overall (Magic)",2014-10-28,181659461,0
+mamuksa01,Sandro Mamukelashvili,1630572,Center and Power Forward,C,1999-05-23,Seton Hall,2021,2,54,IND,"2021 Draft, Round 2, #54 overall (Pacers)",2021-10-19,6926405,0
+clownno01,Noah Clowney,1641730,Power Forward,F,2004-07-14,Alabama,2023,1,21,NJN,"2023 Draft, Round 1, #21 overall (Nets)",2023-11-25,9732240,0
+okorois01,Isaac Okoro,1630171,Shooting Guard and Small Forward,G,2001-01-26,Auburn,2020,1,5,CLE,"2020 Draft, Round 1, #5 overall (Cavaliers)",2020-12-23,50268501,0
+maluakh01,Khaman Maluach,1642863,Center,C,2006-09-14,Duke,2025,1,10,HOU,"2025 Draft, Round 1, #10 overall (Rockets)",2025-10-24,6016080,0
+conwery01,Ryan Conwell,1643553,Shooting Guard,G,2004-06-15,,2026,2,37,OKC,"2026 Draft, Round 2, #37 overall (Thunder)",2026-10-21,,0
+wiggian01,Andrew Wiggins,203952,Small Forward and Power Forward,F,1995-02-23,Kansas,2014,1,1,CLE,"2014 Draft, Round 1, #1 overall (Cavaliers)",2014-10-29,251390650,1
+sheadja01,Jamal Shead,1642347,Point Guard,G,2002-06-24,Houston,2024,2,45,SAC,"2024 Draft, Round 2, #45 overall (Kings)",2024-10-23,3817642,0
+cissosi01,Sidy Cissoko,1631321,Small Forward,F,2004-04-02,,2023,2,44,SAS,"2023 Draft, Round 2, #44 overall (Spurs)",2023-11-20,3697663,0
+grantje01,Jerami Grant,203924,Power Forward and Small Forward,F,1994-03-12,Syracuse,2014,2,39,PHI,"2014 Draft, Round 2, #39 overall (76ers)",2014-11-29,171621486,0
+lylestr01,Trey Lyles,1626168,Power Forward,F,1995-11-05,Kentucky,2015,1,12,UTA,"2015 Draft, Round 1, #12 overall (Jazz)",2015-10-28,42511049,0
+willizi02,Ziaire Williams,1630533,Small Forward,F,2001-09-12,Stanford,2021,1,10,NOH,"2021 Draft, Round 1, #10 overall (Hornets)",2021-10-20,26158045,0
+johnstr03,Tre Johnson,1642848,Shooting Guard,G,2006-03-07,Texas,2025,1,6,WAS,"2025 Draft, Round 1, #6 overall (Wizards)",2025-10-22,8237640,0
+wolfda01,Danny Wolf,1642874,Power Forward and Shooting Guard,F,2004-05-05,,2025,1,27,NJN,"2025 Draft, Round 1, #27 overall (Nets)",2025-11-03,2801280,0
+edeyza01,Zach Edey,1641744,Center,C,2002-05-14,Purdue,2024,1,9,MEM,"2024 Draft, Round 1, #9 overall (Grizzlies)",2024-10-23,11801880,0
+flemiki01,Kingston Flemings,1643412,Point Guard,G,2007-01-03,Houston,2026,1,8,ATL,"2026 Draft, Round 1, #8 overall (Hawks)",2026-10-21,,0
+harteis01,Isaiah Hartenstein,1628392,Center and Power Forward,C,1998-05-05,,2017,2,43,HOU,"2017 Draft, Round 2, #43 overall (Rockets)",2018-10-17,81155097,0
+johnske04,Keldon Johnson,1629640,Small Forward and Power Forward,F,1999-10-11,Kentucky,2019,1,29,SAS,"2019 Draft, Round 1, #29 overall (Spurs)",2019-11-22,66517385,0
+santogu01,Gui Santos,1630611,Power Forward,F,2002-06-22,,2022,2,55,GSW,"2022 Draft, Round 2, #55 overall (Warriors)",2023-11-16,5143017,0
+portibo01,Bobby Portis,1626171,Power Forward and Center,F,1995-02-10,Arkansas,2015,1,22,CHI,"2015 Draft, Round 1, #22 overall (Bulls)",2015-11-03,78404314,0
+kispeco01,Corey Kispert,1630557,Small Forward,F,1999-03-03,Gonzaga,2021,1,15,WAS,"2021 Draft, Round 1, #15 overall (Wizards)",2021-10-22,30339407,0
+mccolcj01,CJ McCollum,203468,Shooting Guard and Point Guard,G,1991-09-19,Lehigh,2013,1,10,POR,"2013 Draft, Round 1, #10 overall (Trail Blazers)",2014-01-08,281115908,0
+hendrta01,Taylor Hendricks,1641707,Power Forward,F,2003-11-22,Central Florida,2023,1,9,UTA,"2023 Draft, Round 1, #9 overall (Jazz)",2023-10-25,17545680,0
+claytwa01,Walter Clayton,1642383,Point Guard,G,2003-03-06,,2025,1,18,WAS,"2025 Draft, Round 1, #18 overall (Wizards)",2025-10-22,3991320,0
+scheiba01,Baylor Scheierman,1631248,Shooting Guard and Small Forward,G,2000-09-26,,2024,1,30,BOS,"2024 Draft, Round 1, #30 overall (Celtics)",2024-10-24,5113320,0
+smallja01,Javon Small,1642914,Point Guard,G,2002-12-19,,2025,2,48,MEM,"2025 Draft, Round 2, #48 overall (Grizzlies)",2025-10-22,,0
+jacksqu01,Quenton Jackson,1631245,Point Guard,G,1998-09-15,Texas A&M,,,,,Undrafted,2023-02-11,601553,0
+ingrabr01,Brandon Ingram,1627742,Small Forward and Power Forward,F,1997-09-02,Duke,2016,1,2,LAL,"2016 Draft, Round 1, #2 overall (Lakers)",2016-10-26,220171923,2
+wilsoca01,Caleb Wilson,1643410,Power Forward,F,2006-07-18,UNC,2026,1,4,CHI,"2026 Draft, Round 1, #4 overall (Bulls)",2026-10-21,,0
+laravja01,Jake LaRavia,1631222,Power Forward,F,2001-11-03,,2022,1,19,MIN,"2022 Draft, Round 1, #19 overall (Timberwolves)",2022-10-19,15600240,0
+anderch02,Christian Anderson Jr.,1643515,Point Guard,G,2006-04-02,Texas Tech,2026,1,18,CHA,"2026 Draft, Round 1, #18 overall (Bobcats)",2026-10-21,,0
+merrisa01,Sam Merrill,1630241,Shooting Guard,G,1996-05-15,Utah State University,2020,2,60,NOH,"2020 Draft, Round 2, #60 overall (Hornets)",2020-12-23,16166188,0
+goodwjo01,Jordan Goodwin,1630692,Point Guard and Shooting Guard,G,1998-10-23,Saint Louis,,,,,Undrafted,2021-12-28,5570443,0
+hartjo01,Josh Hart,1628404,Small Forward and Shooting Guard,F,1995-03-06,Villanova,2017,1,30,UTA,"2017 Draft, Round 1, #30 overall (Jazz)",2017-10-20,84011239,0
+jacksis01,Isaiah Jackson,1630543,Center,C,2002-01-10,Kentucky,2021,1,22,LAL,"2021 Draft, Round 1, #22 overall (Lakers)",2021-10-23,19756541,0
+proctty01,Tyrese Proctor,1642878,Point Guard,G,2004-04-01,Duke,2025,2,49,CLE,"2025 Draft, Round 2, #49 overall (Cavaliers)",2025-10-22,1272870,0
+hezonma01,Mario Hezonja,1626209,Small Forward and Power Forward,F,1995-02-25,,2015,1,5,ORL,"2015 Draft, Round 1, #5 overall (Magic)",2015-10-28,21943796,0
+murrake02,Keegan Murray,1631099,Power Forward and Small Forward,F,2000-08-19,Iowa,2022,1,4,SAC,"2022 Draft, Round 1, #4 overall (Kings)",2022-10-22,36371093,0
+murrade01,Dejounte Murray,1627749,Point Guard and Shooting Guard,G,1996-09-19,Washington,2016,1,29,SAS,"2016 Draft, Round 1, #29 overall (Spurs)",2016-10-29,131177615,1
+thybuma01,Matisse Thybulle,1629680,Shooting Guard and Small Forward,G,1997-03-04,Washington,2019,1,20,BOS,"2019 Draft, Round 1, #20 overall (Celtics)",2019-10-23,45588127,0
+greenaj01,A.J. Green,1631260,Shooting Guard,G,1999-09-27,University of Northern Iowa,,,,,Undrafted,2022-10-22,6324049,0
+traorno01,Nolan Traoré,1642849,Point Guard,G,2006-05-28,,2025,1,19,NJN,"2025 Draft, Round 1, #19 overall (Nets)",2025-10-22,3811560,0
+graveal01,Allen Graves,1643512,Power Forward,F,2006-07-28,Santa Clara,2026,1,19,TOR,"2026 Draft, Round 1, #19 overall (Raptors)",2026-10-21,,0
+carusal01,Alex Caruso,1627936,Point Guard and Shooting Guard,G,1994-02-28,Texas A&M,,,,,Undrafted,2017-10-19,60636651,0
+amentna01,Nate Ament,1643417,Small Forward,F,2006-12-10,Tennessee,2026,1,13,MIA,"2026 Draft, Round 1, #13 overall (Heat)",2026-10-24,,0
+coulibi01,Bilal Coulibaly,1641731,Small Forward and Shooting Guard,F,2004-07-26,,2023,1,7,IND,"2023 Draft, Round 1, #7 overall (Pacers)",2023-10-25,20835120,0
+johnsmo01,Morez Johnson Jr.,1643516,Center and Power Forward,C,2006-01-25,,2026,1,9,DAL,"2026 Draft, Round 1, #9 overall (Mavericks)",2026-10-21,,0
+monkma01,Malik Monk,1628370,Shooting Guard,G,1998-02-04,Kentucky,2017,1,11,CHA,"2017 Draft, Round 1, #11 overall (Bobcats)",2017-10-18,73136174,0
+niangge01,Georges Niang,1627777,Power Forward,F,1993-06-17,Iowa State,2016,2,50,IND,"2016 Draft, Round 2, #50 overall (Pacers)",2016-10-28,37990012,0
+mykhasv01,Svi Mykhailiuk,1629004,Small Forward,F,1997-06-10,Kansas,2018,2,47,LAL,"2018 Draft, Round 2, #47 overall (Lakers)",2018-10-22,19207140,0
+strusma01,Max Strus,1629622,Small Forward,F,1996-03-28,,,,,,Undrafted,2019-11-22,49536473,0
+sandeko01,Kobe Sanders,1642920,Shooting Guard,G,2002-05-30,,2025,2,50,NYK,"2025 Draft, Round 2, #50 overall (Knicks)",2025-10-22,475497,0
+caldwke01,Kentavious Caldwell-Pope,203484,Shooting Guard and Small Forward,G,1993-02-18,Georgia,2013,1,8,DET,"2013 Draft, Round 1, #8 overall (Pistons)",2013-10-30,148030838,0
+wagnemo01,Moritz Wagner,1629021,Center,C,1997-04-26,Michigan,2018,1,25,LAL,"2018 Draft, Round 1, #25 overall (Lakers)",2018-11-17,33817452,0
+jakucka01,Kasparas Jakučionis,1642857,Shooting Guard and Point Guard,G,2006-05-29,Illinois,2025,1,20,MIA,"2025 Draft, Round 1, #20 overall (Heat)",2025-12-01,3658800,0
+smartma01,Marcus Smart,203935,Point Guard and Shooting Guard,G,1994-03-06,Oklahoma State,2014,1,6,BOS,"2014 Draft, Round 1, #6 overall (Celtics)",2014-10-29,141968562,0
+hollaro01,Ron Holland,1641842,Small Forward,F,2005-07-07,,2024,1,5,DET,"2024 Draft, Round 1, #5 overall (Pistons)",2024-10-23,16902600,0
+joneshe01,Herbert Jones,1630529,Small Forward and Power Forward,F,1998-10-06,Alabama,2021,2,35,NOH,"2021 Draft, Round 2, #35 overall (Hornets)",2021-10-20,42414086,0
+halibty01,Tyrese Haliburton,1630169,Point Guard and Shooting Guard,G,2000-02-29,Iowa State,2020,1,12,SAC,"2020 Draft, Round 1, #12 overall (Kings)",2020-12-23,105605907,2
+baglema01,Marvin Bagley III,1628963,Power Forward and Center,F,1999-03-14,Duke,2018,1,2,SAC,"2018 Draft, Round 1, #2 overall (Kings)",2018-10-17,75933748,0
+dunnkr01,Kris Dunn,1627739,Point Guard and Shooting Guard,G,1994-03-18,Providence,2016,1,5,MIN,"2016 Draft, Round 1, #5 overall (Timberwolves)",2016-10-26,41700644,0
+garzalu01,Luka Garza,1630568,Center,C,1998-12-27,Iowa,2021,2,52,DET,"2021 Draft, Round 2, #52 overall (Pistons)",2021-10-23,5677010,0
+greenja02,Javonte Green,1629750,Shooting Guard and Small Forward,G,1993-07-23,Radford,,,,,Undrafted,2019-10-25,10769528,0
+kennalu01,Luke Kennard,1628379,Shooting Guard,G,1996-06-24,Duke,2017,1,12,DET,"2017 Draft, Round 1, #12 overall (Pistons)",2017-10-20,77292000,0
+brazitr01,Trevon Brazile,1642350,Power Forward,F,2003-01-07,,2026,2,35,SAS,"2026 Draft, Round 2, #35 overall (Spurs)",2026-10-22,,0
+turnemy01,Myles Turner,1626167,Center,C,1996-03-24,Texas,2015,1,11,IND,"2015 Draft, Round 1, #11 overall (Pacers)",2015-10-29,164593055,0
+walshjo01,Jordan Walsh,1641775,Power Forward and Small Forward,F,2004-03-03,Arkansas,2023,2,38,SAC,"2023 Draft, Round 2, #38 overall (Kings)",2024-01-17,5233097,0
+bryanth01,Thomas Bryant,1628418,Center,C,1997-07-31,Indiana,2017,2,42,UTA,"2017 Draft, Round 2, #42 overall (Jazz)",2017-12-23,35941973,0
+richawi02,Will Richard,1642954,Shooting Guard,G,2002-12-24,,2025,2,56,MEM,"2025 Draft, Round 2, #56 overall (Grizzlies)",2025-10-21,1272870,0
+essenno01,Noa Essengue,1642855,Power Forward,F,2006-12-18,,2025,1,12,CHI,"2025 Draft, Round 1, #12 overall (Bulls)",2025-11-22,5429520,0
+ighodos01,Oso Ighodaro,1642345,Power Forward and Center,F,2002-07-14,Marquette,2024,2,40,POR,"2024 Draft, Round 2, #40 overall (Trail Blazers)",2024-10-23,3112530,0
+claxtni01,Nic Claxton,1629651,Center,C,1999-04-17,Georgia,2019,2,31,NJN,"2019 Draft, Round 2, #31 overall (Nets)",2019-11-08,75233001,0
+huffja01,Jay Huff,1630643,Center,C,1998-08-25,Virginia,,,,,Undrafted,2021-11-06,4437611,0
+bitadgo01,Goga Bitadze,1629048,Center,C,1999-07-20,,2019,1,18,IND,"2019 Draft, Round 1, #18 overall (Pacers)",2019-10-26,33708089,0
+mcbrimi01,Miles McBride,1630540,Shooting Guard and Point Guard,G,2000-09-08,West Virginia,2021,2,36,OKC,"2021 Draft, Round 2, #36 overall (Thunder)",2021-10-22,13368349,0
+sharpem01,Emanuel Sharp,1643567,Shooting Guard,G,2004-03-07,Houston,2026,2,45,SAC,"2026 Draft, Round 2, #45 overall (Kings)",2026-10-21,,0
+chrisma02,Max Christie,1631108,Shooting Guard,G,2003-02-10,Michigan State,2022,2,35,LAL,"2022 Draft, Round 2, #35 overall (Lakers)",2022-10-18,17594788,0
+willipa01,Patrick Williams,1630172,Power Forward,F,2001-08-26,Florida State,2020,1,4,CHI,"2020 Draft, Round 1, #4 overall (Bulls)",2020-12-23,68101641,0
+aldamsa01,Santi Aldama,1630583,Power Forward,F,2001-01-10,Loyola (MD),2021,1,30,UTA,"2021 Draft, Round 1, #30 overall (Jazz)",2021-10-27,28729287,0
+edwaran01,Anthony Edwards,1630162,Shooting Guard,G,2001-08-05,Georgia,2020,1,1,MIN,"2020 Draft, Round 1, #1 overall (Timberwolves)",2020-12-23,131998049,4
+paytoga02,Gary Payton II,1627780,"Shooting Guard, Point Guard, and Small Forward",G,1992-12-01,Oregon State,,,,,Undrafted,2017-04-02,32369394,0
+bambamo01,Mo Bamba,1628964,Center,C,1998-05-12,Texas,2018,1,6,ORL,"2018 Draft, Round 1, #6 overall (Magic)",2018-10-17,39086330,0
+berinjo01,Joan Beringer,1642866,Center and Power Forward,C,2006-11-11,,2025,1,17,MIN,"2025 Draft, Round 1, #17 overall (Timberwolves)",2025-10-24,4201080,0
+martial01,Alijah Martin,1642918,Shooting Guard,G,2001-12-26,,2025,2,39,TOR,"2025 Draft, Round 2, #39 overall (Raptors)",2025-12-07,,0
+walkeja01,Jabari Walker,1631133,Power Forward,F,2002-07-30,Colorado,2022,2,57,POR,"2022 Draft, Round 2, #57 overall (Trail Blazers)",2022-10-24,5481942,0
+colliis01,Isaiah Collier,1642268,Point Guard,G,2004-10-08,USC,2024,1,29,UTA,"2024 Draft, Round 1, #29 overall (Jazz)",2024-11-07,5150880,0
+dickgr01,Gradey Dick,1641711,Shooting Guard,G,2003-11-20,Kansas,2023,1,13,TOR,"2023 Draft, Round 1, #13 overall (Raptors)",2023-10-25,14291040,0
+martica02,Caleb Martin,1628997,Small Forward and Shooting Guard,F,1995-09-28,,,,,,Undrafted,2019-10-25,34950350,0
+ejiofzu01,Zuby Ejiofor,1643544,Power Forward,F,2004-04-20,,2026,1,23,ATL,"2026 Draft, Round 1, #23 overall (Hawks)",2026-10-23,,0
+schrode01,Dennis Schröder,203471,Point Guard and Shooting Guard,G,1993-09-15,,2013,1,17,ATL,"2013 Draft, Round 1, #17 overall (Hawks)",2013-10-30,117271202,0
+williro04,Robert Williams,1629057,Center,C,1997-10-17,Texas A&M,2018,1,27,BOS,"2018 Draft, Round 1, #27 overall (Celtics)",2018-10-22,57507071,0
+kalkbry01,Ryan Kalkbrenner,1641750,Center,C,2002-01-17,Creighton,2025,2,34,CHA,"2025 Draft, Round 2, #34 overall (Bobcats)",2025-10-22,2296274,0
+salauti01,Tidjane Salaün,1642275,Power Forward,F,2005-08-10,,2024,1,6,CHA,"2024 Draft, Round 1, #6 overall (Bobcats)",2024-10-26,15351960,0
+gonzahu01,Hugo González,1642864,Shooting Guard and Small Forward,G,2006-02-05,,2025,1,28,BOS,"2025 Draft, Round 1, #28 overall (Celtics)",2025-10-24,2783880,0
+robinmi01,Mitchell Robinson,1629011,Center,C,1998-04-01,Western Kentucky,2018,2,36,NYK,"2018 Draft, Round 2, #36 overall (Knicks)",2018-10-17,66511070,0
+bryanca01,Carter Bryant,1642868,Power Forward,F,2005-11-26,Arizona,2025,1,14,SAS,"2025 Draft, Round 1, #14 overall (Spurs)",2025-10-22,4900320,0
+diengou01,Ousmane Dieng,1631172,Power Forward and Center,F,2003-05-21,,2022,1,11,NYK,"2022 Draft, Round 1, #11 overall (Knicks)",2022-10-19,21066202,0
+barneha02,Harrison Barnes,203084,Power Forward and Small Forward,F,1992-05-30,UNC,2012,1,7,GSW,"2012 Draft, Round 1, #7 overall (Warriors)",2012-10-31,220981290,0
+jacksja02,Jaren Jackson Jr.,1628991,Center and Power Forward,C,1999-09-15,Michigan State,2018,1,4,MEM,"2018 Draft, Round 1, #4 overall (Grizzlies)",2018-10-17,145587045,2
+jamessi01,Sion James,1642883,Shooting Guard,G,2002-12-04,,2025,2,33,CHA,"2025 Draft, Round 2, #33 overall (Bobcats)",2025-10-22,2296274,0
+mccontj01,T.J. McConnell,204456,Point Guard,G,1992-03-25,,,,,,Undrafted,2015-10-28,55271631,0
+dunnry01,Ryan Dunn,1642346,Small Forward,F,2003-01-07,Virginia,2024,1,28,DEN,"2024 Draft, Round 1, #28 overall (Nuggets)",2024-10-23,5188560,0
+rileywi01,Will Riley,1642860,Small Forward,F,2006-02-10,Illinois,2025,1,21,UTA,"2025 Draft, Round 1, #21 overall (Jazz)",2025-10-22,3512520,0
+bogdabo01,Bogdan Bogdanović,203992,Shooting Guard,G,1992-08-18,,2014,1,27,PHO,"2014 Draft, Round 1, #27 overall (Suns)",2017-10-23,132980000,0
+hawkijo01,Jordan Hawkins,1641722,Shooting Guard,G,2002-04-29,UConn,2023,1,14,NOH,"2023 Draft, Round 1, #14 overall (Hornets)",2023-10-25,13577160,0
+murrakr01,Kris Murray,1631200,Small Forward,F,2000-08-19,Iowa,2023,1,23,POR,"2023 Draft, Round 1, #23 overall (Trail Blazers)",2023-10-25,8969520,0
+tysonja01,Jaylon Tyson,1642281,Shooting Guard and Small Forward,G,2002-12-02,,2024,1,20,CLE,"2024 Draft, Round 1, #20 overall (Cavaliers)",2024-10-23,6818640,0
+walkeja02,Jarace Walker,1641716,Power Forward,F,2003-09-04,Houston,2023,1,8,WAS,"2023 Draft, Round 1, #8 overall (Wizards)",2023-10-25,19087560,0
+elliske01,Keon Ellis,1631165,Shooting Guard,G,2000-01-08,,,,,,Undrafted,2022-11-17,5105710,0
+matkoka01,Karlo Matković,1631255,Power Forward,F,2001-03-30,,2022,2,52,NOH,"2022 Draft, Round 2, #52 overall (Hornets)",2024-10-23,3362530,0
+nancela02,Larry Nance Jr.,1626204,Power Forward and Center,F,1993-01-01,Wyoming,2015,1,27,LAL,"2015 Draft, Round 1, #27 overall (Lakers)",2015-11-06,74783327,0
+slawsja01,Jalen Slawson,1641771,Small Forward,F,1999-10-22,Furman University,2023,2,54,SAC,"2023 Draft, Round 2, #54 overall (Kings)",2023-11-15,,0
+mcgowbr01,Bryce McGowens,1631121,Shooting Guard,G,2002-11-08,Nebraska,2022,2,40,MIN,"2022 Draft, Round 2, #40 overall (Timberwolves)",2022-10-19,3519462,0
+cryerlj01,LJ Cryer,1643018,Point Guard,G,2001-10-09,,,,,,Undrafted,2026-01-19,,0
+okogijo01,Josh Okogie,1629006,Shooting Guard,G,1998-09-01,Georgia Tech,2018,1,20,MIN,"2018 Draft, Round 1, #20 overall (Timberwolves)",2018-10-20,26628645,0
+jovicni01,Nikola Jović,1631107,Power Forward,F,2003-06-09,,2022,1,27,MIA,"2022 Draft, Round 1, #27 overall (Heat)",2022-10-26,11501537,0
+prospol01,Olivier-Maxence Prosper,1641765,Power Forward,F,2002-07-03,,2023,1,24,SAC,"2023 Draft, Round 1, #24 overall (Kings)",2023-11-03,7134359,0
+willigr01,Grant Williams,1629684,Power Forward,F,1998-11-30,Tennessee,2019,1,22,BOS,"2019 Draft, Round 1, #22 overall (Celtics)",2019-10-23,50878431,0
+horfoal01,Al Horford,201143,Center,C,1986-06-03,Florida,2007,1,3,ATL,"2007 Draft, Round 1, #3 overall (Hawks)",2007-11-02,294913232,5
+carrica01,Bub Carrington,1642267,Point Guard,G,2005-07-21,Pitt,2024,1,14,POR,"2024 Draft, Round 1, #14 overall (Trail Blazers)",2024-10-24,9132480,0
+landajo01,Jock Landale,1629111,Center,C,1995-10-25,Saint Mary's,,,,,Undrafted,2021-10-20,20785050,0
+milleba01,Baba Miller,1642394,Small Forward,F,2004-02-07,,2026,2,36,LAC,"2026 Draft, Round 2, #36 overall (Clippers)",2026-10-21,,0
+vucevni01,Nikola Vučević,202696,Center,C,1990-10-24,USC,2011,1,16,PHI,"2011 Draft, Round 1, #16 overall (76ers)",2011-12-28,215958980,2
+missiyv01,Yves Missi,1642274,Center,C,2004-05-14,Baylor,2024,1,21,NOH,"2024 Draft, Round 1, #21 overall (Hornets)",2024-10-23,6546240,0
+carteje01,Jevon Carter,1628975,Point Guard,G,1995-09-14,West Virginia,2018,2,32,MEM,"2018 Draft, Round 2, #32 overall (Grizzlies)",2018-12-15,36683465,0
+kornelu01,Luke Kornet,1628436,Center,C,1995-07-15,Vanderbilt,,,,,Undrafted,2018-02-08,24565725,0
+strawju01,Julian Strawther,1631124,Shooting Guard and Small Forward,G,2002-04-18,Gonzaga,2023,1,29,IND,"2023 Draft, Round 1, #29 overall (Pacers)",2023-10-27,7657800,0
+trentga02,Gary Trent Jr.,1629018,Shooting Guard and Small Forward,G,1999-01-18,Duke,2018,2,37,SAC,"2018 Draft, Round 2, #37 overall (Kings)",2018-11-04,61768801,0
+millele01,Leonard Miller,1631159,Small Forward,F,2003-11-26,,2023,2,33,SAS,"2023 Draft, Round 2, #33 overall (Spurs)",2023-10-28,5913534,0
+barlodo01,Dominick Barlow,1631230,"Power Forward, Center, and Small Forward",F,2003-05-26,,,,,,Undrafted,2022-11-02,4362507,0
+kolekty01,Tyler Kolek,1642278,Point Guard,G,2001-03-27,,2024,2,34,POR,"2024 Draft, Round 2, #34 overall (Trail Blazers)",2024-10-22,4279416,0
+onealro01,Royce O'Neale,1626220,Small Forward,F,1993-06-05,,,,,,Undrafted,2017-10-21,59312377,0
+filipky01,Kyle Filipowski,1642271,Center,C,2003-11-07,Duke,2024,2,32,UTA,"2024 Draft, Round 2, #32 overall (Jazz)",2024-10-25,6000000,0
+greenjo02,Josh Green,1630182,Shooting Guard,G,2000-11-16,Arizona,2020,1,18,DAL,"2020 Draft, Round 1, #18 overall (Mavericks)",2020-12-23,39959007,0
+watfotr01,Trendon Watford,1630570,Power Forward and Small Forward,F,2000-11-09,LSU,,,,,Undrafted,2021-11-14,9207772,0
+greendr01,Draymond Green,203110,Power Forward and Small Forward,F,1990-03-04,Michigan State,2012,2,35,GSW,"2012 Draft, Round 2, #35 overall (Warriors)",2012-10-31,229081438,4
+kentja01,Jayson Kent,1643257,Small Forward,F,2002-02-03,,,,,,Undrafted,2026-03-16,,0
+cliffni01,Nique Clifford,1642363,Shooting Guard,G,2002-02-09,,2025,1,24,OKC,"2025 Draft, Round 1, #24 overall (Thunder)",2025-10-22,3108120,0
+aytonde01,Deandre Ayton,1629028,Center,C,1998-07-23,Arizona,2018,1,1,PHO,"2018 Draft, Round 1, #1 overall (Suns)",2018-10-17,171412358,0
+porteke02,Kevin Porter Jr.,1629645,"Shooting Guard, Point Guard, and Small Forward",G,2000-05-04,USC,2019,1,30,MIL,"2019 Draft, Round 1, #30 overall (Bucks)",2019-10-23,32370130,0
+alvarjo01,Jose Alvarado,1630631,Point Guard,G,1998-04-12,Georgia Tech,,,,,Undrafted,2021-11-03,11388212,0
+blackle01,Leaky Black,1641778,Small Forward,F,1999-06-14,UNC,,,,,Undrafted,2023-11-08,,0
+thomaca02,Cam Thomas,1630560,Shooting Guard,G,2001-10-13,LSU,2021,1,27,NJN,"2021 Draft, Round 1, #27 overall (Nets)",2021-10-19,17293628,0
+jacksgg01,GG Jackson II,1641713,Power Forward,F,2004-12-17,South Carolina,2023,2,45,MEM,"2023 Draft, Round 2, #45 overall (Grizzlies)",2023-10-30,6104962,0
+nurkiju01,Jusuf Nurkić,203994,Center,C,1994-08-23,,2014,1,16,CHI,"2014 Draft, Round 1, #16 overall (Bulls)",2014-10-29,126473305,0
+richaja02,Jase Richardson,1642859,Shooting Guard,G,2005-10-16,Michigan State,2025,1,25,ORL,"2025 Draft, Round 1, #25 overall (Magic)",2025-10-25,2983320,0
+cainja01,Jamal Cain,1631288,Small Forward and Power Forward,F,1999-03-20,,,,,,Undrafted,2022-11-12,328120,0
+nancepe01,Pete Nance,1631250,Power Forward and Center,F,2000-02-19,,,,,,Undrafted,2024-01-20,664343,0
+drumman01,Andre Drummond,203083,Center,C,1993-08-10,UConn,2012,1,9,DET,"2012 Draft, Round 1, #9 overall (Pistons)",2012-10-31,156552472,2
+middlkh01,Khris Middleton,203114,Small Forward and Shooting Guard,F,1991-08-12,Texas A&M,2012,2,39,DET,"2012 Draft, Round 2, #39 overall (Pistons)",2012-11-10,290198451,3
+pippesc02,Scotty Pippen Jr.,1630590,Point Guard,G,2000-11-10,Vanderbilt,,,,,Undrafted,2022-10-18,4358254,0
+pullizy01,Zyon Pullin,1642389,Shooting Guard,G,2001-03-03,,,,,,Undrafted,2025-02-03,,0
+wadede01,Dean Wade,1629731,Power Forward,F,1996-11-20,Kansas State,,,,,Undrafted,2019-11-18,24106283,0
+hardati02,Tim Hardaway Jr.,203501,Shooting Guard and Small Forward,G,1992-03-16,Michigan,2013,1,24,NYK,"2013 Draft, Round 1, #24 overall (Knicks)",2013-10-30,154279799,0
+philola01,Labaron Philon Jr.,1642889,Point Guard,G,2005-11-24,Alabama,2026,1,22,PHI,"2026 Draft, Round 1, #22 overall (76ers)",2026-10-24,,0
+conlemi01,Mike Conley,201144,Point Guard,G,1987-10-11,Ohio State,2007,1,4,MEM,"2007 Draft, Round 1, #4 overall (Grizzlies)",2007-11-07,298327860,1
+smithbr01,Braden Smith,1643552,Point Guard,G,2003-07-25,Purdue,2026,2,38,CHI,"2026 Draft, Round 2, #38 overall (Bulls)",2026-10-26,,0
+mathube01,Bennedict Mathurin,1631097,Small Forward and Shooting Guard,F,2002-06-19,Arizona,2022,1,6,IND,"2022 Draft, Round 1, #6 overall (Pacers)",2022-10-19,29936173,0
+johnsch06,Chaney Johnson,1643052,Small Forward,F,2002-06-20,Auburn,,,,,Undrafted,2026-03-09,,0
+okorieb01,Ebuka Okorie,1643536,Point Guard,G,2007-04-10,Stanford,2026,1,17,OKC,"2026 Draft, Round 1, #17 overall (Thunder)",2026-10-25,,0
+clarkja02,Jaylen Clark,1641740,Shooting Guard,G,2001-10-13,UCLA,2023,2,53,MIN,"2023 Draft, Round 2, #53 overall (Timberwolves)",2025-01-09,2684220,0
+clarkjo01,Jordan Clarkson,203903,Shooting Guard and Point Guard,G,1992-06-07,,2014,2,46,WAS,"2014 Draft, Round 2, #46 overall (Wizards)",2014-10-28,139140436,0
+laniech01,Chaz Lanier,1642404,Shooting Guard,G,2001-12-19,,2025,2,37,DET,"2025 Draft, Round 2, #37 overall (Pistons)",2025-10-24,1372870,0
+sassema01,Marcus Sasser,1631204,Point Guard,G,2000-09-21,Houston,2023,1,25,MEM,"2023 Draft, Round 1, #25 overall (Grizzlies)",2023-10-25,8265840,0
+gardnmy01,Myron Gardner,1642066,Small Forward,F,2001-05-21,,,,,,Undrafted,2025-10-28,395029,0
+colliza01,Zach Collins,1628380,Center and Power Forward,C,1997-11-19,Gonzaga,2017,1,10,SAC,"2017 Draft, Round 1, #10 overall (Kings)",2017-10-20,73204311,0
+ikegr01,Graham Ike,1643633,Center,C,2002-08-03,,,,,,Undrafted,2026-10-21,,0
+mclaujo01,Jordan McLaughlin,1629162,Point Guard,G,1996-04-09,USC,,,,,Undrafted,2019-11-06,10863793,0
+postqu01,Quinten Post,1642366,Power Forward and Center,F,2000-03-21,,2024,2,52,GSW,"2024 Draft, Round 2, #52 overall (Warriors)",2024-12-27,2394297,0
+harpero02,Ron Harper Jr.,1631199,Small Forward and Power Forward,F,2000-04-12,Rutgers University,,,,,Undrafted,2022-10-31,123045,0
+wisemja01,James Wiseman,1630164,Center,C,2001-03-31,Memphis,2020,1,2,GSW,"2020 Draft, Round 1, #2 overall (Warriors)",2020-12-22,42989501,0
+peavymi01,Micah Peavy,1642877,Shooting Guard,G,2001-07-16,,2025,2,40,WAS,"2025 Draft, Round 2, #40 overall (Wizards)",2025-10-27,1272870,0
+raynama01,Maxime Raynaud,1642875,Center and Power Forward,C,2003-04-07,Stanford,2025,2,42,SAC,"2025 Draft, Round 2, #42 overall (Kings)",2025-10-22,1272870,0
+fontesi01,Simone Fontecchio,1631323,Small Forward,F,1995-12-09,,,,,,Undrafted,2022-10-19,22250000,0
+bonaad01,Adem Bona,1641737,Center and Power Forward,C,2003-03-28,UCLA,2024,2,41,PHI,"2024 Draft, Round 2, #41 overall (76ers)",2024-10-23,3112530,0
+cardwdy01,Dylan Cardwell,1642928,Center,C,2001-12-16,Auburn,,,,,Undrafted,2025-10-22,,0
+plowdda01,Daeqwon Plowden,1631342,Shooting Guard,G,1998-08-29,Bowling Green,,,,,Undrafted,2025-01-15,,0
+smithto05,Tolu Smith,1642449,Power Forward,F,2000-07-26,,,,,,Undrafted,2025-04-13,70638,0
+diawamo01,Mohamed Diawara,1642885,Small Forward,F,2005-04-29,,2025,2,51,LAC,"2025 Draft, Round 2, #51 overall (Clippers)",2025-10-28,1272870,0
+banchpa01,Paolo Banchero,1631094,Power Forward,F,2002-11-12,Duke,2022,1,1,ORL,"2022 Draft, Round 1, #1 overall (Magic)",2022-10-19,50158769,1
+jackstr02,Trayce Jackson-Davis,1631218,Center and Power Forward,C,2000-02-22,Indiana,2023,2,57,WAS,"2023 Draft, Round 2, #57 overall (Wizards)",2023-10-27,5233097,0
+selleja01,Jaylin Sellers,1643637,Point Guard,G,2003-06-03,,,,,,Undrafted,2026-10-21,,0
+bouyeja01,Jamaree Bouyea,1631123,Point Guard,G,1999-06-27,San Francisco,,,,,Undrafted,2023-02-10,691196,0
+nembhry01,Ryan Nembhard,1642948,Point Guard,G,2003-03-10,,,,,,Undrafted,2025-10-22,321875,0
+portecr01,Craig Porter Jr.,1641854,Point Guard,G,2000-02-26,,,,,,Undrafted,2023-10-28,5613534,0
+pottemi01,Micah Potter,1630695,Center and Power Forward,C,1998-04-06,,,,,,Undrafted,2022-01-01,1580981,0
+adamsst01,Steven Adams,203500,Center,C,1993-07-20,Pitt,2013,1,12,OKC,"2013 Draft, Round 1, #12 overall (Thunder)",2013-10-30,186090437,0
+youngch01,Chris Youngblood,1642959,Shooting Guard,G,2002-02-09,,,,,,Undrafted,2025-10-21,,0
+pierrja01,Jaron Pierre Jr.,1643555,Shooting Guard,G,2002-07-12,,2026,2,58,NOH,"2026 Draft, Round 2, #58 overall (Hornets)",2026-11-11,,0
+vincega01,Gabe Vincent,1629216,Point Guard,G,1996-06-14,UC Santa Barbara,,,,,Undrafted,2020-01-27,36484855,0
+dadiepa01,Pacôme Dadiet,1642359,Shooting Guard,G,2005-07-27,,2024,1,25,NYK,"2024 Draft, Round 1, #25 overall (Knicks)",2024-10-22,4655680,0
+willija06,Jalen Williams,1631114,"Shooting Guard, Small Forward, and Power Forward",G,2001-04-14,Santa Clara,2022,1,12,OKC,"2022 Draft, Round 1, #12 overall (Thunder)",2022-10-19,20256917,1
+edwarju01,Justin Edwards,1642348,Small Forward,F,2003-12-16,Kentucky,,,,,Undrafted,2024-11-24,2474113,0
+hopkibr01,Bryce Hopkins,1643624,Small Forward,F,2002-09-07,,2026,2,49,DEN,"2026 Draft, Round 2, #49 overall (Nuggets)",2026-10-22,,0
+leonaka01,Kawhi Leonard,202695,Small Forward,F,1991-06-29,San Diego State,2011,1,15,IND,"2011 Draft, Round 1, #15 overall (Pacers)",2011-12-26,378300910,7
+omierno01,Norchad Omier,1641807,Power Forward,F,2001-08-28,,,,,,Undrafted,2026-03-02,,0
+reedjta01,Tarris Reed Jr.,1643542,Center,C,2003-08-05,,2026,1,26,DEN,"2026 Draft, Round 1, #26 overall (Nuggets)",2026-10-20,,0
+harklej01,Elijah Harkless,1641989,Shooting Guard,G,2000-02-03,,,,,,Undrafted,2025-01-11,,0
+jonessp01,Spencer Jones,1642461,Small Forward,F,2001-06-14,Stanford,,,,,Undrafted,2024-11-02,623967,0
+durenja01,Jalen Duren,1631105,Center,C,2003-11-18,Memphis,2022,1,13,CHA,"2022 Draft, Round 1, #13 overall (Bobcats)",2022-10-19,19474944,1
+minotjo01,Josh Minott,1631169,Small Forward and Power Forward,F,2002-11-25,Memphis,2022,2,45,CHA,"2022 Draft, Round 2, #45 overall (Bobcats)",2022-11-28,7136214,0
+peatko01,Koa Peat,1643520,Power Forward,F,2007-01-20,Arizona,2026,1,30,DAL,"2026 Draft, Round 1, #30 overall (Mavericks)",2026-10-21,,0
+thornbr01,Bruce Thornton,1643570,Point Guard,G,2003-09-14,Ohio State,2026,2,31,NYK,"2026 Draft, Round 2, #31 overall (Knicks)",2026-10-21,,0
+holmgch01,Chet Holmgren,1631096,Power Forward and Center,F,2002-05-01,Gonzaga,2022,1,2,OKC,"2022 Draft, Round 1, #2 overall (Thunder)",2023-10-25,44889248,1
+jonesty01,Tyus Jones,1626145,Point Guard,G,1996-05-10,Duke,2015,1,24,CLE,"2015 Draft, Round 1, #24 overall (Cavaliers)",2015-11-10,69104496,0
+topicni01,Nikola Topić,1642260,Point Guard,G,2005-08-10,,2024,1,12,OKC,"2024 Draft, Round 1, #12 overall (Thunder)",2026-02-12,10118880,0
+carlsbr01,Branden Carlson,1642382,Center,C,1999-06-14,Utah,,,,,Undrafted,2024-11-25,496519,0
+nelsogr02,Grant Nelson,1641761,Small Forward and Power Forward,F,2002-03-18,,,,,,Undrafted,2026-02-27,73153,0
+brownko01,Kobe Brown,1641738,Power Forward,F,2000-01-01,Missouri,2023,1,30,LAC,"2023 Draft, Round 1, #30 overall (Clippers)",2023-10-25,7602120,0
+capelca01,Clint Capela,203991,Center,C,1994-05-18,,2014,1,25,HOU,"2014 Draft, Round 1, #25 overall (Rockets)",2014-11-06,137643961,0
+willija07,Jaylin Williams,1631119,Center and Power Forward,C,2002-06-29,Arkansas,2022,2,34,OKC,"2022 Draft, Round 2, #34 overall (Thunder)",2022-10-23,14470403,0
+dennira01,RayJ Dennis,1642484,Point Guard,G,2001-03-30,,,,,,Undrafted,2025-01-10,,0
+dixjo01,Josh Dix,1643717,Shooting Guard,G,2004-06-29,,,,,,Undrafted,2026-10-26,,0
+yangha01,Yang Hansen,1642905,Center,C,2005-06-26,,2025,1,16,MEM,"2025 Draft, Round 1, #16 overall (Grizzlies)",2025-10-22,4422360,0
+crawfis01,Isaiah Crawford,1642384,Small Forward,F,2001-11-01,Louisiana Tech,,,,,Undrafted,2024-12-08,,0
+swainda01,Dailyn Swain,1643517,Shooting Guard,G,2005-07-15,,2026,1,15,CHI,"2026 Draft, Round 1, #15 overall (Bulls)",2026-10-26,,0
+tshieos01,Oscar Tshiebwe,1631131,Center and Power Forward,C,1999-11-27,,,,,,Undrafted,2023-12-09,,0
+jordade01,DeAndre Jordan,201599,Center,C,1988-07-21,Texas A&M,2008,2,35,LAC,"2008 Draft, Round 2, #35 overall (Clippers)",2008-11-01,178792794,1
+steinha02,Hannes Steinbach,1643419,Power Forward,F,2006-05-01,Washington,2026,1,14,CHA,"2026 Draft, Round 1, #14 overall (Bobcats)",2026-10-23,,0
+thierad01,Adou Thiero,1642876,Small Forward and Power Forward,F,2004-05-08,,2025,2,36,NJN,"2025 Draft, Round 2, #36 overall (Nets)",2025-11-15,1272870,0
+champju01,Justin Champagnie,1630551,Small Forward,F,2001-06-29,Pitt,,,,,Undrafted,2021-10-22,5118894,0
+leverca01,Caris LeVert,1627747,Shooting Guard and Small Forward,G,1994-08-25,Michigan,2016,1,20,IND,"2016 Draft, Round 1, #20 overall (Pacers)",2016-12-07,106127278,0
+vandeja01,Jarred Vanderbilt,1629020,Power Forward,F,1999-04-03,Kentucky,2018,2,41,ORL,"2018 Draft, Round 2, #41 overall (Magic)",2019-01-25,39276892,0
+gilleja02,Ja'Kobi Gillespie,1643551,Point Guard,G,2004-03-10,,2026,2,42,SAS,"2026 Draft, Round 2, #42 overall (Spurs)",2026-10-20,,0
+mcneeli01,Liam McNeeley,1642862,Small Forward,F,2005-10-10,UConn,2025,1,29,PHO,"2025 Draft, Round 1, #29 overall (Suns)",2025-10-26,2763960,0
+smithdr01,Dru Smith,1630696,Shooting Guard,G,1997-12-30,,,,,,Undrafted,2022-10-26,4180639,0
+barnhbr01,Brooks Barnhizer,1642964,Shooting Guard,G,2002-03-02,Northwestern,2025,2,44,OKC,"2025 Draft, Round 2, #44 overall (Thunder)",2025-10-21,,0
+harrito02,Tobias Harris,202699,Power Forward and Small Forward,F,1992-07-15,Tennessee,2011,1,19,CHA,"2011 Draft, Round 1, #19 overall (Bobcats)",2012-01-07,302869074,0
+cenacch01,Chris Cenac Jr.,1643416,Power Forward,F,2007-02-01,Houston,2026,1,27,BOS,"2026 Draft, Round 1, #27 overall (Celtics)",2026-10-26,,0
+smithma02,Malachi Smith,1641869,Shooting Guard,G,1999-12-06,,,,,,Undrafted,2026-03-14,254794,0
+konanya01,Yanic Konan Niederhäuser,1642949,Center,C,2003-03-14,,2025,1,30,LAC,"2025 Draft, Round 1, #30 overall (Clippers)",2025-10-22,2743800,0
+carrca01,Cameron Carr,1643418,Shooting Guard,G,2004-11-21,,2026,1,24,NYK,"2026 Draft, Round 1, #24 overall (Knicks)",2026-11-01,,0
+flemira01,Rasheer Fleming,1642853,Power Forward,F,2004-07-10,Saint Joseph's,2025,2,31,MIN,"2025 Draft, Round 2, #31 overall (Timberwolves)",2025-10-24,1272870,0
+knechda01,Dalton Knecht,1642261,Small Forward,F,2001-04-19,,2024,1,17,LAL,"2024 Draft, Round 1, #17 overall (Lakers)",2024-10-22,7829280,0
+delarse01,Sergio de Larrea,1643547,Point Guard,G,2005-12-04,,2026,1,25,LAL,"2026 Draft, Round 1, #25 overall (Lakers)",2026-10-21,,0
+martini01,Nick Martinelli,1643568,Small Forward,F,2004-04-20,Northwestern,2026,2,55,NYK,"2026 Draft, Round 2, #55 overall (Knicks)",2026-10-21,,0
+mashaja01,Jahmai Mashack,1642942,Shooting Guard,G,2002-11-10,Tennessee,2025,2,59,HOU,"2025 Draft, Round 2, #59 overall (Rockets)",2025-11-20,,0
+reathdu01,Duop Reath,1641871,Center,C,1996-06-26,,,,,,Undrafted,2023-11-12,6221677,0
+chrisca02,Cam Christie,1642353,Shooting Guard,G,2005-07-24,Minnesota,2024,2,46,LAC,"2024 Draft, Round 2, #46 overall (Clippers)",2024-12-04,3112530,0
+cissemo01,Moussa Cissé,1630619,Center,C,2002-09-10,,,,,,Undrafted,2025-10-22,,0
+fallta01,Tacko Fall,1629605,Center,C,1995-12-10,Central Florida,,,,,Undrafted,2019-10-26,,0
+krejcvi01,Vít Krejčí,1630249,Point Guard and Shooting Guard,G,2000-06-19,,2020,2,37,WAS,"2020 Draft, Round 2, #37 overall (Wizards)",2021-10-20,7000960,0
+simsje01,Jericho Sims,1630579,Center and Power Forward,C,1998-10-20,Texas,2021,2,58,NYK,"2021 Draft, Round 2, #58 overall (Knicks)",2021-10-20,8121545,0
+tonjejo01,John Tonje,1642910,Shooting Guard,G,2001-04-23,,2025,2,53,UTA,"2025 Draft, Round 2, #53 overall (Jazz)",2026-02-24,73153,0
+wallaca01,Cason Wallace,1641717,Shooting Guard,G,2003-11-07,Kentucky,2023,1,10,DAL,"2023 Draft, Round 1, #10 overall (Mavericks)",2023-10-25,16667520,0
+anderky01,Kyle Anderson,203937,Small Forward and Power Forward,F,1993-09-20,UCLA,2014,1,30,SAS,"2014 Draft, Round 1, #30 overall (Spurs)",2014-11-06,79304113,0
+bradlja02,Jaden Bradley,1643558,Point Guard,G,2003-09-14,,2026,2,50,TOR,"2026 Draft, Round 2, #50 overall (Raptors)",2026-10-21,,0
+bradlto01,Tony Bradley,1628396,Center,C,1998-01-08,UNC,2017,1,28,LAL,"2017 Draft, Round 1, #28 overall (Lakers)",2017-11-05,16322174,0
+newelas01,Asa Newell,1642854,Power Forward,F,2005-10-05,Georgia,2025,1,23,IND,"2025 Draft, Round 1, #23 overall (Pacers)",2025-10-24,3237480,0
+pickeja02,Jalen Pickett,1629618,Shooting Guard,G,1999-10-22,,2023,2,32,IND,"2023 Draft, Round 2, #32 overall (Pacers)",2023-10-24,5821677,0
+ryanco01,Cormac Ryan,1642504,Shooting Guard,G,1998-10-26,,,,,,Undrafted,2026-03-19,,0
+whitmca01,Cam Whitmore,1641715,Small Forward,F,2004-07-08,Villanova,2023,1,20,HOU,"2023 Draft, Round 1, #20 overall (Rockets)",2023-10-25,10137000,0
+leonsma01,Malevy Leons,1642502,Small Forward,F,1999-09-23,,,,,,Undrafted,2024-11-01,126356,0
+moralal01,Alex Morales,1631457,Point Guard,G,1997-11-21,,,,,,Undrafted,2026-03-19,,0
+richani01,Nick Richards,1630208,Center and Power Forward,C,1997-11-29,Kentucky,2020,2,42,NOH,"2020 Draft, Round 2, #42 overall (Hornets)",2020-12-30,19300602,0
+mannte01,Terance Mann,1629611,Shooting Guard and Small Forward,G,1996-10-18,Florida State,2019,2,48,LAC,"2019 Draft, Round 2, #48 overall (Clippers)",2019-10-24,43731286,0
+howarje01,Jett Howard,1641724,Small Forward,F,2003-09-14,Michigan,2023,1,11,ORL,"2023 Draft, Round 1, #11 overall (Magic)",2023-10-25,15834840,0
+manntr01,Tre Mann,1630544,Point Guard,G,2001-02-03,Florida,2021,1,18,OKC,"2021 Draft, Round 1, #18 overall (Thunder)",2021-10-20,22047213,0
+mogbojo01,Jonathan Mogbo,1642367,Power Forward,F,2001-10-29,,2024,2,31,TOR,"2024 Draft, Round 2, #31 overall (Raptors)",2024-10-23,3817642,0
+nnajize01,Zeke Nnaji,1630192,Power Forward,F,2001-01-09,Arizona,2020,1,22,DEN,"2020 Draft, Round 1, #22 overall (Nuggets)",2020-12-28,28869348,0
+castlco01,Colin Castleton,1630658,Center and Power Forward,C,2000-05-25,,,,,,Undrafted,2023-11-04,421081,0
+diallal01,Alpha Diallo,1643813,Small Forward,F,1997-06-29,Providence,,,,,Undrafted,2026-10-22,,0
+looneke01,Kevon Looney,1626172,Center and Power Forward,C,1996-02-06,UCLA,2015,1,30,GSW,"2015 Draft, Round 1, #30 overall (Warriors)",2016-01-27,51317476,0
+minixri01,Riley Minix,1642434,Small Forward,F,2000-09-22,,,,,,Undrafted,2024-11-06,,0
+ruperra01,Rayan Rupert,1641712,Shooting Guard and Small Forward,G,2004-05-31,,2023,2,43,POR,"2023 Draft, Round 2, #43 overall (Trail Blazers)",2023-10-25,5365067,0
+austiza01,Zack Austin,1643113,Shooting Guard,G,2001-08-11,,,,,,Undrafted,2026-12-03,,0
+bittlna01,Nate Bittle,1642927,Center,C,2003-06-03,Oregon,,,,,Undrafted,2026-12-02,,0
+hardyja02,Jaden Hardy,1630702,Shooting Guard,G,2002-07-05,,2022,2,37,SAC,"2022 Draft, Round 2, #37 overall (Kings)",2022-10-22,10757344,0
+lawalto01,Tobi Lawal,1643588,Power Forward,F,2003-05-01,,2026,2,48,DAL,"2026 Draft, Round 2, #48 overall (Mavericks)",2026-10-23,,0
+poweldr01,Drake Powell,1642962,Shooting Guard,G,2005-09-08,UNC,2025,1,22,ATL,"2025 Draft, Round 1, #22 overall (Hawks)",2025-10-22,3372240,0
+tateja01,Jae'Sean Tate,1630256,Small Forward and Power Forward,F,1995-10-28,Ohio State,,,,,Undrafted,2020-12-26,26390656,0
+coopeca02,Carson Cooper,1643721,Power Forward,F,2004-04-09,Michigan State,,,,,Undrafted,2026-10-31,,0
+broomjo01,Johni Broome,1641780,Power Forward and Center,F,2002-07-19,,2025,2,35,PHI,"2025 Draft, Round 2, #35 overall (76ers)",2025-11-02,1272870,0
+lopezka01,Karim López,1643510,Small Forward,F,2007-04-12,,2026,1,21,DET,"2026 Draft, Round 1, #21 overall (Pistons)",2026-10-29,,0
+weslebl01,Blake Wesley,1631104,Shooting Guard,G,2003-03-16,Notre Dame,2022,1,25,SAS,"2022 Draft, Round 1, #25 overall (Spurs)",2022-10-28,13158132,0
+awakato01,Tobe Awaka,1643591,Power Forward,F,2004-01-30,,,,,,Undrafted,2026-10-21,,0
+gillan01,Anthony Gill,1630264,Power Forward,F,1992-10-17,,,,,,Undrafted,2020-12-29,10783584,0
+jamesbr02,Bronny James,1642355,Shooting Guard,G,2004-10-06,USC,2024,2,55,LAL,"2024 Draft, Round 2, #55 overall (Lakers)",2024-10-22,3112530,0
+loveca01,Caleb Love,1631126,Shooting Guard,G,2001-09-27,,,,,,Undrafted,2025-10-27,,0
+enarutr01,Tristan Enaruna,1642400,Small Forward,F,2001-06-26,,,,,,Undrafted,2026-02-01,,0
+finnedo01,Dorian Finney-Smith,1627827,Power Forward and Small Forward,F,1993-05-04,Florida,,,,,Undrafted,2016-10-26,69897056,0
+johnsaj01,AJ Johnson,1642358,Shooting Guard,G,2004-12-01,,2024,1,23,MIL,"2024 Draft, Round 1, #23 overall (Bucks)",2024-10-23,5885774,0
+karabal01,Alex Karaban,1642284,Small Forward,F,2002-11-11,UConn,2026,1,29,CLE,"2026 Draft, Round 1, #29 overall (Cavaliers)",2026-10-21,,0
+loverla01,Lawson Lovering,1643133,Center,C,2003-05-09,,,,,,Undrafted,2026-02-11,87784,0
+okparfe01,Felix Okpara,1643590,Center,C,2004-04-20,,2026,2,46,ORL,"2026 Draft, Round 2, #46 overall (Magic)",2026-10-23,,0
+jonesda06,David Jones García,1642357,Small Forward,F,2001-11-24,,,,,,Undrafted,2025-10-22,,0
+jonesis01,Isaac Jones,1642403,Power Forward,F,2000-07-11,,,,,,Undrafted,2024-10-28,2108334,0
+princta02,Taurean Prince,1627752,Power Forward and Small Forward,F,1994-03-22,Baylor,2016,1,12,UTA,"2016 Draft, Round 1, #12 overall (Jazz)",2016-10-27,53201959,0
+reeseju01,Julian Reese,1642882,Center and Power Forward,C,2003-06-30,Maryland,,,,,Undrafted,2026-03-02,,0
+sarafbe01,Ben Saraf,1642879,Shooting Guard,G,2006-04-14,,2025,1,26,NJN,"2025 Draft, Round 1, #26 overall (Nets)",2025-10-22,2884560,0
+nickety01,Tyler Nickel,1643589,Small Forward,F,2003-09-05,,2026,2,47,PHO,"2026 Draft, Round 2, #47 overall (Suns)",2026-11-25,,0
+spencpa01,Pat Spencer,1630311,Point Guard,G,1996-07-04,,,,,,Undrafted,2024-02-25,1296614,0
+diama01,Malik Dia,1643738,Power Forward,F,2004-02-04,,,,,,Undrafted,2026-11-13,,0
+evansis01,Isaiah Evans,1642912,Shooting Guard,G,2005-12-06,Duke,2026,2,33,NJN,"2026 Draft, Round 2, #33 overall (Nets)",2026-10-21,,0
+bilodty01,Tyler Bilodeau,1643548,Power Forward,F,2004-04-17,,2026,2,43,NJN,"2026 Draft, Round 2, #43 overall (Nets)",2026-12-07,,0
+holmeda01,DaRon Holmes,1641747,Power Forward,F,2002-08-15,Dayton,2024,1,22,PHO,"2024 Draft, Round 1, #22 overall (Suns)",2025-10-25,6284400,0
+knuepko01,Kon Knueppel,1642851,Small Forward,F,2005-08-03,Duke,2025,1,4,CHA,"2025 Draft, Round 1, #4 overall (Bobcats)",2025-10-22,10015680,0
+sheppbe01,Ben Sheppard,1641767,Shooting Guard,G,2001-07-16,Belmont,2023,1,26,IND,"2023 Draft, Round 1, #26 overall (Pacers)",2023-10-25,7991760,0
+wilsoja03,Jalen Wilson,1630592,Power Forward,F,2000-11-04,Kansas,2023,2,51,NJN,"2023 Draft, Round 2, #51 overall (Nets)",2023-11-01,4963534,0
+donaltr01,Tre Donaldson,1643621,Point Guard,G,2003-12-11,,,,,,Undrafted,2026-11-14,,0
+manonch01,Chris Mañon,1643024,Shooting Guard,G,2001-12-09,,,,,,Undrafted,2025-10-26,,0
+markobo01,Bogoljub Markovic,1642881,Power Forward,F,2005-07-12,,2025,2,47,MIL,"2025 Draft, Round 2, #47 overall (Bucks)",2026-10-28,,0
+mitchdi01,Dillon Mitchell,1641759,Small Forward,F,2003-10-03,,2026,2,40,BOS,"2026 Draft, Round 2, #40 overall (Celtics)",2026-11-02,,0
+peterdr01,Drew Peterson,1641809,Power Forward,F,1999-11-09,,,,,,Undrafted,2023-12-23,,0
+plumlma01,Mason Plumlee,203486,Center,C,1990-03-05,Duke,2013,1,22,NJN,"2013 Draft, Round 1, #22 overall (Nets)",2013-11-03,82727314,0
+terryda01,Dalen Terry,1631207,Shooting Guard,G,2002-07-12,Arizona,2022,1,18,CHI,"2022 Draft, Round 1, #18 overall (Bulls)",2022-10-22,15577689,0
+willico04,Cody Williams,1642262,Shooting Guard,G,2004-11-20,Colorado,2024,1,10,UTA,"2024 Draft, Round 1, #10 overall (Jazz)",2024-10-23,11211600,0
+diopkh01,Khalifa Diop,1631215,Center,C,2002-01-15,,2022,2,39,CLE,"2022 Draft, Round 2, #39 overall (Cavaliers)",2026-12-03,,0
+ukomajo01,John Ukomadu,1642578,Small Forward,F,2001-10-30,,,,,,Undrafted,2026-12-14,,0
+aidoojo01,Jonas Aidoo,1643265,Center,C,2002-12-10,,,,,,Undrafted,2026-11-23,,0
+akinsja01,Jaden Akins,1643022,Shooting Guard,G,2003-02-25,Michigan State,,,,,Undrafted,2026-10-25,,0
+beekmre01,Reece Beekman,1641736,Point Guard,G,2001-10-08,Virginia,,,,,Undrafted,2024-10-29,,0
+brownma05,Maliq Brown,1643576,Power Forward,F,2003-11-16,,2026,2,44,SAS,"2026 Draft, Round 2, #44 overall (Spurs)",2026-10-20,,0
+bufkiko01,Kobe Bufkin,1641723,Shooting Guard,G,2003-09-21,Michigan,2023,1,15,ATL,"2023 Draft, Round 1, #15 overall (Hawks)",2023-10-29,14005547,0
+cartede02,Devin Carter,1642269,Point Guard,G,2002-03-18,,2024,1,13,SAC,"2024 Draft, Round 1, #13 overall (Kings)",2025-01-03,9612720,0
+furphjo01,Johnny Furphy,1642277,Shooting Guard,G,2004-12-08,Kansas,2024,2,35,SAS,"2024 Draft, Round 2, #35 overall (Spurs)",2024-10-25,3806219,0
+hallpj01,PJ Hall,1641790,Center,C,2002-02-21,Clemson,,,,,Undrafted,2024-11-17,,0
+ingraha01,Harrison Ingram,1631127,Small Forward,F,2002-11-27,,2024,2,48,SAS,"2024 Draft, Round 2, #48 overall (Spurs)",2024-11-06,,0
+jeffejo01,Joshua Jefferson,1643538,Power Forward,F,2003-11-21,,2026,1,28,MIN,"2026 Draft, Round 1, #28 overall (Timberwolves)",2026-10-25,,0
+johnske10,Keshad Johnson,1642352,Small Forward,F,2001-06-23,,,,,,Undrafted,2024-12-02,2680260,0
+timmedr01,Drew Timme,1631166,Power Forward,F,2000-09-09,Gonzaga,,,,,Undrafted,2025-03-28,2068432,0
+udehjer01,Ernest Udeh Jr.,1643640,Center,C,2004-01-08,,,,,,Undrafted,2026-12-06,,0
+william01,Amari Williams,1642873,Power Forward and Center,F,2002-01-28,,2025,2,46,ORL,"2025 Draft, Round 2, #46 overall (Magic)",2025-10-24,490128,0
+zikarro01,Rocco Zikarsky,1642911,Center,C,2006-07-11,,2025,2,45,CHI,"2025 Draft, Round 2, #45 overall (Bulls)",2026-02-22,,0
+sharpsh01,Shaedon Sharpe,1631101,Shooting Guard,G,2003-05-30,Kentucky - attended but did not play,2022,1,7,POR,"2022 Draft, Round 1, #7 overall (Trail Blazers)",2022-10-19,27340903,0
+divindo01,Donte DiVincenzo,1628978,Shooting Guard,G,1997-01-31,Villanova,2018,1,17,MIL,"2018 Draft, Round 1, #17 overall (Bucks)",2018-10-17,51941790,0
+westbru01,Russell Westbrook,201566,Point Guard and Small Forward,G,1988-11-12,UCLA,2008,1,4,OKC,"2008 Draft, Round 1, #4 overall (Thunder)",2008-10-29,350531220,9
+butleji01,Jimmy Butler,202710,"Small Forward, Shooting Guard, and Power Forward",F,1989-09-14,,2011,1,30,CHI,"2011 Draft, Round 1, #30 overall (Bulls)",2012-01-01,366698853,6
+moodymo01,Moses Moody,1630541,Shooting Guard,G,2002-05-31,Arkansas,2021,1,14,GSW,"2021 Draft, Round 1, #14 overall (Warriors)",2021-10-19,28598064,0
+willima07,Mark Williams,1631109,Center,C,2001-12-16,Duke,2022,1,15,CHA,"2022 Draft, Round 1, #15 overall (Bobcats)",2022-10-19,18001011,0
+brownbr01,Bruce Brown,1628971,"Point Guard, Small Forward, and Shooting Guard",G,1996-08-15,Miami (FL),2018,2,42,DET,"2018 Draft, Round 2, #42 overall (Pistons)",2018-10-17,62430553,0
+millejo02,Jordan Miller,1641757,Small Forward,F,2000-01-23,,2023,2,48,LAC,"2023 Draft, Round 2, #48 overall (Clippers)",2023-10-25,1762637,0
+valanjo01,Jonas Valančiūnas,202685,Center,C,1992-05-06,,2011,1,5,TOR,"2011 Draft, Round 1, #5 overall (Raptors)",2012-10-31,157305025,0
+porzikr01,Kristaps Porziņģis,204001,Center and Power Forward,C,1995-08-02,,2015,1,4,NYK,"2015 Draft, Round 1, #4 overall (Knicks)",2015-10-28,236903094,1
+vukcetr01,Tristan Vukcevic,1641774,Center,C,2003-03-11,,2023,2,42,WAS,"2023 Draft, Round 2, #42 overall (Wizards)",2024-03-23,5282035,0
+dilliro01,Rob Dillingham,1642265,Point Guard,G,2005-01-04,Kentucky,2024,1,8,SAS,"2024 Draft, Round 1, #8 overall (Spurs)",2024-11-02,12839040,0
+tomlina01,Nae'Qwan Tomlin,1641772,Power Forward,F,2000-12-10,,,,,,Undrafted,2025-02-20,784653,0
+yabusgu01,Guerschon Yabusele,1627824,Center and Power Forward,C,1995-12-17,,2016,1,16,BOS,"2016 Draft, Round 1, #16 overall (Celtics)",2017-10-20,15619839,0
+watkija01,Jamir Watkins,1642364,Shooting Guard,G,2001-07-06,,2025,2,43,UTA,"2025 Draft, Round 2, #43 overall (Jazz)",2025-10-28,1131970,0
+gueyemo02,Mouhamed Gueye,1631243,Power Forward,F,2002-11-09,Washington State,2023,2,39,CHA,"2023 Draft, Round 2, #39 overall (Bobcats)",2023-10-29,5233097,0
+coopesh01,Sharife Cooper,1630536,Point Guard,G,2001-06-11,Auburn,2021,2,48,ATL,"2021 Draft, Round 2, #48 overall (Hawks)",2021-10-21,103550,0
+iveyja01,Jaden Ivey,1631093,Shooting Guard,G,2002-02-13,Purdue,2022,1,5,DET,"2022 Draft, Round 1, #5 overall (Pistons)",2022-10-19,32951083,0
+agbajoc01,Ochai Agbaji,1630534,Shooting Guard,G,2000-04-20,Kansas,2022,1,14,CLE,"2022 Draft, Round 1, #14 overall (Cavaliers)",2022-10-19,18726365,0
+holidaa01,Aaron Holiday,1628988,Point Guard,G,1996-09-30,UCLA,2018,1,23,IND,"2018 Draft, Round 1, #23 overall (Pacers)",2018-10-17,21297421,0
+willivi01,Vince Williams Jr.,1631246,Shooting Guard and Point Guard,G,2000-08-30,VCU,2022,2,47,MEM,"2022 Draft, Round 2, #47 overall (Grizzlies)",2022-10-22,6654588,0
+batumni01,Nicolas Batum,201587,"Small Forward, Power Forward, and Shooting Guard",F,1988-12-14,,2008,1,25,HOU,"2008 Draft, Round 1, #25 overall (Rockets)",2008-10-28,208712859,0
+martity01,Tyrese Martin,1631213,Shooting Guard,G,1999-03-07,,2022,2,51,GSW,"2022 Draft, Round 2, #51 overall (Warriors)",2022-10-23,3845531,0
+russeda01,D'Angelo Russell,1626156,Point Guard,G,1996-02-23,Ohio State,2015,1,2,LAL,"2015 Draft, Round 1, #2 overall (Lakers)",2015-10-28,182028478,1
+loveke01,Kevin Love,201567,Power Forward and Center,F,1988-09-07,UCLA,2008,1,5,MEM,"2008 Draft, Round 1, #5 overall (Grizzlies)",2008-10-29,280173517,5
+konchjo01,John Konchar,1629723,Shooting Guard and Small Forward,G,1996-03-22,Purdue-Fort Wayne,,,,,Undrafted,2019-11-09,21330000,0
+anthoco01,Cole Anthony,1630175,Point Guard,G,2000-05-15,UNC,2020,1,15,ORL,"2020 Draft, Round 1, #15 overall (Magic)",2020-12-23,34784245,0
+pendano01,Noah Penda,1642869,Small Forward,F,2005-01-07,,2025,2,32,BOS,"2025 Draft, Round 2, #32 overall (Celtics)",2025-10-27,1272870,0
+thompet01,Ethan Thompson,1630679,Shooting Guard,G,1999-05-04,Oregon State,,,,,Undrafted,2025-12-01,,0
+eubandr01,Drew Eubanks,1629234,Center and Power Forward,C,1997-02-01,Oregon State,,,,,Undrafted,2018-10-20,15339362,0
+poweldw01,Dwight Powell,203939,Center and Power Forward,C,1991-07-20,Stanford,2014,2,45,CHA,"2014 Draft, Round 2, #45 overall (Bobcats)",2014-11-14,83861520,0
+etienty01,Tyson Etienne,1630623,Point Guard,G,1999-09-17,Wichita State,,,,,Undrafted,2025-03-28,,0
+wallake01,Keaton Wallace,1630811,Point Guard,G,1999-02-26,Texas-San Antonio,,,,,Undrafted,2024-10-27,2296274,0
+smithni01,Nick Smith Jr.,1641733,Shooting Guard,G,2004-04-18,Arkansas,2023,1,27,CHA,"2023 Draft, Round 1, #27 overall (Bobcats)",2023-10-25,7775037,0
+peterta01,Taelon Peter,1643007,Shooting Guard,G,2002-02-27,,2025,2,54,IND,"2025 Draft, Round 2, #54 overall (Pacers)",2025-10-23,,0
+hinsobl01,Blake Hinson,1642396,Small Forward,F,1999-12-26,,,,,,Undrafted,2026-02-12,,0
+chandke01,Kennedy Chandler,1631113,Point Guard,G,2002-09-16,Tennessee,2022,2,38,SAS,"2022 Draft, Round 2, #38 overall (Spurs)",2022-10-22,5175023,0
+mcderdo01,Doug McDermott,203926,Small Forward and Power Forward,F,1992-01-03,Creighton,2014,1,11,DEN,"2014 Draft, Round 1, #11 overall (Nuggets)",2014-10-29,78070228,0
+payneca01,Cameron Payne,1626166,Point Guard and Shooting Guard,G,1994-08-08,Murray State,2015,1,14,OKC,"2015 Draft, Round 1, #14 overall (Thunder)",2015-11-01,35920958,0
+joneska03,Kam Jones,1642880,Shooting Guard,G,2002-02-25,Marquette,2025,2,38,SAS,"2025 Draft, Round 2, #38 overall (Spurs)",2025-12-22,1272870,0
+balllo01,Lonzo Ball,1628366,Point Guard,G,1997-10-27,UCLA,2017,1,2,LAL,"2017 Draft, Round 1, #2 overall (Lakers)",2017-10-19,123471622,0
+sochaje01,Jeremy Sochan,1631110,Power Forward,F,2003-05-20,Baylor,2022,1,9,SAS,"2022 Draft, Round 1, #9 overall (Spurs)",2022-10-19,23825373,0
+coffeam01,Amir Coffey,1629599,Shooting Guard and Small Forward,G,1997-06-17,Minnesota,,,,,Undrafted,2019-12-31,13449762,0
+liddeej01,E.J. Liddell,1630604,Power Forward,F,2000-12-18,Ohio State,2022,2,41,NOH,"2022 Draft, Round 2, #41 overall (Hornets)",2023-10-28,3215565,0
+phillju01,Julian Phillips,1641763,Small Forward,F,2003-11-05,Tennessee,2023,2,35,BOS,"2023 Draft, Round 2, #35 overall (Celtics)",2023-10-25,5713534,0
+isaacjo01,Jonathan Isaac,1628371,Power Forward,F,1997-10-03,Florida State,2017,1,6,ORL,"2017 Draft, Round 1, #6 overall (Magic)",2017-10-18,114524406,0
+olynyke01,Kelly Olynyk,203482,Center and Power Forward,C,1991-04-19,Gonzaga,2013,1,13,DAL,"2013 Draft, Round 1, #13 overall (Mavericks)",2013-10-30,119998646,0
+burtoty01,Tyler Burton,1631174,Small Forward,F,2000-02-11,,,,,,Undrafted,2026-03-12,146306,0
+branhma01,Malaki Branham,1631103,Shooting Guard and Point Guard,G,2003-05-12,Ohio State,2022,1,20,SAS,"2022 Draft, Round 1, #20 overall (Spurs)",2022-10-30,14177433,0
+harriga01,Gary Harris,203914,Shooting Guard,G,1994-09-14,Michigan State,2014,1,19,CHI,"2014 Draft, Round 1, #19 overall (Bulls)",2014-11-14,118446768,0
+hayeski01,Killian Hayes,1630165,Point Guard,G,2001-07-27,,2020,1,7,DET,"2020 Draft, Round 1, #7 overall (Pistons)",2020-12-23,24960085,0
+mbengbe01,Bez Mbeng,1643016,Shooting Guard,G,2003-05-02,Yale,,,,,Undrafted,2026-03-13,219459,0
+hukpoar01,Ariel Hukporti,1630574,Center,C,2002-04-12,,2024,2,58,DAL,"2024 Draft, Round 2, #58 overall (Mavericks)",2024-10-22,3019426,0
+poulajo01,John Poulakidas,1642967,Shooting Guard,G,2003-04-04,Yale,,,,,Undrafted,2026-03-03,,0
+jacksan01,Andre Jackson Jr.,1641748,Shooting Guard,G,2001-11-13,UConn,2023,2,36,ORL,"2023 Draft, Round 2, #36 overall (Magic)",2023-10-29,5233097,0
+willije02,Nate Williams,1631466,Shooting Guard,G,1999-02-12,Buffalo,,,,,Undrafted,2023-04-02,568525,0
+connapa01,Pat Connaughton,1626192,Shooting Guard and Small Forward,G,1993-01-06,Notre Dame,2015,2,41,NJN,"2015 Draft, Round 2, #41 overall (Nets)",2015-10-30,51822581,0
+lawsoaj01,A.J. Lawson,1630639,Shooting Guard,G,2000-07-15,South Carolina,,,,,Undrafted,2022-11-16,1126394,0
+robinje02,Jeremiah Robinson-Earl,1630526,Power Forward and Center,F,2000-11-03,Villanova,2021,2,32,NYK,"2021 Draft, Round 2, #32 overall (Knicks)",2021-10-20,9503088,0
+whiteda01,Dariq Whitehead,1641727,Small Forward,F,2004-08-01,Duke,2023,1,22,NJN,"2023 Draft, Round 1, #22 overall (Nets)",2023-11-25,9474810,0
+beaucma01,MarJon Beauchamp,1630699,Small Forward,F,2000-10-12,Yakima Valley Community College,2022,1,24,MIL,"2022 Draft, Round 1, #24 overall (Bucks)",2022-10-22,7828320,0
+walljo01,John Wall,202322,Point Guard,G,1990-09-06,Kentucky,2010,1,1,WAS,"2010 Draft, Round 1, #1 overall (Wizards)",2010-10-28,286753135,5
