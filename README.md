@@ -1,30 +1,44 @@
 # NFL Bag Getters
 
-How much do NFL teams pay for production? This project lines up what players were paid
-(from [Over The Cap](https://overthecap.com)) with what they did on the field (from
-[nflverse](https://github.com/nflverse)) and ranks who got the biggest bag per touchdown,
-per win, per start and more.
+How much do teams pay for production? This project lines up what players were paid with
+what they did on the field and ranks who got the biggest bag per touchdown, per win share,
+per win, per start and more. It covers two leagues, on the same pay-versus-production model:
 
-**The initial focus is quarterbacks.** Every script, dataset and view so far covers QBs.
-The plan is to keep building out to more positions (running backs, receivers, edge
-rushers and so on) on the same pay-versus-production model.
+- **NFL quarterbacks:** pay from [Over The Cap](https://overthecap.com), production from
+  [nflverse](https://github.com/nflverse). The plan is to keep building out to more positions
+  (running backs, receivers, edge rushers and so on).
+- **NBA players:** salaries, contracts and stats from
+  [Basketball-Reference](https://www.basketball-reference.com), this season's games from
+  [sportsdataverse](https://github.com/sportsdataverse). Same seasons as the NFL side
+  (1999-2000 on); all positions, since every NBA player plays both ends.
 
 ## The dashboard
 
 **Live site: https://teinsidler.github.io/nfl-bag-getters/**
 
-The dashboard has two views:
+Two pages, NFL quarterbacks (`index.html`) and NBA players (`nba.html`), linked by a switch
+above the title. Each has two views:
 
-- **Quarterbacks:** pay vs production leaderboards (TDs, yards, EPA, starts, wins, WPA,
-  turnovers and more), playoff records, dead cap, contract tables and a page per QB.
-- **Teams:** a Sankey of where each franchise's quarterback money went for a season or a
-  range of seasons, colored by role (starter, spot starter, backup, dead cap), deal type
-  or how the QB arrived (drafted, signed, traded for).
+- **Players (Quarterbacks on the NFL page):** pay vs production leaderboards, a scatter
+  against the league rate, playoff tables, dead money, contract tables and a profile per
+  player with season-by-season money and production and this season's game log.
+  NFL production: TDs, yards, EPA, starts, wins, WPA, turnovers and more. NBA production:
+  win shares, points, VORP, games, starts, minutes, rebounds, assists, 3-pointers and
+  turnovers, from the regular season, the playoffs or both. NBA filters: position, seasons
+  as a starter, championships and minimum minutes.
+- **Teams:** a Sankey of where each franchise's money went for a season or a range of
+  seasons, from deal type through role to player, colored by role, deal type or how the
+  player arrived (drafted, signed, traded for). NFL roles: starter, spot starter, backup,
+  dead cap. NBA roles: starter, rotation, bench, didn't play, dead money after a waiver;
+  NBA deal types: rookie, max-level, veteran, near-minimum.
 
 It is a static site: plain HTML, CSS and JavaScript in `site/` (no build tools), with d3
-vendored in `site/vendor/`. `site/js/runtime.js` loads `data/*.json` and redraws the views in
-`site/js/views/` when a control changes. Season ranges and the current salary cap come from
-`data/dashboard/meta.json`, so a new season needs no front-end edits.
+vendored in `site/vendor/`. `site/js/runtime.js` loads a page's JSON and redraws its views
+when a control changes: `site/js/views/` for the NFL page (data in `data/dashboard/`),
+`site/js/nba/` for the NBA page (data in `data/dashboard/nba/`, named in
+`site/js/nba/config.js`). `site/js/shared.js` holds the formatting and motion helpers both
+use. Season ranges and the current salary cap come from each page's `meta.json`, so a new
+season needs no front-end edits.
 Ongoing work is tracked in [`planning/REFACTOR_PLAN.md`](planning/REFACTOR_PLAN.md).
 
 ### Run it locally
@@ -55,7 +69,9 @@ Every push to `main` that touches `site/`, `data/dashboard/` or the build runs
 python3 export_standalone.py   # writes qb_bag_getters.html, ~4.6 MB, opens without a server
 ```
 
-## Data pipeline
+The offline copy is the NFL page only.
+
+## Data pipeline (NFL)
 
 Requires Python 3.9+ (`pip install -r requirements.txt`). Run in this order:
 
@@ -86,7 +102,39 @@ are not committed.
 
 Each March, update `LEAGUE_CAP` in `build_dashboard_data.py` to the new league cap.
 
+## Data pipeline (NBA)
+
+The scripts live in `nba/`. Run in this order:
+
+| Step | Script | Writes |
+| --- | --- | --- |
+| 1 | `nba/fetch_bbref.py` | `data/bbref_html/` (cached Basketball-Reference pages: seasons, payrolls, players) |
+| 2 | `nba/parse_bbref.py` | `data/nba/*.csv`: players, salaries, stats, transactions, team seasons, cap history, current contracts |
+| 3 | `nba/fetch_game_logs.py` | `data/nba/game_log.csv` (this season's box scores from sportsdataverse) |
+| 4 | `nba/build_dashboard_data.py` | `data/dashboard/nba/*.json` (what `nba.html` reads) |
+
+Step 1 works backwards from the current season to 1999-2000, so a run that stops early still
+leaves the latest seasons complete. Basketball-Reference asks for at least 3 seconds between
+requests and blocks clients that send more than about 20 a minute, so the fetcher waits 3.5
+seconds or more between requests and stops on HTTP 429 (blocks can last a day; rerun later and
+it picks up from the cache). A first full run downloads about 2,800 pages, around three hours.
+It never requests the game-log, splits, on/off, lineup or shooting pages that Basketball-Reference's
+robots.txt rules out; game logs come from sportsdataverse instead.
+
+**During the season:**
+
+```bash
+python3 nba/refresh_current_season.py   # ~35 min; then commit data/ and push
+```
+
+It re-downloads this season's league pages, every team's payroll page and the page of
+everyone who has played this season, then this season's game logs, and rebuilds
+`data/dashboard/nba/`. The salary cap comes from Basketball-Reference's cap history, so a new
+season needs no edits. `data/bbref_html/` and `data/sdv_cache/` are not committed.
+
 ## Coverage and caveats
+
+### NFL
 
 - Stats start in 1999 (nflverse play-by-play). Paid seasons before that have no production.
 - Trades and pickups: when a quarterback changes teams mid-season, Over The Cap files the
@@ -98,10 +146,32 @@ Each March, update `LEAGUE_CAP` in `build_dashboard_data.py` to the new league c
 - Contract figures are Over The Cap's. Cash paid includes signing bonuses in the year paid;
   cap numbers prorate them.
 
+### NBA
+
+- Salaries are Basketball-Reference's season-by-season figures, which it describes as a mix
+  of salaries and cap figures. This season's come from its team payroll pages, since player
+  salary histories stop at last season.
+- Basketball-Reference lists a traded player's season under the team he finished with. The
+  dashboard splits it between the teams by the days of the regular season he spent with each.
+- Contracts are pieced together from each player's transaction list (draft, signing,
+  extension, two-way deal) and what each season paid. Some deals are missing from those lists,
+  so seasons after a rookie deal with no recorded contract show as "Not on record". Contract
+  totals are what was paid, not the value announced at signing.
+- Dead money is salary paid by a team that had already waived the player (including later
+  seasons of a stretched salary). Traded salary moves with the player, so trades leave none.
+- Deal types are set per season: a first-round pick's four rookie-scale seasons (or a
+  second-round or undrafted player's first contract) are rookie deals; after that, 22% of the
+  cap or more is max-level pay and 2.4% or less is near-minimum pay.
+- Seasons with no salary on record (some 10-day contracts) are left out of the money rankings.
+
 `research/` holds one-off analyses, such as how fourth-quarter comebacks and
 game-winning drives are detected.
 
 ## Credits
 
-- Contract data: [Over The Cap](https://overthecap.com)
-- Stats, play-by-play and game data: [nflverse](https://github.com/nflverse)
+- NFL contract data: [Over The Cap](https://overthecap.com)
+- NFL stats, play-by-play and game data: [nflverse](https://github.com/nflverse)
+- NBA salaries, contracts, stats, standings and transactions:
+  [Basketball-Reference](https://www.basketball-reference.com) (Sports Reference)
+- NBA box scores and player id crosswalk: [sportsdataverse](https://github.com/sportsdataverse)
+  (CC BY 4.0)

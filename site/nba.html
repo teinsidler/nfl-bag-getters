@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en" class="is-loading">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NBA Bag Getters: player pay vs production</title>
+<meta name="description" content="Who got the biggest bag? NBA salaries against production from Basketball-Reference: cost per win share, point, minute and more, plus where every team's payroll went.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%B0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/glass.css">
+<script defer src="vendor/d3.v7.8.5.min.js"></script>
+<script defer src="js/nba/config.js"></script>
+<script defer src="js/runtime.js"></script>
+<script defer src="js/shared.js"></script>
+<script defer src="js/nba/core.js"></script>
+<script defer src="js/nba/league.js"></script>
+<script defer src="js/nba/player.js"></script>
+<script defer src="js/nba/teams.js"></script>
+</head>
+<body>
+<main id="dash-root">
+<p id="load-error" class="site-error" role="alert" hidden></p>
+<div class="bg">
+  <header id="intro">
+    <nav class="bg-sport" aria-label="Sport">
+      <a href="./">NFL quarterbacks</a>
+      <a href="nba.html" aria-current="page">NBA players</a>
+    </nav>
+    <h1>NBA Bag Getters</h1>
+    <p class="bg-fresh" data-draw="fresh" data-source="meta"></p>
+    <p class="bg-lede bg-only-players" data-draw="lede">—</p>
+    <p class="bg-sub bg-only-players">Salaries and stats from Basketball-Reference (1999-2000 on), this season's games from sportsdataverse. Pick how to count the money and the production, and the dashboard ranks every player by what teams paid for each unit they delivered. Tap any player to see their money against their play, season by season.</p>
+    <p class="bg-sub bg-only-teams" hidden>Salaries from Basketball-Reference. Pick a team and a range of seasons to see where its payroll went: to starters, rotation players, the end of the bench, players who didn't play, or dead money for players it had already waived. Tap a player to open their profile.</p>
+  </header>
+
+  <nav class="bg-seg bg-viewseg" role="group" aria-label="View">
+    <button type="button" data-view="players" aria-pressed="true">Players</button>
+    <button type="button" data-view="teams" aria-pressed="false">Teams</button>
+  </nav>
+
+  <section class="bg-card bg-controls" id="controls" aria-label="Filters">
+    <div class="bg-field bg-controls-wide">
+      <span id="mode-label">Contracts counted</span>
+      <div class="bg-seg" role="group" aria-labelledby="mode-label">
+        <button type="button" data-mode="all" aria-pressed="true">All contracts</button>
+        <button type="button" data-mode="veteran" aria-pressed="false">No rookie deals</button>
+        <button type="button" data-mode="rookie" aria-pressed="false">Rookie deals only</button>
+      </div>
+    </div>
+    <label class="bg-field"><span>Money</span>
+      <select class="dash-select" id="money">
+        <option value="cash">Salary paid</option>
+        <option value="cash_adj" data-captext="Salary, in {y} cap dollars">Salary, in 2026-27 cap dollars</option>
+        <option value="cap_share">Share of the salary cap</option>
+        <option value="dead">Dead money (paid after a waiver)</option>
+      </select>
+    </label>
+    <label class="bg-field bg-only-players"><span>Production</span>
+      <select class="dash-select" id="perf">
+        <option value="ws">Win shares</option>
+        <option value="pts">Points</option>
+        <option value="vorp">VORP (value over replacement)</option>
+        <option value="games">Games played</option>
+        <option value="gs">Games started</option>
+        <option value="mp">Minutes played</option>
+        <option value="trb">Rebounds</option>
+        <option value="ast">Assists</option>
+        <option value="fg3">3-pointers made</option>
+        <option value="tov">Turnovers</option>
+      </select>
+    </label>
+    <div class="bg-field bg-field-span2"><span id="years-label">Seasons</span>
+      <div class="bg-years" role="group" aria-labelledby="years-label">
+        <select class="dash-select" id="from" aria-label="First season"></select>
+        <span aria-hidden="true">to</span>
+        <select class="dash-select" id="to" aria-label="Last season"></select>
+      </div>
+    </div>
+    <div class="bg-field bg-controls-wide bg-only-players"><span id="part-label">Games counted</span>
+      <div class="bg-seg" role="group" aria-labelledby="part-label">
+        <button type="button" data-part="reg" aria-pressed="true">Regular season</button>
+        <button type="button" data-part="post" aria-pressed="false">Playoffs</button>
+        <button type="button" data-part="all" aria-pressed="false">Both</button>
+      </div>
+      <small class="bg-hint" data-draw="part-note">—</small>
+    </div>
+    <label class="bg-field bg-only-players"><span>Look up a player</span>
+      <select class="dash-select" id="pick" data-draw="pick" data-source="players"></select>
+    </label>
+    <label class="bg-field bg-only-players"><span>Position</span>
+      <select class="dash-select" id="pos">
+        <option value="any">Any position</option>
+        <option value="G">Guards</option>
+        <option value="F">Forwards</option>
+        <option value="C">Centers</option>
+      </select>
+    </label>
+    <label class="bg-field bg-only-players"><span>Seasons as a starter</span>
+      <select class="dash-select" id="minstart">
+        <option value="0">Any</option>
+        <option value="1">1+</option>
+        <option value="3">3+</option>
+        <option value="5">5+</option>
+        <option value="8">8+</option>
+        <option value="10">10+</option>
+      </select>
+    </label>
+    <label class="bg-field bg-only-players"><span>Championships</span>
+      <select class="dash-select" id="title">
+        <option value="any">Any player</option>
+        <option value="finals">Played in the Finals</option>
+        <option value="won">Won a title</option>
+        <option value="won2">Won 2 or more</option>
+        <option value="none">Never played in the Finals</option>
+      </select>
+    </label>
+    <label class="bg-field bg-only-players"><span>Minimum minutes</span>
+      <select class="dash-select" id="minmp">
+        <option value="0">Any</option>
+        <option value="500">500+</option>
+        <option value="2000">2,000+</option>
+        <option value="5000">5,000+</option>
+        <option value="10000">10,000+</option>
+        <option value="20000">20,000+</option>
+      </select>
+    </label>
+  </section>
+
+  <section class="bg-card bg-qb bg-section" id="player" hidden aria-live="polite">
+    <div class="bg-qb-head">
+      <div>
+        <h2 data-draw="pl-name">—</h2>
+        <p class="bg-sub" data-draw="pl-entry">—</p>
+      </div>
+      <button type="button" class="bg-close" id="player-close">Close</button>
+    </div>
+    <div class="bg-qb-tiles" data-draw="pl-tiles"></div>
+    <p class="bg-sub" data-draw="pl-verdict">—</p>
+    <div>
+      <h2>Salary by season</h2>
+      <p class="bg-sub" data-draw="pl-money-note">—</p>
+      <div class="bg-mini" data-draw="pl-money" data-source="seasons"></div>
+    </div>
+    <div>
+      <h2 data-draw="pl-perf-title">—</h2>
+      <div class="bg-mini" data-draw="pl-perf" data-source="seasons"></div>
+    </div>
+    <div>
+      <h2>Season by season</h2>
+      <div class="bg-tablewrap">
+        <table class="bg-table" data-source="seasons" data-row-key="pid,season,code">
+          <thead><tr>
+            <th data-field="season">Season</th>
+            <th data-field="team" class="bg-hide-sm">Team</th>
+            <th data-field="cls">Deal</th>
+            <th data-field="salary" class="num">Salary</th>
+            <th data-field="cap_pct" class="num bg-hide-sm">% cap</th>
+            <th data-field="role" class="bg-hide-sm">Role</th>
+            <th data-field="g" class="num">G</th>
+            <th data-field="mp" class="num bg-hide-sm">MPG</th>
+            <th data-field="pts" class="num">PPG</th>
+            <th data-field="trb" class="num bg-hide-sm">RPG</th>
+            <th data-field="ast" class="num bg-hide-sm">APG</th>
+            <th data-field="ws" class="num">WS</th>
+            <th data-field="vorp" class="num bg-hide-sm">VORP</th>
+            <th data-field="po_g" class="num bg-hide-sm">Playoffs</th>
+          </tr></thead>
+          <tbody data-draw="pl-seasons"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="bg-games">
+      <h2 data-draw="pl-games-title">This season, game by game</h2>
+      <div class="bg-tablewrap">
+        <table class="bg-table" data-source="game_log">
+          <thead><tr>
+            <th>Date</th>
+            <th>Opponent</th>
+            <th>Result</th>
+            <th class="num">Min</th>
+            <th class="num">Pts</th>
+            <th class="num">Reb</th>
+            <th class="num">Ast</th>
+            <th class="num bg-hide-sm">FG</th>
+            <th class="num bg-hide-sm">3PT</th>
+            <th class="num bg-hide-sm">Stl/Blk</th>
+            <th class="num bg-hide-sm">+/−</th>
+          </tr></thead>
+          <tbody data-draw="pl-games"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="bg-split">
+      <div>
+        <h2>Contracts</h2>
+        <div class="bg-tablewrap">
+          <table class="bg-table" data-source="contracts" data-row-key="contract_id">
+            <thead><tr>
+              <th data-field="year_signed">Starts</th>
+              <th data-field="team">Team</th>
+              <th data-field="contract_type">Type</th>
+              <th data-field="seasons" class="num bg-hide-sm">Seasons</th>
+              <th data-field="apy" class="num">Per year</th>
+              <th data-field="apy_pct_of_cap" class="num bg-hide-sm">% cap</th>
+              <th data-field="inflated_apy" class="num"><span data-capyear>2026-27</span> $</th>
+            </tr></thead>
+            <tbody data-draw="pl-contracts"></tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <h2>Dead money: paid after a waiver</h2>
+        <ul class="bg-list" data-draw="pl-dead" data-source="seasons"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-tiles bg-only-players" id="summary">
+    <div class="bg-card bg-tile">
+      <span class="bg-tile-label">Biggest bag getter</span>
+      <span class="bg-big" data-draw="tile-top">—</span>
+      <span class="bg-tile-note" data-draw="tile-top-note">—</span>
+    </div>
+    <div class="bg-card bg-tile">
+      <span class="bg-tile-label">Best bargain</span>
+      <span class="bg-big" data-draw="tile-low">—</span>
+      <span class="bg-tile-note" data-draw="tile-low-note">—</span>
+    </div>
+    <div class="bg-card bg-tile">
+      <span class="bg-tile-label">League rate</span>
+      <span class="bg-big" data-draw="tile-rate" data-source="league" data-field="rate">—</span>
+      <span class="bg-tile-note" data-draw="tile-rate-note">—</span>
+    </div>
+    <div class="bg-card bg-tile">
+      <span class="bg-tile-label">Players ranked</span>
+      <span class="bg-big" data-draw="tile-n" data-source="league" data-field="players">—</span>
+      <span class="bg-tile-note" data-draw="tile-n-note">—</span>
+    </div>
+  </section>
+
+  <section class="bg-section bg-only-players" id="leaderboard">
+    <div>
+      <h2 data-draw="board-title">—</h2>
+      <p class="bg-sub">Money divided by production over the seasons you picked. The bar compares each player with the league rate across everyone ranked. Tap a name for the full breakdown.</p>
+    </div>
+    <div class="bg-seg" role="group" aria-label="Sort" style="max-width: 420px">
+      <button type="button" data-sort="most" aria-pressed="true">Biggest bag getters</button>
+      <button type="button" data-sort="least" aria-pressed="false">Best bargains</button>
+    </div>
+    <div class="bg-card bg-tablewrap">
+      <table class="bg-table" data-source="leaders" data-row-key="pid">
+        <thead><tr>
+          <th class="bg-rank">#</th>
+          <th data-field="player">Player</th>
+          <th data-field="money" class="num" data-draw="th-money">—</th>
+          <th data-field="perf" class="num" data-draw="th-perf">—</th>
+          <th data-field="per_unit" class="num" data-draw="th-unit">—</th>
+          <th class="bg-barcell bg-hide-sm" aria-label="Versus league rate"></th>
+        </tr></thead>
+        <tbody data-draw="board"></tbody>
+      </table>
+    </div>
+    <div class="bg-card">
+      <h2 data-draw="zero-title">Paid, with almost nothing to show for it</h2>
+      <p class="bg-sub" data-draw="zero-note">—</p>
+      <ul class="bg-list" data-draw="zero" data-source="leaders"></ul>
+    </div>
+  </section>
+
+  <section class="bg-section bg-only-players" id="scatter">
+    <div>
+      <h2 data-draw="scatter-title">—</h2>
+      <p class="bg-sub" data-draw="scatter-note">—</p>
+    </div>
+    <div class="bg-legend" data-draw="scatter-legend"></div>
+    <div class="bg-card bg-chart" data-draw="scatter" data-source="leaders league"></div>
+  </section>
+
+  <section class="bg-section bg-only-players" id="dead">
+    <div>
+      <h2>Dead money: who teams paid after waiving them</h2>
+      <p class="bg-sub">Salary a team still owed, during your seasons, to a player it had waived or bought out, beside what the player produced in the same seasons (often for another team). The contract filter applies to the deal the money came from.</p>
+    </div>
+    <div class="bg-card bg-chart" data-draw="deadchart" data-source="leaders"></div>
+  </section>
+
+  <section class="bg-section bg-only-players" id="playoffs">
+    <div>
+      <h2>Playoffs: pay against postseason production</h2>
+      <p class="bg-sub" data-draw="po-note">—</p>
+    </div>
+    <label class="bg-field" style="max-width: 320px"><span>Rank by</span>
+      <select class="dash-select" id="posort">
+        <option value="po_ws">Most playoff win shares</option>
+        <option value="po_g">Most playoff games</option>
+        <option value="po_pts">Most playoff points</option>
+        <option value="titles">Most titles</option>
+        <option value="per_po_ws">Most paid per playoff win share</option>
+      </select>
+    </label>
+    <div class="bg-card bg-tablewrap">
+      <table class="bg-table" data-source="leaders" data-row-key="pid">
+        <thead><tr>
+          <th class="bg-rank">#</th>
+          <th data-field="player">Player</th>
+          <th data-field="money" class="num" data-draw="po-th-money">—</th>
+          <th data-field="po_g" class="num">Playoff G</th>
+          <th data-field="po_ws" class="num">Playoff WS</th>
+          <th data-field="po_pts" class="num bg-hide-sm">Playoff pts</th>
+          <th class="num">Per playoff WS</th>
+          <th data-field="titles" class="num bg-hide-sm">Titles</th>
+        </tr></thead>
+        <tbody data-draw="po-table"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="bg-section bg-only-teams" id="teams" hidden>
+    <div class="bg-team-head">
+      <label class="bg-field"><span>Team</span>
+        <select class="dash-select" id="team" data-draw="team-pick" data-source="team_totals"></select>
+      </label>
+      <div class="bg-field"><span id="color-label">Color flows by</span>
+        <div class="bg-seg" role="group" aria-labelledby="color-label">
+          <button type="button" data-color="role" aria-pressed="true">Role on the team</button>
+          <button type="button" data-color="deal" aria-pressed="false">Deal type</button>
+          <button type="button" data-color="arrival" aria-pressed="false">How he arrived</button>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h2 data-draw="team-title">—</h2>
+      <p class="bg-sub" data-draw="team-lede">—</p>
+    </div>
+    <div class="bg-tiles" data-draw="team-tiles" data-source="team_flows team_seasons"></div>
+    <div class="bg-card bg-sankey-card">
+      <p class="bg-hint bg-show-sm">Swipe the diagram sideways to see all three columns.</p>
+      <div class="bg-chart bg-sankey" data-draw="sankey" data-source="team_flows"></div>
+      <div class="bg-legend" data-draw="sankey-legend"></div>
+      <p class="bg-sub bg-aside" data-draw="sankey-aside">—</p>
+    </div>
+    <div class="bg-card bg-tablewrap">
+      <table class="bg-table">
+        <thead><tr>
+          <th>Player</th>
+          <th class="bg-hide-sm">Roles</th>
+          <th class="num" data-draw="team-th-money">—</th>
+          <th class="num">Share</th>
+          <th class="num bg-hide-sm">Dead money</th>
+          <th class="num">Games (starts)</th>
+          <th class="num bg-hide-sm">Win shares</th>
+        </tr></thead>
+        <tbody data-draw="team-table" data-source="team_flows"></tbody>
+      </table>
+    </div>
+    <div>
+      <h2 data-draw="teambars-title">—</h2>
+      <p class="bg-sub">Every franchise's payroll on record over your seasons, split by the role the money paid for. Tap a team to open its flows.</p>
+    </div>
+    <div class="bg-card bg-chart" data-draw="team-bars" data-source="team_totals" style="min-height: 400px"></div>
+  </section>
+
+  <section class="bg-section bg-only-players" id="contracts">
+    <div>
+      <h2>Contracts by cost</h2>
+      <p class="bg-sub">Every contract that started in your seasons, ranked by the measure you pick, from the salary each season actually paid. "<span data-capyear>2026-27</span> cap dollars" scales each season's salary by how much the salary cap has grown since. A deal still running counts its seasons so far.</p>
+    </div>
+    <label class="bg-field" style="max-width: 320px"><span>Rank contracts by</span>
+      <select class="dash-select" id="csort">
+        <option value="inflated_apy" data-captext="Per year in {y} cap dollars">Per year in 2026-27 cap dollars</option>
+        <option value="apy_pct_of_cap">Per year as % of the cap</option>
+        <option value="apy">Per year (nominal)</option>
+        <option value="inflated_total" data-captext="Total paid in {y} cap dollars">Total paid in 2026-27 cap dollars</option>
+        <option value="amount_earned">Total paid (nominal)</option>
+      </select>
+    </label>
+    <div class="bg-card bg-tablewrap">
+      <table class="bg-table" data-source="contracts" data-row-key="contract_id">
+        <thead><tr>
+          <th class="bg-rank">#</th>
+          <th data-field="player">Player</th>
+          <th data-field="year_signed" class="num bg-hide-sm">Starts</th>
+          <th data-field="apy" class="num bg-hide-sm">Per year</th>
+          <th data-field="apy_pct_of_cap" class="num">% cap</th>
+          <th data-field="inflated_apy" class="num"><span data-capyear>2026-27</span> $</th>
+          <th data-field="amount_earned" class="num bg-hide-sm">Paid</th>
+        </tr></thead>
+        <tbody data-draw="ctable"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details class="bg-notes" id="notes">
+    <summary>How the numbers are counted</summary>
+    <ul>
+      <li>Salaries are Basketball-Reference's season-by-season figures, which it describes as a mix of salaries and cap figures. This season's come from its team payroll pages. Basketball-Reference lists a traded player's season under the team he finished with, so the dashboard splits it between the teams by the days of the regular season he spent with each (by games played if the trade dates are missing). Salary listed under a team that traded him away before he played for it moves to the team he played the most games for.</li>
+      <li>Deal types are set each season. A first-round pick's first four seasons are his rookie-scale deal; a second-round or undrafted player's first contract counts as a rookie deal too (four seasons at most). After that, a season paying <span data-draw="max-share">22</span>% of the cap or more is max-level pay, <span data-draw="min-share">2.4</span>% or less is near-minimum pay, and everything between is a veteran deal.</li>
+      <li><span data-capyear>2026-27</span> cap dollars multiply each season's salary by how much the salary cap has grown since then. Share of the salary cap adds up each season's salary as a percentage of that season's cap, so three seasons at 10% count as 30%.</li>
+      <li>Dead money is salary paid by a team that had already waived or bought out the player, including later seasons of a stretched salary. The amounts are Basketball-Reference's season salaries, which can differ from the cap charge. Traded salary moves with the player, so trades leave no dead money.</li>
+      <li class="bg-only-players">Production comes from Basketball-Reference and starts in 1999-2000. Only seasons with salary on record count, and a paid season with no games counts as zero production. Win shares estimate the wins a player produced from his offense and defense; VORP (value over replacement player) estimates points per 100 team possessions above a replacement-level player, scaled to a full season. "Games counted" picks regular season, playoffs or both for every production stat. For turnovers, more money per turnover is better, so the biggest bag getters are the ones paid least per turnover.</li>
+      <li class="bg-only-players">To keep tiny samples from topping the per-unit rankings, players need at least 1 win share or 0.5 VORP to be ranked by them; the rest show in the "Paid, with almost nothing to show for it" list. The minutes minimum counts regular-season minutes.</li>
+      <li class="bg-only-players">A starter started at least half his games for a team, and at least 10. "Seasons as a starter" and the championships filter look only at your range of seasons, and a title or Finals trip counts for a player who played in that postseason for the team. All-Star selections come from Basketball-Reference's season awards.</li>
+      <li class="bg-only-players">Contracts are pieced together from Basketball-Reference's transaction lists and salaries: a draft, signing, extension or two-way deal starts one, and it runs until the next takes effect. Extensions take effect the season after they are signed. "Not on record" covers seasons after a rookie deal where no new contract was listed. Totals are what each season actually paid, not the value announced at signing.</li>
+      <li class="bg-only-teams">On the team page, roles are set per team and season: starter (started half his games and 10+), rotation (15+ minutes a game), bench (played less), didn't play (paid, no games), and dead money (paid after the team waived him). "How he arrived" is decided at the start of each stint with a team: drafted here (including draft-night trades and picks traded before the draft), signed (free agents, 10-day and two-way deals, waiver claims) or traded for.</li>
+      <li>Seasons with no salary on record at Basketball-Reference (it misses some short stints, such as 10-day contracts) are left out. <span data-inprogress>The <span data-capyear>2026-27</span> season is in progress, so its full-year salary sits beside a partial season of stats.</span></li>
+    </ul>
+  </details>
+</div>
+</main>
+<footer class="site-footer">
+  Salaries, contracts and stats from <a href="https://www.basketball-reference.com">Basketball-Reference</a> · this season's games from <a href="https://github.com/sportsdataverse">sportsdataverse</a> (CC BY 4.0) ·
+  <a href="https://github.com/teinsidler/nfl-bag-getters">source on GitHub</a>
+</footer>
+</body>
+</html>

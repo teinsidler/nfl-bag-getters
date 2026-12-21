@@ -7,6 +7,7 @@ instead of the console, so every check reads that list as well as page errors.
 """
 import functools
 import http.server
+import os
 import tempfile
 import threading
 from pathlib import Path
@@ -35,7 +36,8 @@ def base_url():
 @pytest.fixture(scope="module")
 def browser():
     with sync_playwright() as p:
-        b = p.chromium.launch()
+        # CHROMIUM_PATH: use an already-installed Chromium instead of Playwright's own download
+        b = p.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH") or None)
         yield b
         b.close()
 
@@ -45,20 +47,32 @@ document.addEventListener('securitypolicyviolation',
   e => window.__csp.push(e.violatedDirective + ' ' + e.blockedURI));"""
 
 
-@pytest.fixture(scope="module")
-def page(base_url, browser):
+def open_page(browser, url):
     pg = browser.new_page(viewport={"width": 1200, "height": 900})
     pg.problems = []
     pg.on("pageerror", lambda e: pg.problems.append(f"pageerror: {e}"))
     pg.on("console", lambda m: m.type == "error" and pg.problems.append(f"console: {m.text}"))
     pg.on("requestfailed", lambda r: pg.problems.append(f"request failed: {r.url}"))
-    outside = []
-    pg.on("request", lambda r: None if r.url.startswith(base_url) else outside.append(r.url))
-    pg.outside = outside
+    site = url.rsplit("/", 1)[0] + "/"
+    pg.outside = []
+    pg.on("request", lambda r: None if r.url.startswith(site) else pg.outside.append(r.url))
     pg.add_init_script(CSP_WATCH)
-    pg.goto(base_url)
+    pg.goto(url)
     # locator waits, not wait_for_function: polling a JS string needs eval, which the page's CSP blocks
     pg.locator('[data-draw="lede"]', has_text="biggest bag").wait_for(timeout=20000)
+    return pg
+
+
+@pytest.fixture(scope="module")
+def page(base_url, browser):
+    pg = open_page(browser, base_url)
+    yield pg
+    pg.close()
+
+
+@pytest.fixture(scope="module")
+def nba_page(base_url, browser):
+    pg = open_page(browser, base_url + "nba.html")
     yield pg
     pg.close()
 
@@ -96,12 +110,45 @@ def test_teams_view(page):
     assert_clean(page)
 
 
-def test_phone_width(base_url, browser):
+@pytest.mark.parametrize("path", ["", "nba.html"])
+def test_phone_width(base_url, browser, path):
     pg = browser.new_page(viewport={"width": 375, "height": 812})
-    pg.goto(base_url)
+    pg.goto(base_url + path)
     pg.locator('[data-draw="board"] tr').first.wait_for(timeout=20000)
     overflow = pg.evaluate("document.documentElement.scrollWidth - window.innerWidth")
     errors = pg.evaluate("window.__errors")
     pg.close()
     assert overflow <= 0, f"page scrolls sideways by {overflow}px at phone width"
     assert errors == [], errors
+
+
+def test_nba_players_view(nba_page):
+    page = nba_page
+    assert_clean(page)
+    assert page.locator('[data-draw="board"] tr').count() >= 10
+    assert page.locator('[data-draw="scatter"] circle').count() > 50
+    assert page.locator("#to option").count() >= 27, "season options come from data/nba/meta.json"
+    assert page.locator("#to option").first.inner_text() == "1999-00"
+    assert page.locator('[data-draw="fresh"]').inner_text().startswith("Data through"), "freshness label"
+    assert page.locator('.bg-sport a[aria-current="page"]').inner_text() == "NBA players"
+    assert page.outside == [], f"requests outside the site: {page.outside}"
+
+
+def test_nba_player_page(nba_page):
+    page = nba_page
+    page.locator('[data-draw="board"] tr').first.click()
+    page.locator("#player").wait_for(state="visible")
+    assert page.locator('[data-draw="pl-name"]').inner_text().strip() not in ("", "—")
+    assert page.locator('[data-draw="pl-seasons"] tr').count() >= 1
+    assert page.locator('[data-draw="pl-contracts"] tr').count() >= 1
+    assert_clean(page)
+
+
+def test_nba_teams_view(nba_page):
+    page = nba_page
+    page.locator('[data-view="teams"]').click()
+    page.locator('[data-draw="sankey"] rect').nth(5).wait_for()
+    assert "where the payroll went" in page.locator('[data-draw="team-title"]').inner_text()
+    assert page.locator('[data-draw="team-table"] tr').count() >= 1
+    assert page.locator('[data-draw="team-bars"] g.row').count() == 30
+    assert_clean(page)
