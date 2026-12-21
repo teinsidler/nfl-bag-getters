@@ -25,7 +25,7 @@
     return d3.rollups(rows, (v) => {
       const o = { season: v[0].season, rows: v, teams: v.slice().sort((a, b) => (b.g || 0) - (a.g || 0) || (b.salary || 0) - (a.salary || 0)).map((r) => r.team) };
       for (const k of ['salary', 'cap_pct', 'g', 'gs', 'mp', 'pts', 'trb', 'ast', 'stl', 'blk', 'tov', 'fg3', 'ws', 'vorp', 'po_g', 'po_gs', 'po_mp', 'po_pts', 'po_trb', 'po_ast', 'po_stl', 'po_blk', 'po_tov', 'po_fg3', 'po_ws', 'po_vorp']) o[k] = d3.sum(v, (r) => r[k] || 0);
-      o.cls = v[0].cls; o.paid = v.some((r) => r.paid); o.f = v[0].f;
+      o.cls = (v.find((r) => r.role !== 'dead') || v[0]).cls; o.paid = v.some((r) => r.paid); o.f = v[0].f;
       o.dead = d3.sum(v.filter((r) => r.role === 'dead'), (r) => r.salary || 0);
       o.roles = [...new Set(v.map((r) => r.role))];
       o.awards = v.map((r) => r.awards).filter(Boolean).join(',');

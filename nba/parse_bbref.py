@@ -21,11 +21,13 @@ from __future__ import annotations
 import csv
 import datetime as dt
 import gzip
+import os
 import re
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, SoupStrainer
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import (CACHE, DATA, FIRST_SEASON, FRANCHISES, MULTI_TEAM, bbref_year, code_for_name,  # noqa: E402
@@ -35,13 +37,20 @@ COMMENT = re.compile(r"<!--|-->")
 NBA_ID = re.compile(r"stats\.nba\.com/player/(\d+)")
 
 
-def page(path: str) -> BeautifulSoup | None:
+# the parts of a player page that parse_player reads (building only these is several times faster)
+PLAYER_PARTS = SoupStrainer(id={"meta", "all_salaries", "div_transactions", "totals_stats", "totals_stats_post",
+                                "advanced", "advanced_post"})
+
+
+def page(path: str, only: SoupStrainer | None = None) -> BeautifulSoup | None:
     p = CACHE / (path.strip("/") + ".gz")
     if not p.exists():
         return None
     html = gzip.decompress(p.read_bytes()).decode("utf-8")
     # Basketball-Reference ships most tables inside HTML comments and reveals them with script
-    return BeautifulSoup(COMMENT.sub("", html), "lxml")
+    soup = BeautifulSoup(COMMENT.sub("", html), "lxml", parse_only=only)
+    soup.raw_html = html  # for regex lookups, which are much faster than re-serializing the soup
+    return soup
 
 
 def num(text):
@@ -165,7 +174,7 @@ def parse_player(pid: str, soup):
     info = {"pid": pid, "player": name or pid, "nba_id": "", "position": "", "pos_group": "", "born": "",
             "college": "", "draft_year": "", "draft_round": "", "draft_pick": "", "draft_code": "", "entry": "",
             "debut": "", "career_salary": "", "all_star": 0}
-    m = NBA_ID.search(str(soup))
+    m = NBA_ID.search(soup.raw_html)
     if m:
         info["nba_id"] = m.group(1)
     for p in (meta.find_all("p") if meta is not None else []):
@@ -343,6 +352,11 @@ def write(name: str, rows_: list[dict]):
     print(f"  {name}: {len(rows_):,} rows")
 
 
+def player_from_cache(pid: str):
+    s = page(f"/players/{pid[0]}/{pid}.html", PLAYER_PARTS)
+    return None if s is None else parse_player(pid, s)
+
+
 def main() -> None:
     cur = current_season()
     seasons = list(range(cur, FIRST_SEASON - 1, -1))
@@ -355,13 +369,13 @@ def main() -> None:
             if r.get("_id") and r["_id"] not in seen:
                 seen.add(r["_id"]); pids.append(r["_id"])
     players, salaries, stats, txs = [], [], [], []
-    for pid in pids:
-        s = page(f"/players/{pid[0]}/{pid}.html")
-        if s is None:
-            missing.append(pid)
-            continue
-        info, sal, st, tx = parse_player(pid, s)
-        players.append(info); salaries += sal; stats += st; txs += tx
+    with ProcessPoolExecutor(max_workers=os.cpu_count() or 1) as pool:  # parsing is CPU-bound
+        for pid, out in zip(pids, pool.map(player_from_cache, pids, chunksize=16)):
+            if out is None:
+                missing.append(pid)
+                continue
+            info, sal, st, tx = out
+            players.append(info); salaries += sal; stats += st; txs += tx
     team_seasons = [t for s in seasons for t in parse_season(s)]
     cur_codes = sorted({t["code"] for t in team_seasons if t["season"] == cur}) or sorted({t["code"] for t in team_seasons if t["season"] == cur - 1})
     print(f"Parsed {len(players):,} player pages ({len(missing):,} not downloaded yet)")

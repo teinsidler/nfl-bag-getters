@@ -151,14 +151,16 @@ season needs no edits. `data/bbref_html/` and `data/sdv_cache/` are not committe
 - Salaries are Basketball-Reference's season-by-season figures, which it describes as a mix
   of salaries and cap figures. This season's come from its team payroll pages, since player
   salary histories stop at last season.
-- Basketball-Reference lists a traded player's season under the team he finished with. The
-  dashboard splits it between the teams by the days of the regular season he spent with each.
+- Basketball-Reference lists a traded player's season under the team the trade sent him to.
+  The dashboard splits it between the teams by the days of the regular season he spent with
+  each (salary is paid out over the season), so totals still add up to what was paid.
 - Contracts are pieced together from each player's transaction list (draft, signing,
   extension, two-way deal) and what each season paid. Some deals are missing from those lists,
   so seasons after a rookie deal with no recorded contract show as "Not on record". Contract
   totals are what was paid, not the value announced at signing.
 - Dead money is salary paid by a team that had already waived the player (including later
   seasons of a stretched salary). Traded salary moves with the player, so trades leave none.
+  A team he played for that season counts its pay as live, even if it waived him mid-season.
 - Deal types are set per season: a first-round pick's four rookie-scale seasons (or a
   second-round or undrafted player's first contract) are rookie deals; after that, 22% of the
   cap or more is max-level pay and 2.4% or less is near-minimum pay.

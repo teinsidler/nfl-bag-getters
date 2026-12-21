@@ -18,8 +18,9 @@ How seasons are labelled
              minutes a game), bench (played less), inactive (paid, no games for that team),
              dead (paid by a team that had already waived him: dead money)
   deal       rookie (a first-round pick's four rookie-scale seasons, or a second-round or
-             undrafted player's first contract), then by pay level: max (22%+ of the cap),
-             minimum (2.4% of the cap or less), veteran (everything between), unknown (no pay)
+             undrafted player's first contract), then by the season's pay from the teams he
+             played for: max (22%+ of the cap), minimum (2.4% of the cap or less), veteran
+             (everything between), unknown (no pay). Dead money keeps its deal's type.
   arrival    homegrown (drafted here, including draft-night trades), signed (free agent or
              waiver claim), traded (traded for), unknown
 """
@@ -233,44 +234,54 @@ def main() -> None:
             pay[(pid, s, to)] = pay.get((pid, s, to), 0) + v
             moved[(pid, s, code)] = to
             del pay[(pid, s, code)]
-    # a mid-season trade: Basketball-Reference lists the season's salary under the team he finished
-    # with. Split it across the teams he was traded between by days of the regular season with each
-    # (salary is paid out over the season), or by games played if the trade dates don't line up.
-    games_for = lambda pid, s, c: (reg.loc[(pid, s, c), "games"] if (pid, s, c) in reg.index else 0) or 0  # noqa: E731
+    # a mid-season trade: Basketball-Reference lists the season's salary under the team the season's
+    # last trade sent him to. Split it across the teams of that trade chain by days of the regular
+    # season with each (salary is paid out over the season); days with a team he never played for
+    # roll forward to the next team. Skipped when an earlier team already has its own share listed,
+    # or when the last team had already waived him that year (its row then mixes in that old deal).
+    def signed_after(pid, s, franchise, d):
+        return any(t["kind"] in SIGNINGS and fran(t["to_code"]) == franchise and d < t["d"] <= season_end(s) for t in txs.get(pid, []))
 
-    def days_with(pid, s, group):
+    split = 0
+    for (pid, s, x), amount in list(pay.items()):
+        trades = sorted((t for t in txs.get(pid, []) if t["kind"] == "traded" and dt.date(s, 7, 1) <= t["d"] <= season_end(s)),
+                        key=lambda t: t["d"])
+        if not amount or not trades or fran(trades[-1]["to_code"]) != fran(x):
+            continue
+        # waived by this team earlier (a buyout he was traded back into): its row holds that old money too
+        if any(t["kind"] in ("waived", "released") and fran(t["from_code"]) == fran(x) and dt.date(s, 6, 1) <= t["d"] < trades[-1]["d"]
+               for t in txs.get(pid, [])):
+            continue
         start, end = season_span(s)
-        trades = sorted((t for t in txs.get(pid, []) if t["kind"] == "traded" and dt.date(s, 7, 1) <= t["d"] <= season_end(s)), key=lambda t: t["d"])
-        fr_group = {fran(c) for c in group}
-        if not trades or fran(trades[0]["from_code"]) not in fr_group:
-            return None
-        days, on, since = defaultdict(int), fran(trades[0]["from_code"]), start
+        chain, days, on, since = [], defaultdict(int), fran(trades[0]["from_code"]), start
         for t in trades:
             d = min(max(t["d"], start), end)
             days[on] += (d - since).days
+            chain.append(on)
             on, since = fran(t["to_code"]), d
         days[on] += (end - since).days
-        out = {c: days.get(fran(c), 0) for c in group}
-        return out if all(out.values()) else None
-
-    split = 0
-    for (pid, s), codes in played.items():
-        if len(codes) < 2:
+        chain.append(on)
+        here = {fran(c): c for c in played[(pid, s)]}  # franchise -> the code he played under
+        earlier = [f for f in dict.fromkeys(chain) if f != fran(x)]
+        if any(f in here and (pid, s, here[f]) in pay and not signed_after(pid, s, f, trades[-1]["d"]) for f in earlier):
             continue
-        paid_here = [c for c in codes if (pid, s, c) in pay]
-        if len(paid_here) != 1:
+        weight, carry = {}, 0
+        for f in dict.fromkeys(chain):
+            if f == fran(x) or f in here:
+                weight[f] = days[f] + carry
+                carry = 0
+            else:
+                carry += days[f]
+        weight[fran(x)] += carry
+        total = sum(weight.values())
+        if len(weight) < 2 or total <= 0:
             continue
-        traded_from = {fran(t["from_code"]) for t in txs.get(pid, [])
-                       if t["kind"] == "traded" and dt.date(s, 7, 1) <= t["d"] <= season_end(s)}
-        group = paid_here + [c for c in codes if (pid, s, c) not in pay and fran(c) in traded_from]
-        if len(group) < 2:
-            continue
-        weight = days_with(pid, s, group) or {c: games_for(pid, s, c) for c in group}
-        if not sum(weight.values()):
-            continue
-        amount = pay[(pid, s, paid_here[0])]
-        for c in group:
-            pay[(pid, s, c)] = round(amount * weight[c] / sum(weight.values()))
+        for f, w in weight.items():
+            share = round(amount * w / total)
+            if f == fran(x):
+                pay[(pid, s, x)] = share
+            else:
+                pay[(pid, s, here[f])] = pay.get((pid, s, here[f]), 0) + share
         split += 1
     print(f"Split {split:,} season salaries across teams after mid-season trades")
     keys = (keys - set(moved)) | set(pay)
@@ -290,9 +301,6 @@ def main() -> None:
         f = fr(code)
         salary = pay.get((pid, s, code))
         total = paid.get((pid, s))
-        share = 100 * total / cap[s] if total and s in cap else None
-        cls = "unknown" if not total else "rookie" if s in rookie.get(pid, set()) else \
-            "max" if share >= MAX_SHARE else "minimum" if share <= MIN_SHARE else "veteran"
         g = (r["games"] if r is not None else 0) or 0
         if g > 0:
             gs, mp = (r["games_started"] or 0), (r["mp"] or 0)
@@ -305,7 +313,7 @@ def main() -> None:
         po_g = (p["games"] or 0) if p is not None else 0
         row = {"pid": pid, "season": s, "code": code, "team": f[1], "franchise": f[0],
                "salary": salary, "cap_pct": round(100 * salary / cap[s], 3) if salary and s in cap else None,
-               "f": round(factor.get(s, 1), 4), "paid": 1 if total else 0, "cls": cls, "role": role,
+               "f": round(factor.get(s, 1), 4), "paid": 1 if total else 0, "cls": None, "role": role,
                "arrival": arrival(pid, f[0], s)}
         for k in REG:
             row[SHORT.get(k, k)] = clean(r[k]) if r is not None else None
@@ -318,6 +326,31 @@ def main() -> None:
             w = waived_by(pid, f[0], s)
             row["waived"] = w["date"] if w else None
         rows.append(row)
+
+    # deal type, settled once every row has its role: a season's pay from the teams he played for
+    # (an old team's dead money doesn't make a new deal look bigger), and dead money takes the type
+    # of the deal it came from (his last season playing for that team, or the deal he arrived with)
+    def deal(pid, s, amount):
+        if not amount:
+            return "unknown"
+        if s in rookie.get(pid, set()):
+            return "rookie"
+        share = 100 * amount / cap[s] if s in cap else None
+        return "veteran" if share is None else "max" if share >= MAX_SHARE else "minimum" if share <= MIN_SHARE else "veteran"
+
+    live = defaultdict(float)
+    for row in rows:
+        if row["role"] != "dead" and row["salary"]:
+            live[(row["pid"], row["season"])] += row["salary"]
+    last_here, last_any = {}, {}
+    for row in sorted(rows, key=lambda r: (r["pid"], r["season"], r["role"] == "dead")):
+        pid, s = row["pid"], row["season"]
+        if row["role"] == "dead":
+            row["cls"] = last_here.get((pid, row["franchise"])) or last_any.get(pid) or deal(pid, s, paid.get((pid, s)))
+        else:
+            row["cls"] = deal(pid, s, live.get((pid, s)) or paid.get((pid, s)))
+            if row["salary"]:
+                last_here[(pid, row["franchise"])] = last_any[pid] = row["cls"]
     seasons = pd.DataFrame(rows)
 
     # ---- players ----
