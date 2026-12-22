@@ -5,7 +5,7 @@ fetch_qb_profiles.py and fix_profile_quirks.py.
 
 Also reads fetch_qb_wins.py's qb_game_starts.csv and fetch_qb_pbp_stats.py's qb_season_pbp.csv.
 
-Writes data/dashboard/{seasons,dead_money,contracts,players,cap_factors,team_seasons,game_log,meta}.json, each
+Writes data/dashboard/{seasons,dead_money,contracts,players,cap_factors,cap_history,team_seasons,game_log,meta}.json, each
 {"rows": [...], "meta": [...]}; meta carries this script's source so readers can check it.
 
 Rules
@@ -48,6 +48,19 @@ ROOKIE_TYPES = {"Drafted", "UDFA"}
 FIRST_STATS_SEASON = 1999
 # latest league salary cap known here (year, dollars); update each March when the NFL sets the new cap
 LEAGUE_CAP = (2025, 279.2e6)
+# What was behind the cap's biggest moves, shown beside the cap timeline (site/js/cap.js). Keep each
+# to league history that is on record; leave a season out rather than guess at a cause.
+CAP_NOTES = {
+    2006: "A CBA extension signed in March raised the players' share of league revenue.",
+    2010: "The owners had opted out of the CBA, leaving its final season without a salary cap.",
+    2011: "A lockout from March to July ended with a new 10-year CBA. The cap came in below 2009's.",
+    2020: "First season of the 2020 CBA, signed in March, which runs through 2030.",
+    2021: "Revenue lost to COVID-19 in 2020, a season played mostly without fans, cut the cap. "
+          "The league and players spread the loss over several seasons.",
+    2022: "The cap bounced back after the COVID-19 drop.",
+    2023: "New 11-year TV deals with CBS, Fox, NBC and ESPN, signed in 2021, began.",
+}
+UNCAPPED = {2010}
 # franchise names: OTC nicknames and nflverse abbreviations (relocations folded in)
 OTC_FRANCHISE = {"Redskins": "Washington", "Commanders": "Washington", "Washington": "Washington", "Oilers": "Titans"}
 ABBR = {"ARI": "Cardinals", "ATL": "Falcons", "BAL": "Ravens", "BUF": "Bills", "CAR": "Panthers", "CHI": "Bears",
@@ -115,6 +128,44 @@ def add_other_position_rows(stats: pd.DataFrame, ids: set, first: int, last: int
     return pd.concat([stats, ex[[c for c in stats.columns if c in ex.columns]]], ignore_index=True)
 
 
+def otc_factor(summary: pd.DataFrame, current: int) -> pd.Series:
+    """OTC inflation factor per year: inflated / nominal (exact per year on OTC)."""
+    s = summary[(summary.inflated_value > 0) & (summary.value > 0)]
+    factor = (s.inflated_value / s.value).groupby(s.year_signed).median()
+    factor[current] = 1.0
+    return factor
+
+
+def cap_history(factor: pd.Series, season: pd.DataFrame, current: int) -> pd.DataFrame:
+    """The league cap by year with its change, and the most cash any QB was paid that year.
+
+    The cap is LEAGUE_CAP scaled by OTC's inflation factors (this season's cap / that year's), which
+    reproduces the published caps to within a few thousand dollars. 2010 had no cap, so 2011's
+    change compares with 2009 (prev). Pay counts each QB once a year, all his teams together.
+    """
+    cap_year, cap_amount = LEAGUE_CAP
+    now = cap_amount * float(factor.loc[cap_year])
+    live = season[~season.is_projected & (season.year <= current) & (season.cash_paid > 0)]
+    paid = live.groupby(["year", "player_url"]).cash_paid.sum()
+    names = season.drop_duplicates("player_url").set_index("player_url").player
+    out, last = [], None
+    for y in sorted(int(v) for v in factor.index):
+        cap = None if y in UNCAPPED else int(round(now / float(factor.loc[y]), -3))
+        row = {"season": y, "cap": cap, "prev": None, "change": None, "change_pct": None,
+               "inflation_factor": round(float(factor.loc[y]), 4), "note": CAP_NOTES.get(y),
+               "top_pid": None, "top_player": None, "top_salary": None}
+        if cap is not None and last is not None:
+            row.update(prev=last[0], change=cap - last[1], change_pct=round(100 * (cap / last[1] - 1), 2))
+        if y >= FIRST_STATS_SEASON and y in paid.index.get_level_values(0):
+            pay = paid.loc[y]
+            top = pay.idxmax()
+            row.update(top_pid=top, top_player=names.get(top), top_salary=int(round(float(pay.max()))))
+        if cap is not None:
+            last = (y, cap)
+        out.append(row)
+    return pd.DataFrame(out, dtype=object)
+
+
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     season = pd.read_csv(DATA / "otc_profile_season_history_clean.csv")
@@ -131,10 +182,7 @@ def main() -> None:
 
     current = int(season.loc[~season.is_projected, "year"].max())
 
-    # OTC inflation factor per year: inflated / nominal (exact per year on OTC)
-    s = summary[(summary.inflated_value > 0) & (summary.value > 0)]
-    factor = (s.inflated_value / s.value).groupby(s.year_signed).median()
-    factor[current] = 1.0
+    factor = otc_factor(summary, current)
 
     # ---- contracts ----------------------------------------------------------------
     c = contracts.copy()
@@ -412,6 +460,9 @@ def main() -> None:
     for name in ["Russell Wilson", "Baker Mayfield", "Deshaun Watson", "Kirk Cousins"]:
         print(name, sh[sh.player == name][["year", "franchise", "arrival", "role"]].values.tolist()[-8:])
     write("cap_factors", caps, ["OTC inflation factor: current-season cap divided by that year's cap."])
+    write("cap_history", cap_history(factor, season, current),
+          [f"Cap = the {LEAGUE_CAP[0]} league cap scaled by OTC's inflation factors; no cap in 2010. "
+           "Notes from CAP_NOTES in this script."])
 
     # what the data covers: the last week whose games have all been played, plus any games after it
     sched = pd.read_csv(DATA / "nflverse_cache" / "games.csv", usecols=["season", "week", "game_type", "gameday", "result"])

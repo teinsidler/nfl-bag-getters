@@ -7,6 +7,7 @@ instead of the console, so every check reads that list as well as page errors.
 """
 import functools
 import http.server
+import os
 import tempfile
 import threading
 from pathlib import Path
@@ -35,7 +36,8 @@ def base_url():
 @pytest.fixture(scope="module")
 def browser():
     with sync_playwright() as p:
-        b = p.chromium.launch()
+        # CHROMIUM_PATH: use an already-installed Chromium instead of Playwright's own download
+        b = p.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH") or None)
         yield b
         b.close()
 
@@ -93,6 +95,18 @@ def test_teams_view(page):
     page.locator('[data-draw="sankey"] rect').nth(5).wait_for()
     assert "where the quarterback money went" in page.locator('[data-draw="team-title"]').inner_text()
     assert page.locator('[data-draw="team-table"] tr').count() >= 1
+    assert_clean(page)
+
+
+def test_cap_timeline(page):
+    assert page.locator('[data-draw="capchart"] svg > g').nth(3).locator("rect").count() >= 26, "a cap bar a season, none in 2010"
+    moves = page.locator('[data-draw="cap-moves"]').inner_text()
+    assert "2010" in moves and "No salary cap" in moves, "the uncapped year is listed"
+    assert "2021" in moves and "−7.9%" in moves, "the COVID-19 drop is listed"
+    chart = page.locator('[data-draw="capchart"]')
+    chart.scroll_into_view_if_needed()
+    chart.locator("svg > g").last.locator("rect").nth(25).hover()
+    assert "2024" in chart.locator(".bg-tip").inner_text()
     assert_clean(page)
 
 

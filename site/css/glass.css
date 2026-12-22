@@ -347,3 +347,14 @@
 .bg-table td.bg-res-w { color: var(--color-ok); }
 .bg-table td.bg-res-l { color: var(--color-bad); }
 .bg-table td.bg-res { white-space: nowrap; }
+/* salary cap timeline: big moves list, every-season table, tooltip note */
+.bg-h3 { margin: 0 0 var(--cds-gap-xs); font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); }
+.bg-capmoves li { align-items: baseline; }
+.bg-capmoves .bg-sub { max-width: 90ch; }
+.bg-capmove { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+.bg-capmove.down { color: var(--color-fg-muted); }
+.bg-tip .bg-tip-note { margin-top: 4px; color: var(--color-fg-muted); }
+.bg-table tr.bg-faded td { opacity: .45; }
+details.bg-more > summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-bottom: var(--cds-gap-sm); }
+.bg-mini .bg-capmark { fill: var(--color-fg-muted); opacity: .1; }
+.bg-mini .bg-capmark-lbl { fill: var(--color-fg-muted); font-size: 9px; }

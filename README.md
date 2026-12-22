@@ -21,6 +21,12 @@ The dashboard has two views:
   range of seasons, colored by role (starter, spot starter, backup, dead cap), deal type
   or how the QB arrived (drafted, signed, traded for).
 
+Both views also show a **salary cap timeline**: the cap each season beside the most cash any
+quarterback was paid, its big moves (a rise of 10% or more, a fall, a flat year, or no cap at
+all, as in 2010) with what drove them, and the biggest deals signed that year. Each
+quarterback's money chart shades the same seasons, so a pay jump can be read against the cap
+jump behind it. `site/js/cap.js` draws it; `BG.CAP` in `site/js/views/core.js` sets its labels.
+
 It is a static site: plain HTML, CSS and JavaScript in `site/` (no build tools), with d3
 vendored in `site/vendor/`. `site/js/runtime.js` loads `data/*.json` and redraws the views in
 `site/js/views/` when a control changes. Season ranges and the current salary cap come from
@@ -84,7 +90,10 @@ contracts. The site header shows the last game in the data and the refresh date.
 Downloads are cached under `data/nflverse_cache/` and `data/otc_profiles_html/`, which
 are not committed.
 
-Each March, update `LEAGUE_CAP` in `build_dashboard_data.py` to the new league cap.
+Each March, update `LEAGUE_CAP` in `build_dashboard_data.py` to the new league cap. The cap
+timeline (`cap_history.json`) scales it back through Over The Cap's inflation factors, which
+reproduces the published caps; the notes on what drove a big move are `CAP_NOTES` in the same
+script.
 
 ## Coverage and caveats
 
@@ -97,6 +106,9 @@ Each March, update `LEAGUE_CAP` in `build_dashboard_data.py` to the new league c
   slightly from Pro-Football-Reference.
 - Contract figures are Over The Cap's. Cash paid includes signing bonuses in the year paid;
   cap numbers prorate them.
+- The cap timeline's "most paid to a QB" is the most cash any quarterback in this data was
+  paid. Before about 2012 the data holds only quarterbacks whose careers reached Over The
+  Cap's records, so a few earlier top earners may be missing.
 
 `research/` holds one-off analyses, such as how fourth-quarter comebacks and
 game-winning drives are detected.
