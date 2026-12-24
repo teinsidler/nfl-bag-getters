@@ -29,15 +29,6 @@ bookede01,2022,Phoenix Suns,PHO,33833400
 bookede01,2023,Phoenix Suns,PHO,36016200
 bookede01,2024,Phoenix Suns,PHO,49205800
 bookede01,2025,Phoenix Suns,PHO,53142264
-tatumja01,2017,Boston Celtics,BOS,5645400
-tatumja01,2018,Boston Celtics,BOS,6700800
-tatumja01,2019,Boston Celtics,BOS,7830000
-tatumja01,2020,Boston Celtics,BOS,9897120
-tatumja01,2021,Boston Celtics,BOS,28103550
-tatumja01,2022,Boston Celtics,BOS,30351780
-tatumja01,2023,Boston Celtics,BOS,32600060
-tatumja01,2024,Boston Celtics,BOS,34848340
-tatumja01,2025,Boston Celtics,BOS,54126450
 antetgi01,2013,Milwaukee Bucks,MIL,1792560
 antetgi01,2014,Milwaukee Bucks,MIL,1873200
 antetgi01,2015,Milwaukee Bucks,MIL,1953960
@@ -51,14 +42,6 @@ antetgi01,2022,Milwaukee Bucks,MIL,42492492
 antetgi01,2023,Milwaukee Bucks,MIL,45640084
 antetgi01,2024,Milwaukee Bucks,MIL,48787676
 antetgi01,2025,Milwaukee Bucks,MIL,54126450
-brunsja01,2018,Dallas Mavericks,DAL,1230000
-brunsja01,2019,Dallas Mavericks,DAL,1416852
-brunsja01,2020,Dallas Mavericks,DAL,1663861
-brunsja01,2021,Dallas Mavericks,DAL,1802057
-brunsja01,2022,New York Knicks,NYK,27733332
-brunsja01,2023,New York Knicks,NYK,26346666
-brunsja01,2024,New York Knicks,NYK,24960001
-brunsja01,2025,New York Knicks,NYK,34944001
 mitchdo01,2017,Utah Jazz,UTA,2621280
 mitchdo01,2018,Utah Jazz,UTA,3111480
 mitchdo01,2019,Utah Jazz,UTA,3635760
@@ -69,6 +52,23 @@ mitchdo01,2023,Cleveland Cavaliers,CLE,33162030
 mitchdo01,2024,Cleveland Cavaliers,CLE,35410310
 mitchdo01,2025,Cleveland Cavaliers,CLE,46394100
 flaggco01,2025,Dallas Mavericks,DAL,13825920
+tatumja01,2017,Boston Celtics,BOS,5645400
+tatumja01,2018,Boston Celtics,BOS,6700800
+tatumja01,2019,Boston Celtics,BOS,7830000
+tatumja01,2020,Boston Celtics,BOS,9897120
+tatumja01,2021,Boston Celtics,BOS,28103550
+tatumja01,2022,Boston Celtics,BOS,30351780
+tatumja01,2023,Boston Celtics,BOS,32600060
+tatumja01,2024,Boston Celtics,BOS,34848340
+tatumja01,2025,Boston Celtics,BOS,54126450
+brunsja01,2018,Dallas Mavericks,DAL,1230000
+brunsja01,2019,Dallas Mavericks,DAL,1416852
+brunsja01,2020,Dallas Mavericks,DAL,1663861
+brunsja01,2021,Dallas Mavericks,DAL,1802057
+brunsja01,2022,New York Knicks,NYK,27733332
+brunsja01,2023,New York Knicks,NYK,26346666
+brunsja01,2024,New York Knicks,NYK,24960001
+brunsja01,2025,New York Knicks,NYK,34944001
 maxeyty01,2020,Philadelphia 76ers,PHI,2478840
 maxeyty01,2021,Philadelphia 76ers,PHI,2602920
 maxeyty01,2022,Philadelphia 76ers,PHI,2726880
@@ -108,6 +108,33 @@ jokicni01,2022,Denver Nuggets,DEN,33047803
 jokicni01,2023,Denver Nuggets,DEN,47607350
 jokicni01,2024,Denver Nuggets,DEN,51415938
 jokicni01,2025,Denver Nuggets,DEN,55224526
+davisan02,2012,New Orleans Hornets,NOH,5144280
+davisan02,2013,New Orleans Pelicans,NOP,5375760
+davisan02,2014,New Orleans Pelicans,NOP,5607240
+davisan02,2015,New Orleans Pelicans,NOP,7070730
+davisan02,2016,New Orleans Pelicans,NOP,22116750
+davisan02,2017,New Orleans Pelicans,NOP,23775506
+davisan02,2018,New Orleans Pelicans,NOP,25434262
+davisan02,2019,Los Angeles Lakers,LAL,27093019
+davisan02,2020,Los Angeles Lakers,LAL,32742000
+davisan02,2021,Los Angeles Lakers,LAL,35361360
+davisan02,2022,Los Angeles Lakers,LAL,37980720
+davisan02,2023,Los Angeles Lakers,LAL,40600080
+davisan02,2024,Dallas Mavericks,DAL,43219440
+davisan02,2025,Washington Wizards,WAS,54126450
+willizi01,2019,New Orleans Pelicans,NOP,9757440
+willizi01,2020,New Orleans Pelicans,NOP,10245480
+willizi01,2021,New Orleans Pelicans,NOP,10733400
+willizi01,2022,New Orleans Pelicans,NOP,13534817
+willizi01,2023,New Orleans Pelicans,NOP,34005250
+willizi01,2024,New Orleans Pelicans,NOP,36725670
+willizi01,2025,New Orleans Pelicans,NOP,39446090
+avdijde01,2020,Washington Wizards,WAS,4469160
+avdijde01,2021,Washington Wizards,WAS,4692840
+avdijde01,2022,Washington Wizards,WAS,4916160
+avdijde01,2023,Washington Wizards,WAS,6263188
+avdijde01,2024,Portland Trail Blazers,POR,15625000
+avdijde01,2025,Portland Trail Blazers,POR,14375000
 duranke01,2007,Seattle SuperSonics,SEA,4171200
 duranke01,2008,Oklahoma City Thunder,OKC,4484040
 duranke01,2009,Oklahoma City Thunder,OKC,4796880
@@ -127,33 +154,6 @@ duranke01,2022,Phoenix Suns,PHO,44119845
 duranke01,2023,Phoenix Suns,PHO,47649433
 duranke01,2024,Phoenix Suns,PHO,51179021
 duranke01,2025,Houston Rockets,HOU,54708609
-willizi01,2019,New Orleans Pelicans,NOP,9757440
-willizi01,2020,New Orleans Pelicans,NOP,10245480
-willizi01,2021,New Orleans Pelicans,NOP,10733400
-willizi01,2022,New Orleans Pelicans,NOP,13534817
-willizi01,2023,New Orleans Pelicans,NOP,34005250
-willizi01,2024,New Orleans Pelicans,NOP,36725670
-willizi01,2025,New Orleans Pelicans,NOP,39446090
-davisan02,2012,New Orleans Hornets,NOH,5144280
-davisan02,2013,New Orleans Pelicans,NOP,5375760
-davisan02,2014,New Orleans Pelicans,NOP,5607240
-davisan02,2015,New Orleans Pelicans,NOP,7070730
-davisan02,2016,New Orleans Pelicans,NOP,22116750
-davisan02,2017,New Orleans Pelicans,NOP,23775506
-davisan02,2018,New Orleans Pelicans,NOP,25434262
-davisan02,2019,Los Angeles Lakers,LAL,27093019
-davisan02,2020,Los Angeles Lakers,LAL,32742000
-davisan02,2021,Los Angeles Lakers,LAL,35361360
-davisan02,2022,Los Angeles Lakers,LAL,37980720
-davisan02,2023,Los Angeles Lakers,LAL,40600080
-davisan02,2024,Dallas Mavericks,DAL,43219440
-davisan02,2025,Washington Wizards,WAS,54126450
-avdijde01,2020,Washington Wizards,WAS,4469160
-avdijde01,2021,Washington Wizards,WAS,4692840
-avdijde01,2022,Washington Wizards,WAS,4916160
-avdijde01,2023,Washington Wizards,WAS,6263188
-avdijde01,2024,Portland Trail Blazers,POR,15625000
-avdijde01,2025,Portland Trail Blazers,POR,14375000
 siakapa01,2016,Toronto Raptors,TOR,1196040
 siakapa01,2017,Toronto Raptors,TOR,1312611
 siakapa01,2018,Toronto Raptors,TOR,1544951
@@ -174,26 +174,11 @@ alexani01,2022,Minnesota Timberwolves,MIN,5009633
 alexani01,2023,Minnesota Timberwolves,MIN,4687500
 alexani01,2024,Minnesota Timberwolves,MIN,4312500
 alexani01,2025,Atlanta Hawks,ATL,15161800
-sengual01,2021,Houston Rockets,HOU,3214680
-sengual01,2022,Houston Rockets,HOU,3375360
-sengual01,2023,Houston Rockets,HOU,3536280
-sengual01,2024,Houston Rockets,HOU,5424654
-sengual01,2025,Houston Rockets,HOU,33944954
 reaveau01,2021,Los Angeles Lakers,LAL,925258
 reaveau01,2022,Los Angeles Lakers,LAL,1563518
 reaveau01,2023,Los Angeles Lakers,LAL,12015150
 reaveau01,2024,Los Angeles Lakers,LAL,12976362
 reaveau01,2025,Los Angeles Lakers,LAL,13937574
-wagnefr01,2021,Orlando Magic,ORL,5007840
-wagnefr01,2022,Orlando Magic,ORL,5258280
-wagnefr01,2023,Orlando Magic,ORL,5508720
-wagnefr01,2024,Orlando Magic,ORL,7007092
-wagnefr01,2025,Orlando Magic,ORL,38661750
-barnesc01,2021,Toronto Raptors,TOR,7280400
-barnesc01,2022,Toronto Raptors,TOR,7644600
-barnesc01,2023,Toronto Raptors,TOR,8008680
-barnesc01,2024,Toronto Raptors,TOR,10130980
-barnesc01,2025,Toronto Raptors,TOR,38661750
 adebaba01,2017,Miami Heat,MIA,2490360
 adebaba01,2018,Miami Heat,MIA,2955840
 adebaba01,2019,Miami Heat,MIA,3454080
@@ -203,6 +188,11 @@ adebaba01,2022,Miami Heat,MIA,30351780
 adebaba01,2023,Miami Heat,MIA,32600060
 adebaba01,2024,Miami Heat,MIA,34848340
 adebaba01,2025,Miami Heat,MIA,37096620
+sengual01,2021,Houston Rockets,HOU,3214680
+sengual01,2022,Houston Rockets,HOU,3375360
+sengual01,2023,Houston Rockets,HOU,3536280
+sengual01,2024,Houston Rockets,HOU,5424654
+sengual01,2025,Houston Rockets,HOU,33944954
 townska01,2015,Minnesota Timberwolves,MIN,5703600
 townska01,2016,Minnesota Timberwolves,MIN,5960160
 townska01,2017,Minnesota Timberwolves,MIN,6216840
@@ -214,13 +204,16 @@ townska01,2022,Minnesota Timberwolves,MIN,33833400
 townska01,2023,Minnesota Timberwolves,MIN,36016200
 townska01,2024,New York Knicks,NYK,49205800
 townska01,2025,New York Knicks,NYK,53142264
-herroty01,2019,Miami Heat,MIA,3640200
-herroty01,2020,Miami Heat,MIA,3822240
-herroty01,2021,Miami Heat,MIA,4004280
-herroty01,2022,Miami Heat,MIA,5722116
-herroty01,2023,Miami Heat,MIA,27000000
-herroty01,2024,Miami Heat,MIA,29000000
-herroty01,2025,Miami Heat,MIA,31000000
+wagnefr01,2021,Orlando Magic,ORL,5007840
+wagnefr01,2022,Orlando Magic,ORL,5258280
+wagnefr01,2023,Orlando Magic,ORL,5508720
+wagnefr01,2024,Orlando Magic,ORL,7007092
+wagnefr01,2025,Orlando Magic,ORL,38661750
+barnesc01,2021,Toronto Raptors,TOR,7280400
+barnesc01,2022,Toronto Raptors,TOR,7644600
+barnesc01,2023,Toronto Raptors,TOR,8008680
+barnesc01,2024,Toronto Raptors,TOR,10130980
+barnesc01,2025,Toronto Raptors,TOR,38661750
 portemi01,2018,Denver Nuggets,DEN,2894160
 portemi01,2019,Denver Nuggets,DEN,3389400
 portemi01,2020,Denver Nuggets,DEN,3550800
@@ -229,18 +222,20 @@ portemi01,2022,Denver Nuggets,DEN,30913750
 portemi01,2023,Denver Nuggets,DEN,33386850
 portemi01,2024,Denver Nuggets,DEN,35859950
 portemi01,2025,Brooklyn Nets,BRK,38333050
+herroty01,2019,Miami Heat,MIA,3640200
+herroty01,2020,Miami Heat,MIA,3822240
+herroty01,2021,Miami Heat,MIA,4004280
+herroty01,2022,Miami Heat,MIA,5722116
+herroty01,2023,Miami Heat,MIA,27000000
+herroty01,2024,Miami Heat,MIA,29000000
+herroty01,2025,Miami Heat,MIA,31000000
 dosunay01,2021,Chicago Bulls,CHI,925258
 dosunay01,2022,Chicago Bulls,CHI,1563518
 dosunay01,2023,Chicago Bulls,CHI,6481482
 dosunay01,2024,Chicago Bulls,CHI,7000000
 dosunay01,2025,Minnesota Timberwolves,MIN,7518518
-garlada01,2019,Cleveland Cavaliers,CLE,6400920
-garlada01,2020,Cleveland Cavaliers,CLE,6720720
-garlada01,2021,Cleveland Cavaliers,CLE,7040880
-garlada01,2022,Cleveland Cavaliers,CLE,8920795
-garlada01,2023,Cleveland Cavaliers,CLE,34005250
-garlada01,2024,Cleveland Cavaliers,CLE,36725670
-garlada01,2025,Los Angeles Clippers,LAC,39446090
+castlst01,2024,San Antonio Spurs,SAS,9105120
+castlst01,2025,San Antonio Spurs,SAS,9560520
 hardeja01,2009,Oklahoma City Thunder,OKC,4054160
 hardeja01,2010,Oklahoma City Thunder,OKC,4304520
 hardeja01,2011,Oklahoma City Thunder,OKC,4604760
@@ -258,9 +253,22 @@ hardeja01,2022,Philadelphia 76ers,PHI,33000000
 hardeja01,2023,Los Angeles Clippers,LAC,35680595
 hardeja01,2024,Los Angeles Clippers,LAC,33653846
 hardeja01,2025,Cleveland Cavaliers,CLE,39446090
-castlst01,2024,San Antonio Spurs,SAS,9105120
-castlst01,2025,San Antonio Spurs,SAS,9560520
 cowarce01,2025,Memphis Grizzlies,MEM,5715120
+garlada01,2019,Cleveland Cavaliers,CLE,6400920
+garlada01,2020,Cleveland Cavaliers,CLE,6720720
+garlada01,2021,Cleveland Cavaliers,CLE,7040880
+garlada01,2022,Cleveland Cavaliers,CLE,8920795
+garlada01,2023,Cleveland Cavaliers,CLE,34005250
+garlada01,2024,Cleveland Cavaliers,CLE,36725670
+garlada01,2025,Los Angeles Clippers,LAC,39446090
+georgky01,2024,Washington Wizards,WAS,2825520
+georgky01,2025,Washington Wizards,WAS,2966760
+banede01,2020,Memphis Grizzlies,MEM,1936440
+banede01,2021,Memphis Grizzlies,MEM,2033160
+banede01,2022,Memphis Grizzlies,MEM,2130240
+banede01,2023,Memphis Grizzlies,MEM,3845083
+banede01,2024,Memphis Grizzlies,MEM,34005250
+banede01,2025,Orlando Magic,ORL,36725670
 youngtr01,2018,Atlanta Hawks,ATL,5356440
 youngtr01,2019,Atlanta Hawks,ATL,6273000
 youngtr01,2020,Atlanta Hawks,ATL,6571800
@@ -269,23 +277,28 @@ youngtr01,2022,Atlanta Hawks,ATL,37096500
 youngtr01,2023,Atlanta Hawks,ATL,40064220
 youngtr01,2024,Atlanta Hawks,ATL,43031940
 youngtr01,2025,Washington Wizards,WAS,46394100
-georgky01,2024,Washington Wizards,WAS,2825520
-georgky01,2025,Washington Wizards,WAS,2966760
 mcdanja02,2020,Minnesota Timberwolves,MIN,1964760
 mcdanja02,2021,Minnesota Timberwolves,MIN,2063280
 mcdanja02,2022,Minnesota Timberwolves,MIN,2161440
 mcdanja02,2023,Minnesota Timberwolves,MIN,3901399
 mcdanja02,2024,Minnesota Timberwolves,MIN,23017242
 mcdanja02,2025,Minnesota Timberwolves,MIN,24393104
-banede01,2020,Memphis Grizzlies,MEM,1936440
-banede01,2021,Memphis Grizzlies,MEM,2033160
-banede01,2022,Memphis Grizzlies,MEM,2130240
-banede01,2023,Memphis Grizzlies,MEM,3845083
-banede01,2024,Memphis Grizzlies,MEM,34005250
-banede01,2025,Orlando Magic,ORL,36725670
 millebr02,2023,Charlotte Hornets,CHO,10880400
 millebr02,2024,Charlotte Hornets,CHO,11424600
 millebr02,2025,Charlotte Hornets,CHO,11968800
+reidna01,2019,Minnesota Timberwolves,MIN,898310
+reidna01,2020,Minnesota Timberwolves,MIN,1517981
+reidna01,2021,Minnesota Timberwolves,MIN,1782621
+reidna01,2022,Minnesota Timberwolves,MIN,1930681
+reidna01,2023,Minnesota Timberwolves,MIN,12950400
+reidna01,2024,Minnesota Timberwolves,MIN,13986432
+reidna01,2025,Minnesota Timberwolves,MIN,21551724
+quickim01,2020,New York Knicks,NYK,2105520
+quickim01,2021,New York Knicks,NYK,2210640
+quickim01,2022,New York Knicks,NYK,2316240
+quickim01,2023,Toronto Raptors,TOR,4171548
+quickim01,2024,Toronto Raptors,TOR,32500000
+quickim01,2025,Toronto Raptors,TOR,32500000
 brookdi01,2017,Memphis Grizzlies,MEM,815615
 brookdi01,2018,Memphis Grizzlies,MEM,1378242
 brookdi01,2019,Memphis Grizzlies,MEM,1618520
@@ -298,6 +311,7 @@ brookdi01,2025,Phoenix Suns,PHO,21124110
 thompam01,2023,Houston Rockets,HOU,8809320
 thompam01,2024,Houston Rockets,HOU,9249960
 thompam01,2025,Houston Rockets,HOU,9690600
+harpedy01,2025,San Antonio Spurs,SAS,12370320
 curryst01,2009,Golden State Warriors,GSW,2710560
 curryst01,2010,Golden State Warriors,GSW,2913840
 curryst01,2011,Golden State Warriors,GSW,3117120
@@ -315,21 +329,41 @@ curryst01,2022,Golden State Warriors,GSW,48070014
 curryst01,2023,Golden State Warriors,GSW,51915615
 curryst01,2024,Golden State Warriors,GSW,55761216
 curryst01,2025,Golden State Warriors,GSW,59606817
-reidna01,2019,Minnesota Timberwolves,MIN,898310
-reidna01,2020,Minnesota Timberwolves,MIN,1517981
-reidna01,2021,Minnesota Timberwolves,MIN,1782621
-reidna01,2022,Minnesota Timberwolves,MIN,1930681
-reidna01,2023,Minnesota Timberwolves,MIN,12950400
-reidna01,2024,Minnesota Timberwolves,MIN,13986432
-reidna01,2025,Minnesota Timberwolves,MIN,21551724
 fearsje01,2025,New Orleans Pelicans,NOP,7520040
+podzibr01,2023,Golden State Warriors,GSW,3352440
+podzibr01,2024,Golden State Warriors,GSW,3519960
+podzibr01,2025,Golden State Warriors,GSW,3687960
 buzelma01,2024,Chicago Bulls,CHI,5195520
 buzelma01,2025,Chicago Bulls,CHI,5455560
+jenkida01,2024,Detroit Pistons,DET,
+jenkida01,2025,Detroit Pistons,DET,3809524
+jenkida01,2025,Detroit Pistons,DET,
+ballla01,2020,Charlotte Hornets,CHO,7839960
+ballla01,2021,Charlotte Hornets,CHO,8231760
+ballla01,2022,Charlotte Hornets,CHO,8623920
+ballla01,2023,Charlotte Hornets,CHO,10900635
+ballla01,2024,Charlotte Hornets,CHO,35147000
+ballla01,2025,Charlotte Hornets,CHO,37958760
+bridgmi02,2018,Charlotte Hornets,CHO,3206640
+bridgmi02,2019,Charlotte Hornets,CHO,3755400
+bridgmi02,2020,Charlotte Hornets,CHO,3934320
+bridgmi02,2021,Charlotte Hornets,CHO,5421493
+bridgmi02,2023,Charlotte Hornets,CHO,7921300
+bridgmi02,2024,Charlotte Hornets,CHO,27173913
+bridgmi02,2025,Charlotte Hornets,CHO,25000000
+mccaija01,2024,Philadelphia 76ers,PHI,4020360
+mccaija01,2025,Oklahoma City Thunder,OKC,4221360
 smithja05,2022,Houston Rockets,HOU,8882640
 smithja05,2023,Houston Rockets,HOU,9326520
 smithja05,2024,Houston Rockets,HOU,9770880
 smithja05,2025,Houston Rockets,HOU,12350392
 baileac01,2025,Utah Jazz,UTA,9069840
+beysa01,2020,Detroit Pistons,DET,2689920
+beysa01,2021,Detroit Pistons,DET,2824320
+beysa01,2022,Atlanta Hawks,ATL,2959080
+beysa01,2023,Atlanta Hawks,ATL,4556983
+beysa01,2024,Washington Wizards,WAS,6440678
+beysa01,2025,New Orleans Pelicans,NOP,6118644
 georgpa01,2010,Indiana Pacers,IND,2238360
 georgpa01,2011,Indiana Pacers,IND,2406240
 georgpa01,2012,Indiana Pacers,IND,2574120
@@ -346,37 +380,16 @@ georgpa01,2022,Los Angeles Clippers,LAC,42492492
 georgpa01,2023,Los Angeles Clippers,LAC,45640084
 georgpa01,2024,Philadelphia 76ers,PHI,49205800
 georgpa01,2025,Philadelphia 76ers,PHI,51666090
-harpedy01,2025,San Antonio Spurs,SAS,12370320
-podzibr01,2023,Golden State Warriors,GSW,3352440
-podzibr01,2024,Golden State Warriors,GSW,3519960
-podzibr01,2025,Golden State Warriors,GSW,3687960
+mitchda01,2021,Sacramento Kings,SAC,4603200
+mitchda01,2022,Sacramento Kings,SAC,4833600
+mitchda01,2023,Sacramento Kings,SAC,5063640
+mitchda01,2024,Miami Heat,MIA,6451077
+mitchda01,2025,Miami Heat,MIA,11600000
 mitchaj01,2024,Oklahoma City Thunder,OKC,3000000
 mitchaj01,2024,Oklahoma City Thunder,OKC,
 mitchaj01,2025,Oklahoma City Thunder,OKC,3000000
-quickim01,2020,New York Knicks,NYK,2105520
-quickim01,2021,New York Knicks,NYK,2210640
-quickim01,2022,New York Knicks,NYK,2316240
-quickim01,2023,Toronto Raptors,TOR,4171548
-quickim01,2024,Toronto Raptors,TOR,32500000
-quickim01,2025,Toronto Raptors,TOR,32500000
-jenkida01,2024,Detroit Pistons,DET,
-jenkida01,2025,Detroit Pistons,DET,3809524
-jenkida01,2025,Detroit Pistons,DET,
-mccaija01,2024,Philadelphia 76ers,PHI,4020360
-mccaija01,2025,Oklahoma City Thunder,OKC,4221360
-beysa01,2020,Detroit Pistons,DET,2689920
-beysa01,2021,Detroit Pistons,DET,2824320
-beysa01,2022,Atlanta Hawks,ATL,2959080
-beysa01,2023,Atlanta Hawks,ATL,4556983
-beysa01,2024,Washington Wizards,WAS,6440678
-beysa01,2025,New Orleans Pelicans,NOP,6118644
-bridgmi02,2018,Charlotte Hornets,CHO,3206640
-bridgmi02,2019,Charlotte Hornets,CHO,3755400
-bridgmi02,2020,Charlotte Hornets,CHO,3934320
-bridgmi02,2021,Charlotte Hornets,CHO,5421493
-bridgmi02,2023,Charlotte Hornets,CHO,7921300
-bridgmi02,2024,Charlotte Hornets,CHO,27173913
-bridgmi02,2025,Charlotte Hornets,CHO,25000000
+spencca01,2024,Memphis Grizzlies,MEM,
+spencca01,2025,Memphis Grizzlies,MEM,2537989
 embiijo01,2014,Philadelphia 76ers,PHI,4427640
 embiijo01,2015,Philadelphia 76ers,PHI,4626960
 embiijo01,2016,Philadelphia 76ers,PHI,4826160
@@ -389,11 +402,6 @@ embiijo01,2022,Philadelphia 76ers,PHI,33616770
 embiijo01,2023,Philadelphia 76ers,PHI,47607350
 embiijo01,2024,Philadelphia 76ers,PHI,51415938
 embiijo01,2025,Philadelphia 76ers,PHI,55224526
-mitchda01,2021,Sacramento Kings,SAC,4603200
-mitchda01,2022,Sacramento Kings,SAC,4833600
-mitchda01,2023,Sacramento Kings,SAC,5063640
-mitchda01,2024,Miami Heat,MIA,6451077
-mitchda01,2025,Miami Heat,MIA,11600000
 jeromty01,2019,Phoenix Suns,PHO,2193480
 jeromty01,2020,Oklahoma City Thunder,OKC,2303040
 jeromty01,2021,Oklahoma City Thunder,OKC,2412840
@@ -402,42 +410,28 @@ jeromty01,2022,Golden State Warriors,GSW,
 jeromty01,2023,Cleveland Cavaliers,CLE,2439025
 jeromty01,2024,Cleveland Cavaliers,CLE,2560975
 jeromty01,2025,Memphis Grizzlies,MEM,8781000
-spencca01,2024,Memphis Grizzlies,MEM,
-spencca01,2025,Memphis Grizzlies,MEM,2537989
 johnsja05,2021,Atlanta Hawks,ATL,2659560
 johnsja05,2022,Atlanta Hawks,ATL,2792640
 johnsja05,2023,Atlanta Hawks,ATL,2925360
 johnsja05,2024,Atlanta Hawks,ATL,4510905
 johnsja05,2025,Atlanta Hawks,ATL,30000000
+powelno01,2015,Toronto Raptors,TOR,650000
+powelno01,2016,Toronto Raptors,TOR,874636
+powelno01,2017,Toronto Raptors,TOR,1471382
+powelno01,2018,Toronto Raptors,TOR,9367200
+powelno01,2019,Toronto Raptors,TOR,10116576
+powelno01,2020,Portland Trail Blazers,POR,10865952
+powelno01,2021,Los Angeles Clippers,LAC,15517242
+powelno01,2022,Los Angeles Clippers,LAC,16758621
+powelno01,2023,Los Angeles Clippers,LAC,18000000
+powelno01,2024,Los Angeles Clippers,LAC,19241379
+powelno01,2025,Miami Heat,MIA,20482758
 okongon01,2020,Atlanta Hawks,ATL,5813640
 okongon01,2021,Atlanta Hawks,ATL,6104280
 okongon01,2022,Atlanta Hawks,ATL,6395160
 okongon01,2023,Atlanta Hawks,ATL,8109063
 okongon01,2024,Atlanta Hawks,ATL,14000000
 okongon01,2025,Atlanta Hawks,ATL,15000000
-ballla01,2020,Charlotte Hornets,CHO,7839960
-ballla01,2021,Charlotte Hornets,CHO,8231760
-ballla01,2022,Charlotte Hornets,CHO,8623920
-ballla01,2023,Charlotte Hornets,CHO,10900635
-ballla01,2024,Charlotte Hornets,CHO,35147000
-ballla01,2025,Charlotte Hornets,CHO,37958760
-kuminjo01,2021,Golden State Warriors,GSW,5466360
-kuminjo01,2022,Golden State Warriors,GSW,5739840
-kuminjo01,2023,Golden State Warriors,GSW,6012840
-kuminjo01,2024,Golden State Warriors,GSW,7636307
-kuminjo01,2025,Atlanta Hawks,ATL,23799569
-lavinza01,2014,Minnesota Timberwolves,MIN,2055840
-lavinza01,2015,Minnesota Timberwolves,MIN,2148360
-lavinza01,2016,Minnesota Timberwolves,MIN,2240880
-lavinza01,2017,Chicago Bulls,CHI,3202217
-lavinza01,2018,Chicago Bulls,CHI,19500000
-lavinza01,2019,Chicago Bulls,CHI,19500000
-lavinza01,2020,Chicago Bulls,CHI,19500000
-lavinza01,2021,Chicago Bulls,CHI,19500000
-lavinza01,2022,Chicago Bulls,CHI,37096500
-lavinza01,2023,Chicago Bulls,CHI,40064220
-lavinza01,2024,Sacramento Kings,SAC,44531940
-lavinza01,2025,Sacramento Kings,SAC,47499660
 jamesle01,2003,Cleveland Cavaliers,CLE,4018920
 jamesle01,2004,Cleveland Cavaliers,CLE,4320360
 jamesle01,2005,Cleveland Cavaliers,CLE,4621800
@@ -461,21 +455,23 @@ jamesle01,2022,Los Angeles Lakers,LAL,44474988
 jamesle01,2023,Los Angeles Lakers,LAL,47607350
 jamesle01,2024,Los Angeles Lakers,LAL,48728845
 jamesle01,2025,Los Angeles Lakers,LAL,52627153
-irvinky01,2011,Cleveland Cavaliers,CLE,5144280
-irvinky01,2012,Cleveland Cavaliers,CLE,5530080
-irvinky01,2013,Cleveland Cavaliers,CLE,5607240
-irvinky01,2014,Cleveland Cavaliers,CLE,7070730
-irvinky01,2015,Cleveland Cavaliers,CLE,14746000
-irvinky01,2016,Cleveland Cavaliers,CLE,17638063
-irvinky01,2017,Boston Celtics,BOS,18868625
-irvinky01,2018,Boston Celtics,BOS,20099189
-irvinky01,2019,Brooklyn Nets,BRK,31742000
-irvinky01,2020,Brooklyn Nets,BRK,33460350
-irvinky01,2021,Brooklyn Nets,BRK,34916200
-irvinky01,2022,Dallas Mavericks,DAL,38917057
-irvinky01,2023,Dallas Mavericks,DAL,37037037
-irvinky01,2024,Dallas Mavericks,DAL,41000000
-irvinky01,2025,Dallas Mavericks,DAL,36566002
+kuminjo01,2021,Golden State Warriors,GSW,5466360
+kuminjo01,2022,Golden State Warriors,GSW,5739840
+kuminjo01,2023,Golden State Warriors,GSW,6012840
+kuminjo01,2024,Golden State Warriors,GSW,7636307
+kuminjo01,2025,Atlanta Hawks,ATL,23799569
+lavinza01,2014,Minnesota Timberwolves,MIN,2055840
+lavinza01,2015,Minnesota Timberwolves,MIN,2148360
+lavinza01,2016,Minnesota Timberwolves,MIN,2240880
+lavinza01,2017,Chicago Bulls,CHI,3202217
+lavinza01,2018,Chicago Bulls,CHI,19500000
+lavinza01,2019,Chicago Bulls,CHI,19500000
+lavinza01,2020,Chicago Bulls,CHI,19500000
+lavinza01,2021,Chicago Bulls,CHI,19500000
+lavinza01,2022,Chicago Bulls,CHI,37096500
+lavinza01,2023,Chicago Bulls,CHI,40064220
+lavinza01,2024,Sacramento Kings,SAC,44531940
+lavinza01,2025,Sacramento Kings,SAC,47499660
 thompkl01,2011,Golden State Warriors,GSW,2126520
 thompkl01,2012,Golden State Warriors,GSW,2286000
 thompkl01,2013,Golden State Warriors,GSW,2317920
@@ -491,6 +487,36 @@ thompkl01,2022,Golden State Warriors,GSW,40600080
 thompkl01,2023,Golden State Warriors,GSW,43219440
 thompkl01,2024,Dallas Mavericks,DAL,15873016
 thompkl01,2025,Dallas Mavericks,DAL,16666667
+huntede01,2019,Atlanta Hawks,ATL,7068360
+huntede01,2020,Atlanta Hawks,ATL,7422000
+huntede01,2021,Atlanta Hawks,ATL,7775400
+huntede01,2022,Atlanta Hawks,ATL,9835881
+huntede01,2023,Atlanta Hawks,ATL,20089286
+huntede01,2024,Cleveland Cavaliers,CLE,21696429
+huntede01,2025,Sacramento Kings,SAC,23303571
+greenja05,2021,Houston Rockets,HOU,8992200
+greenja05,2022,Houston Rockets,HOU,9441840
+greenja05,2023,Houston Rockets,HOU,9891480
+greenja05,2024,Houston Rockets,HOU,12483048
+greenja05,2025,Phoenix Suns,PHO,33584499
+irvinky01,2011,Cleveland Cavaliers,CLE,5144280
+irvinky01,2012,Cleveland Cavaliers,CLE,5530080
+irvinky01,2013,Cleveland Cavaliers,CLE,5607240
+irvinky01,2014,Cleveland Cavaliers,CLE,7070730
+irvinky01,2015,Cleveland Cavaliers,CLE,14746000
+irvinky01,2016,Cleveland Cavaliers,CLE,17638063
+irvinky01,2017,Boston Celtics,BOS,18868625
+irvinky01,2018,Boston Celtics,BOS,20099189
+irvinky01,2019,Brooklyn Nets,BRK,31742000
+irvinky01,2020,Brooklyn Nets,BRK,33460350
+irvinky01,2021,Brooklyn Nets,BRK,34916200
+irvinky01,2022,Dallas Mavericks,DAL,38917057
+irvinky01,2023,Dallas Mavericks,DAL,37037037
+irvinky01,2024,Dallas Mavericks,DAL,41000000
+irvinky01,2025,Dallas Mavericks,DAL,36566002
+camarto01,2023,Portland Trail Blazers,POR,1119563
+camarto01,2024,Portland Trail Blazers,POR,1891857
+camarto01,2025,Portland Trail Blazers,POR,2221677
 barrerj01,2019,New York Knicks,NYK,7839960
 barrerj01,2020,New York Knicks,NYK,8231760
 barrerj01,2021,New York Knicks,NYK,8623920
@@ -498,6 +524,16 @@ barrerj01,2022,New York Knicks,NYK,10900635
 barrerj01,2023,Toronto Raptors,TOR,23883929
 barrerj01,2024,Toronto Raptors,TOR,25794643
 barrerj01,2025,Toronto Raptors,TOR,27705357
+sabondo01,2016,Oklahoma City Thunder,OKC,2440200
+sabondo01,2017,Indiana Pacers,IND,2550000
+sabondo01,2018,Indiana Pacers,IND,2659800
+sabondo01,2019,Indiana Pacers,IND,3529555
+sabondo01,2020,Indiana Pacers,IND,19800000
+sabondo01,2021,Sacramento Kings,SAC,18500000
+sabondo01,2022,Sacramento Kings,SAC,18500000
+sabondo01,2023,Sacramento Kings,SAC,30600000
+sabondo01,2024,Sacramento Kings,SAC,40500000
+sabondo01,2025,Sacramento Kings,SAC,42336000
 lillada01,2012,Portland Trail Blazers,POR,3065040
 lillada01,2013,Portland Trail Blazers,POR,3202920
 lillada01,2014,Portland Trail Blazers,POR,3340920
@@ -513,60 +549,6 @@ lillada01,2023,Milwaukee Bucks,MIL,45640084
 lillada01,2024,Milwaukee Bucks,MIL,48787676
 lillada01,2025,Milwaukee Bucks,MIL,22516603
 lillada01,2025,Portland Trail Blazers,POR,14104000
-camarto01,2023,Portland Trail Blazers,POR,1119563
-camarto01,2024,Portland Trail Blazers,POR,1891857
-camarto01,2025,Portland Trail Blazers,POR,2221677
-huntede01,2019,Atlanta Hawks,ATL,7068360
-huntede01,2020,Atlanta Hawks,ATL,7422000
-huntede01,2021,Atlanta Hawks,ATL,7775400
-huntede01,2022,Atlanta Hawks,ATL,9835881
-huntede01,2023,Atlanta Hawks,ATL,20089286
-huntede01,2024,Cleveland Cavaliers,CLE,21696429
-huntede01,2025,Sacramento Kings,SAC,23303571
-powelno01,2015,Toronto Raptors,TOR,650000
-powelno01,2016,Toronto Raptors,TOR,874636
-powelno01,2017,Toronto Raptors,TOR,1471382
-powelno01,2018,Toronto Raptors,TOR,9367200
-powelno01,2019,Toronto Raptors,TOR,10116576
-powelno01,2020,Portland Trail Blazers,POR,10865952
-powelno01,2021,Los Angeles Clippers,LAC,15517242
-powelno01,2022,Los Angeles Clippers,LAC,16758621
-powelno01,2023,Los Angeles Clippers,LAC,18000000
-powelno01,2024,Los Angeles Clippers,LAC,19241379
-powelno01,2025,Miami Heat,MIA,20482758
-sabondo01,2016,Oklahoma City Thunder,OKC,2440200
-sabondo01,2017,Indiana Pacers,IND,2550000
-sabondo01,2018,Indiana Pacers,IND,2659800
-sabondo01,2019,Indiana Pacers,IND,3529555
-sabondo01,2020,Indiana Pacers,IND,19800000
-sabondo01,2021,Sacramento Kings,SAC,18500000
-sabondo01,2022,Sacramento Kings,SAC,18500000
-sabondo01,2023,Sacramento Kings,SAC,30600000
-sabondo01,2024,Sacramento Kings,SAC,40500000
-sabondo01,2025,Sacramento Kings,SAC,42336000
-greenja05,2021,Houston Rockets,HOU,8992200
-greenja05,2022,Houston Rockets,HOU,9441840
-greenja05,2023,Houston Rockets,HOU,9891480
-greenja05,2024,Houston Rockets,HOU,12483048
-greenja05,2025,Phoenix Suns,PHO,33584499
-sensabr01,2023,Utah Jazz,UTA,2448600
-sensabr01,2024,Utah Jazz,UTA,2571480
-sensabr01,2025,Utah Jazz,UTA,2693760
-whitede01,2017,San Antonio Spurs,SAS,1404600
-whitede01,2018,San Antonio Spurs,SAS,1667160
-whitede01,2019,San Antonio Spurs,SAS,1948080
-whitede01,2020,San Antonio Spurs,SAS,3516284
-whitede01,2021,Boston Celtics,BOS,15178571
-whitede01,2022,Boston Celtics,BOS,16892857
-whitede01,2023,Boston Celtics,BOS,18357143
-whitede01,2024,Boston Celtics,BOS,20071429
-whitede01,2025,Boston Celtics,BOS,28100000
-cunnica01,2021,Detroit Pistons,DET,10050120
-cunnica01,2022,Detroit Pistons,DET,10552800
-cunnica01,2023,Detroit Pistons,DET,11055360
-cunnica01,2024,Detroit Pistons,DET,13940809
-cunnica01,2025,Detroit Pistons,DET,46394100
-edgecvj01,2025,Philadelphia 76ers,PHI,11108880
 anunoog01,2017,Toronto Raptors,TOR,1645200
 anunoog01,2018,Toronto Raptors,TOR,1952760
 anunoog01,2019,Toronto Raptors,TOR,2281800
@@ -576,23 +558,16 @@ anunoog01,2022,Toronto Raptors,TOR,17357143
 anunoog01,2023,New York Knicks,NYK,18642857
 anunoog01,2024,New York Knicks,NYK,36637932
 anunoog01,2025,New York Knicks,NYK,39568966
-hylanbo01,2021,Denver Nuggets,DEN,2096880
-hylanbo01,2022,Los Angeles Clippers,LAC,2201520
-hylanbo01,2023,Los Angeles Clippers,LAC,2306400
-hylanbo01,2024,Atlanta Hawks,ATL,4158439
-hylanbo01,2024,Minnesota Timberwolves,MIN,
-hylanbo01,2025,Minnesota Timberwolves,MIN,2296274
-pritcpa01,2020,Boston Celtics,BOS,2035800
-pritcpa01,2021,Boston Celtics,BOS,2137440
-pritcpa01,2022,Boston Celtics,BOS,2239200
-pritcpa01,2023,Boston Celtics,BOS,4037277
-pritcpa01,2024,Boston Celtics,BOS,6696429
-pritcpa01,2025,Boston Celtics,BOS,7232143
-wiggiaa01,2021,Oklahoma City Thunder,OKC,1000000
-wiggiaa01,2022,Oklahoma City Thunder,OKC,1563518
-wiggiaa01,2023,Oklahoma City Thunder,OKC,1836096
-wiggiaa01,2024,Oklahoma City Thunder,OKC,10514017
-wiggiaa01,2025,Oklahoma City Thunder,OKC,10102803
+brownja02,2016,Boston Celtics,BOS,4743000
+brownja02,2017,Boston Celtics,BOS,4956480
+brownja02,2018,Boston Celtics,BOS,5169960
+brownja02,2019,Boston Celtics,BOS,6534829
+brownja02,2020,Boston Celtics,BOS,23437500
+brownja02,2021,Boston Celtics,BOS,24830357
+brownja02,2022,Boston Celtics,BOS,28741071
+brownja02,2023,Boston Celtics,BOS,31830357
+brownja02,2024,Boston Celtics,BOS,49205800
+brownja02,2025,Boston Celtics,BOS,53142264
 whiteco01,2019,Chicago Bulls,CHI,5307120
 whiteco01,2020,Chicago Bulls,CHI,5572680
 whiteco01,2021,Chicago Bulls,CHI,5837760
@@ -600,11 +575,37 @@ whiteco01,2022,Chicago Bulls,CHI,7413955
 whiteco01,2023,Chicago Bulls,CHI,11111111
 whiteco01,2024,Chicago Bulls,CHI,12000000
 whiteco01,2025,Charlotte Hornets,CHO,12888889
+edgecvj01,2025,Philadelphia 76ers,PHI,11108880
+sensabr01,2023,Utah Jazz,UTA,2448600
+sensabr01,2024,Utah Jazz,UTA,2571480
+sensabr01,2025,Utah Jazz,UTA,2693760
+collijo01,2017,Atlanta Hawks,ATL,1936920
+collijo01,2018,Atlanta Hawks,ATL,2299080
+collijo01,2019,Atlanta Hawks,ATL,2686560
+collijo01,2020,Atlanta Hawks,ATL,4137302
+collijo01,2021,Atlanta Hawks,ATL,23000000
+collijo01,2022,Atlanta Hawks,ATL,23500000
+collijo01,2023,Utah Jazz,UTA,25340000
+collijo01,2024,Utah Jazz,UTA,26580000
+collijo01,2025,Los Angeles Clippers,LAC,26580000
 dasiltr01,2024,Orlando Magic,ORL,3628440
 dasiltr01,2025,Orlando Magic,ORL,3809520
-jaqueja01,2023,Miami Heat,MIA,3510600
-jaqueja01,2024,Miami Heat,MIA,3685800
-jaqueja01,2025,Miami Heat,MIA,3861600
+whitede01,2017,San Antonio Spurs,SAS,1404600
+whitede01,2018,San Antonio Spurs,SAS,1667160
+whitede01,2019,San Antonio Spurs,SAS,1948080
+whitede01,2020,San Antonio Spurs,SAS,3516284
+whitede01,2021,Boston Celtics,BOS,15178571
+whitede01,2022,Boston Celtics,BOS,16892857
+whitede01,2023,Boston Celtics,BOS,18357143
+whitede01,2024,Boston Celtics,BOS,20071429
+whitede01,2025,Boston Celtics,BOS,28100000
+rolliry01,2022,Golden State Warriors,GSW,1017781
+rolliry01,2023,Washington Wizards,WAS,1719864
+rolliry01,2023,Milwaukee Bucks,MIL,
+rolliry01,2024,Washington Wizards,WAS,600000
+rolliry01,2024,Milwaukee Bucks,MIL,491887
+rolliry01,2024,Milwaukee Bucks,MIL,
+rolliry01,2025,Milwaukee Bucks,MIL,4000000
 lopezbr01,2008,New Jersey Nets,NJN,2098560
 lopezbr01,2009,New Jersey Nets,NJN,2225880
 lopezbr01,2010,New Jersey Nets,NJN,2413320
@@ -623,32 +624,17 @@ lopezbr01,2022,Milwaukee Bucks,MIL,13906976
 lopezbr01,2023,Milwaukee Bucks,MIL,25000000
 lopezbr01,2024,Milwaukee Bucks,MIL,23000000
 lopezbr01,2025,Los Angeles Clippers,LAC,8750000
-collijo01,2017,Atlanta Hawks,ATL,1936920
-collijo01,2018,Atlanta Hawks,ATL,2299080
-collijo01,2019,Atlanta Hawks,ATL,2686560
-collijo01,2020,Atlanta Hawks,ATL,4137302
-collijo01,2021,Atlanta Hawks,ATL,23000000
-collijo01,2022,Atlanta Hawks,ATL,23500000
-collijo01,2023,Utah Jazz,UTA,25340000
-collijo01,2024,Utah Jazz,UTA,26580000
-collijo01,2025,Los Angeles Clippers,LAC,26580000
+cunnica01,2021,Detroit Pistons,DET,10050120
+cunnica01,2022,Detroit Pistons,DET,10552800
+cunnica01,2023,Detroit Pistons,DET,11055360
+cunnica01,2024,Detroit Pistons,DET,13940809
+cunnica01,2025,Detroit Pistons,DET,46394100
 jonestr01,2020,San Antonio Spurs,SAS,898310
 jonestr01,2021,San Antonio Spurs,SAS,1517981
 jonestr01,2022,San Antonio Spurs,SAS,1782621
 jonestr01,2023,San Antonio Spurs,SAS,9895833
 jonestr01,2024,Chicago Bulls,CHI,9104167
 jonestr01,2025,Chicago Bulls,CHI,8000000
-brownja02,2016,Boston Celtics,BOS,4743000
-brownja02,2017,Boston Celtics,BOS,4956480
-brownja02,2018,Boston Celtics,BOS,5169960
-brownja02,2019,Boston Celtics,BOS,6534829
-brownja02,2020,Boston Celtics,BOS,23437500
-brownja02,2021,Boston Celtics,BOS,24830357
-brownja02,2022,Boston Celtics,BOS,28741071
-brownja02,2023,Boston Celtics,BOS,31830357
-brownja02,2024,Boston Celtics,BOS,49205800
-brownja02,2025,Boston Celtics,BOS,53142264
-queende01,2025,New Orleans Pelicans,NOP,5157960
 oubreke01,2015,Washington Wizards,WAS,1920240
 oubreke01,2016,Washington Wizards,WAS,2006640
 oubreke01,2017,Washington Wizards,WAS,2093040
@@ -660,38 +646,63 @@ oubreke01,2022,Charlotte Hornets,CHO,12600000
 oubreke01,2023,Philadelphia 76ers,PHI,2019706
 oubreke01,2024,Philadelphia 76ers,PHI,7983000
 oubreke01,2025,Philadelphia 76ers,PHI,8382150
-rolliry01,2022,Golden State Warriors,GSW,1017781
-rolliry01,2023,Washington Wizards,WAS,1719864
-rolliry01,2023,Milwaukee Bucks,MIL,
-rolliry01,2024,Washington Wizards,WAS,600000
-rolliry01,2024,Milwaukee Bucks,MIL,491887
-rolliry01,2024,Milwaukee Bucks,MIL,
-rolliry01,2025,Milwaukee Bucks,MIL,4000000
+hylanbo01,2021,Denver Nuggets,DEN,2096880
+hylanbo01,2022,Los Angeles Clippers,LAC,2201520
+hylanbo01,2023,Los Angeles Clippers,LAC,2306400
+hylanbo01,2024,Atlanta Hawks,ATL,4158439
+hylanbo01,2024,Minnesota Timberwolves,MIN,
+hylanbo01,2025,Minnesota Timberwolves,MIN,2296274
+pritcpa01,2020,Boston Celtics,BOS,2035800
+pritcpa01,2021,Boston Celtics,BOS,2137440
+pritcpa01,2022,Boston Celtics,BOS,2239200
+pritcpa01,2023,Boston Celtics,BOS,4037277
+pritcpa01,2024,Boston Celtics,BOS,6696429
+pritcpa01,2025,Boston Celtics,BOS,7232143
+kesslwa01,2022,Utah Jazz,UTA,2696400
+kesslwa01,2023,Utah Jazz,UTA,2831160
+kesslwa01,2024,Utah Jazz,UTA,2965920
+kesslwa01,2025,Utah Jazz,UTA,4878938
+wiggiaa01,2021,Oklahoma City Thunder,OKC,1000000
+wiggiaa01,2022,Oklahoma City Thunder,OKC,1563518
+wiggiaa01,2023,Oklahoma City Thunder,OKC,1836096
+wiggiaa01,2024,Oklahoma City Thunder,OKC,10514017
+wiggiaa01,2025,Oklahoma City Thunder,OKC,10102803
+jaqueja01,2023,Miami Heat,MIA,3510600
+jaqueja01,2024,Miami Heat,MIA,3685800
+jaqueja01,2025,Miami Heat,MIA,3861600
+wareke01,2024,Miami Heat,MIA,4231800
+wareke01,2025,Miami Heat,MIA,4443360
+allengr01,2018,Utah Jazz,UTA,2074320
+allengr01,2019,Memphis Grizzlies,MEM,2277563
+allengr01,2020,Memphis Grizzlies,MEM,2545320
+allengr01,2021,Milwaukee Bucks,MIL,4054695
+allengr01,2022,Milwaukee Bucks,MIL,8500000
+allengr01,2023,Phoenix Suns,PHO,8925000
+allengr01,2024,Phoenix Suns,PHO,15625000
+allengr01,2025,Phoenix Suns,PHO,16875000
+queende01,2025,New Orleans Pelicans,NOP,5157960
+robindu01,2018,Miami Heat,MIA,9474
+robindu01,2019,Miami Heat,MIA,1416852
+robindu01,2020,Miami Heat,MIA,1663861
+robindu01,2021,Miami Heat,MIA,15560000
+robindu01,2022,Miami Heat,MIA,16902000
+robindu01,2023,Miami Heat,MIA,18154000
+robindu01,2024,Miami Heat,MIA,19406000
+robindu01,2025,Detroit Pistons,DET,16834692
+grimequ01,2021,New York Knicks,NYK,2168760
+grimequ01,2022,New York Knicks,NYK,2277000
+grimequ01,2023,Detroit Pistons,DET,2385720
+grimequ01,2024,Philadelphia 76ers,PHI,4296682
+grimequ01,2025,Philadelphia 76ers,PHI,8741209
+hendesc01,2023,Portland Trail Blazers,POR,9770880
+hendesc01,2024,Portland Trail Blazers,POR,10259160
+hendesc01,2025,Portland Trail Blazers,POR,10748040
 vassede01,2020,San Antonio Spurs,SAS,4033440
 vassede01,2021,San Antonio Spurs,SAS,4235160
 vassede01,2022,San Antonio Spurs,SAS,4437000
 vassede01,2023,San Antonio Spurs,SAS,5887899
 vassede01,2024,San Antonio Spurs,SAS,29347826
 vassede01,2025,San Antonio Spurs,SAS,27000000
-murphtr02,2021,New Orleans Pelicans,NOP,3053760
-murphtr02,2022,New Orleans Pelicans,NOP,3206520
-murphtr02,2023,New Orleans Pelicans,NOP,3359280
-murphtr02,2024,New Orleans Pelicans,NOP,5159854
-murphtr02,2025,New Orleans Pelicans,NOP,25000000
-wareke01,2024,Miami Heat,MIA,4231800
-wareke01,2025,Miami Heat,MIA,4443360
-grimequ01,2021,New York Knicks,NYK,2168760
-grimequ01,2022,New York Knicks,NYK,2277000
-grimequ01,2023,Detroit Pistons,DET,2385720
-grimequ01,2024,Philadelphia 76ers,PHI,4296682
-grimequ01,2025,Philadelphia 76ers,PHI,8741209
-kesslwa01,2022,Utah Jazz,UTA,2696400
-kesslwa01,2023,Utah Jazz,UTA,2831160
-kesslwa01,2024,Utah Jazz,UTA,2965920
-kesslwa01,2025,Utah Jazz,UTA,4878938
-hendesc01,2023,Portland Trail Blazers,POR,9770880
-hendesc01,2024,Portland Trail Blazers,POR,10259160
-hendesc01,2025,Portland Trail Blazers,POR,10748040
 allenja01,2017,Brooklyn Nets,BRK,1713720
 allenja01,2018,Brooklyn Nets,BRK,2034120
 allenja01,2019,Brooklyn Nets,BRK,2376840
@@ -701,45 +712,11 @@ allenja01,2022,Cleveland Cavaliers,CLE,20000000
 allenja01,2023,Cleveland Cavaliers,CLE,20000000
 allenja01,2024,Cleveland Cavaliers,CLE,20000000
 allenja01,2025,Cleveland Cavaliers,CLE,20000000
-allengr01,2018,Utah Jazz,UTA,2074320
-allengr01,2019,Memphis Grizzlies,MEM,2277563
-allengr01,2020,Memphis Grizzlies,MEM,2545320
-allengr01,2021,Milwaukee Bucks,MIL,4054695
-allengr01,2022,Milwaukee Bucks,MIL,8500000
-allengr01,2023,Phoenix Suns,PHO,8925000
-allengr01,2024,Phoenix Suns,PHO,15625000
-allengr01,2025,Phoenix Suns,PHO,16875000
-nembhan01,2022,Indiana Pacers,IND,2244111
-nembhan01,2023,Indiana Pacers,IND,2131905
-nembhan01,2024,Indiana Pacers,IND,2019699
-nembhan01,2025,Indiana Pacers,IND,18102000
-robindu01,2018,Miami Heat,MIA,9474
-robindu01,2019,Miami Heat,MIA,1416852
-robindu01,2020,Miami Heat,MIA,1663861
-robindu01,2021,Miami Heat,MIA,15560000
-robindu01,2022,Miami Heat,MIA,16902000
-robindu01,2023,Miami Heat,MIA,18154000
-robindu01,2024,Miami Heat,MIA,19406000
-robindu01,2025,Detroit Pistons,DET,16834692
-champju02,2022,San Antonio Spurs,SAS,
-champju02,2023,San Antonio Spurs,SAS,3000000
-champju02,2024,San Antonio Spurs,SAS,3000000
-champju02,2025,San Antonio Spurs,SAS,3000000
-walteja01,2024,Toronto Raptors,TOR,3465000
-walteja01,2025,Toronto Raptors,TOR,3638160
-braunch01,2022,Denver Nuggets,DEN,2808600
-braunch01,2023,Denver Nuggets,DEN,2949120
-braunch01,2024,Denver Nuggets,DEN,3089640
-braunch01,2025,Denver Nuggets,DEN,4921797
-kuzmaky01,2017,Los Angeles Lakers,LAL,1423560
-kuzmaky01,2018,Los Angeles Lakers,LAL,1689840
-kuzmaky01,2019,Los Angeles Lakers,LAL,1974600
-kuzmaky01,2020,Los Angeles Lakers,LAL,3562178
-kuzmaky01,2021,Washington Wizards,WAS,13000000
-kuzmaky01,2022,Washington Wizards,WAS,13000000
-kuzmaky01,2023,Washington Wizards,WAS,25568182
-kuzmaky01,2024,Milwaukee Bucks,MIL,24456061
-kuzmaky01,2025,Milwaukee Bucks,MIL,22410605
+murphtr02,2021,New Orleans Pelicans,NOP,3053760
+murphtr02,2022,New Orleans Pelicans,NOP,3206520
+murphtr02,2023,New Orleans Pelicans,NOP,3359280
+murphtr02,2024,New Orleans Pelicans,NOP,5159854
+murphtr02,2025,New Orleans Pelicans,NOP,25000000
 nesmiaa01,2020,Boston Celtics,BOS,3458400
 nesmiaa01,2021,Boston Celtics,BOS,3631200
 nesmiaa01,2022,Indiana Pacers,IND,3804360
@@ -753,6 +730,14 @@ hachiru01,2022,Los Angeles Lakers,LAL,6263188
 hachiru01,2023,Los Angeles Lakers,LAL,15740741
 hachiru01,2024,Los Angeles Lakers,LAL,17000000
 hachiru01,2025,Los Angeles Lakers,LAL,18259259
+nembhan01,2022,Indiana Pacers,IND,2244111
+nembhan01,2023,Indiana Pacers,IND,2131905
+nembhan01,2024,Indiana Pacers,IND,2019699
+nembhan01,2025,Indiana Pacers,IND,18102000
+champju02,2022,San Antonio Spurs,SAS,
+champju02,2023,San Antonio Spurs,SAS,3000000
+champju02,2024,San Antonio Spurs,SAS,3000000
+champju02,2025,San Antonio Spurs,SAS,3000000
 holidjr01,2009,Philadelphia 76ers,PHI,1514280
 holidjr01,2010,Philadelphia 76ers,PHI,1627920
 holidjr01,2011,Philadelphia 76ers,PHI,1741440
@@ -770,14 +755,8 @@ holidjr01,2022,Milwaukee Bucks,MIL,33665040
 holidjr01,2023,Boston Celtics,BOS,36861707
 holidjr01,2024,Boston Celtics,BOS,30000000
 holidjr01,2025,Portland Trail Blazers,POR,32400000
-shamela01,2018,Los Angeles Clippers,LAC,1703640
-shamela01,2019,Los Angeles Clippers,LAC,1995120
-shamela01,2020,Brooklyn Nets,BRK,2090040
-shamela01,2021,Phoenix Suns,PHO,3768342
-shamela01,2022,Phoenix Suns,PHO,9500000
-shamela01,2023,Washington Wizards,WAS,10250000
-shamela01,2024,New York Knicks,NYK,1343690
-shamela01,2025,New York Knicks,NYK,2296274
+walteja01,2024,Toronto Raptors,TOR,3465000
+walteja01,2025,Toronto Raptors,TOR,3638160
 bridgmi01,2018,Phoenix Suns,PHO,3552960
 bridgmi01,2019,Phoenix Suns,PHO,4161000
 bridgmi01,2020,Phoenix Suns,PHO,4359000
@@ -786,10 +765,6 @@ bridgmi01,2022,Brooklyn Nets,BRK,20100000
 bridgmi01,2023,Brooklyn Nets,BRK,21700000
 bridgmi01,2024,New York Knicks,NYK,23300000
 bridgmi01,2025,New York Knicks,NYK,24900000
-easonta01,2022,Houston Rockets,HOU,3359160
-easonta01,2023,Houston Rockets,HOU,3527160
-easonta01,2024,Houston Rockets,HOU,3695160
-easonta01,2025,Houston Rockets,HOU,5675766
 cartewe01,2018,Chicago Bulls,CHI,4441200
 cartewe01,2019,Chicago Bulls,CHI,5201400
 cartewe01,2020,Orlando Magic,ORL,5448840
@@ -798,11 +773,48 @@ cartewe01,2022,Orlando Magic,ORL,14150000
 cartewe01,2023,Orlando Magic,ORL,13050000
 cartewe01,2024,Orlando Magic,ORL,11950000
 cartewe01,2025,Orlando Magic,ORL,10850000
+braunch01,2022,Denver Nuggets,DEN,2808600
+braunch01,2023,Denver Nuggets,DEN,2949120
+braunch01,2024,Denver Nuggets,DEN,3089640
+braunch01,2025,Denver Nuggets,DEN,4921797
+clingdo01,2024,Portland Trail Blazers,POR,6836400
+clingdo01,2025,Portland Trail Blazers,POR,7178400
 thompau01,2023,Detroit Pistons,DET,7977480
 thompau01,2024,Detroit Pistons,DET,8376000
 thompau01,2025,Detroit Pistons,DET,8775000
-clingdo01,2024,Portland Trail Blazers,POR,6836400
-clingdo01,2025,Portland Trail Blazers,POR,7178400
+kuzmaky01,2017,Los Angeles Lakers,LAL,1423560
+kuzmaky01,2018,Los Angeles Lakers,LAL,1689840
+kuzmaky01,2019,Los Angeles Lakers,LAL,1974600
+kuzmaky01,2020,Los Angeles Lakers,LAL,3562178
+kuzmaky01,2021,Washington Wizards,WAS,13000000
+kuzmaky01,2022,Washington Wizards,WAS,13000000
+kuzmaky01,2023,Washington Wizards,WAS,25568182
+kuzmaky01,2024,Milwaukee Bucks,MIL,24456061
+kuzmaky01,2025,Milwaukee Bucks,MIL,22410605
+shannte01,2024,Minnesota Timberwolves,MIN,2546640
+shannte01,2025,Minnesota Timberwolves,MIN,2674080
+mobleev01,2021,Cleveland Cavaliers,CLE,8075160
+mobleev01,2022,Cleveland Cavaliers,CLE,8478720
+mobleev01,2023,Cleveland Cavaliers,CLE,8882640
+mobleev01,2024,Cleveland Cavaliers,CLE,11227657
+mobleev01,2025,Cleveland Cavaliers,CLE,46394100
+shamela01,2018,Los Angeles Clippers,LAC,1703640
+shamela01,2019,Los Angeles Clippers,LAC,1995120
+shamela01,2020,Brooklyn Nets,BRK,2090040
+shamela01,2021,Phoenix Suns,PHO,3768342
+shamela01,2022,Phoenix Suns,PHO,9500000
+shamela01,2023,Washington Wizards,WAS,10250000
+shamela01,2024,New York Knicks,NYK,1343690
+shamela01,2025,New York Knicks,NYK,2296274
+blackan01,2023,Orlando Magic,ORL,7245480
+blackan01,2024,Orlando Magic,ORL,7607760
+blackan01,2025,Orlando Magic,ORL,7970280
+easonta01,2022,Houston Rockets,HOU,3359160
+easonta01,2023,Houston Rockets,HOU,3527160
+easonta01,2024,Houston Rockets,HOU,3695160
+easonta01,2025,Houston Rockets,HOU,5675766
+wellsja01,2024,Memphis Grizzlies,MEM,1157153
+wellsja01,2025,Memphis Grizzlies,MEM,1955377
 smithja04,2020,Phoenix Suns,PHO,4245720
 smithja04,2021,Indiana Pacers,IND,4458000
 smithja04,2022,Indiana Pacers,IND,4670160
@@ -826,39 +838,14 @@ vanvlfr01,2022,Toronto Raptors,TOR,21250000
 vanvlfr01,2023,Houston Rockets,HOU,40806300
 vanvlfr01,2024,Houston Rockets,HOU,42846615
 vanvlfr01,2025,Houston Rockets,HOU,25000000
-wellsja01,2024,Memphis Grizzlies,MEM,1157153
-wellsja01,2025,Memphis Grizzlies,MEM,1955377
-blackan01,2023,Orlando Magic,ORL,7245480
-blackan01,2024,Orlando Magic,ORL,7607760
-blackan01,2025,Orlando Magic,ORL,7970280
-shannte01,2024,Minnesota Timberwolves,MIN,2546640
-shannte01,2025,Minnesota Timberwolves,MIN,2674080
 sarral01,2024,Washington Wizards,WAS,11245680
 sarral01,2025,Washington Wizards,WAS,11808240
-mobleev01,2021,Cleveland Cavaliers,CLE,8075160
-mobleev01,2022,Cleveland Cavaliers,CLE,8478720
-mobleev01,2023,Cleveland Cavaliers,CLE,8882640
-mobleev01,2024,Cleveland Cavaliers,CLE,11227657
-mobleev01,2025,Cleveland Cavaliers,CLE,46394100
 toppiob01,2020,New York Knicks,NYK,4862040
 toppiob01,2021,New York Knicks,NYK,5105160
 toppiob01,2022,New York Knicks,NYK,5348280
 toppiob01,2023,Indiana Pacers,IND,6803012
 toppiob01,2024,Indiana Pacers,IND,12975000
 toppiob01,2025,Indiana Pacers,IND,14000000
-watsope01,2022,Denver Nuggets,DEN,2193960
-watsope01,2023,Denver Nuggets,DEN,2303520
-watsope01,2024,Denver Nuggets,DEN,2413560
-watsope01,2025,Denver Nuggets,DEN,4356476
-foxde01,2017,Sacramento Kings,SAC,4609200
-foxde01,2018,Sacramento Kings,SAC,5470920
-foxde01,2019,Sacramento Kings,SAC,6392760
-foxde01,2020,Sacramento Kings,SAC,8099627
-foxde01,2021,Sacramento Kings,SAC,28103500
-foxde01,2022,Sacramento Kings,SAC,30351780
-foxde01,2023,Sacramento Kings,SAC,32600060
-foxde01,2024,San Antonio Spurs,SAS,34848340
-foxde01,2025,San Antonio Spurs,SAS,37096620
 gaffoda01,2019,Chicago Bulls,CHI,898310
 gaffoda01,2020,Washington Wizards,WAS,1517981
 gaffoda01,2021,Washington Wizards,WAS,1782621
@@ -873,13 +860,18 @@ johnsca02,2022,Brooklyn Nets,BRK,5887899
 johnsca02,2023,Brooklyn Nets,BRK,25679348
 johnsca02,2024,Brooklyn Nets,BRK,22500000
 johnsca02,2025,Denver Nuggets,DEN,21057065
-quetane01,2021,Sacramento Kings,SAC,0
-quetane01,2022,Sacramento Kings,SAC,
-quetane01,2023,Sacramento Kings,SAC,250000
-quetane01,2023,Boston Celtics,BOS,81253
-quetane01,2023,Boston Celtics,BOS,
-quetane01,2024,Boston Celtics,BOS,2162606
-quetane01,2025,Boston Celtics,BOS,2349578
+poolejo01,2019,Golden State Warriors,GSW,1964760
+poolejo01,2020,Golden State Warriors,GSW,2063280
+poolejo01,2021,Golden State Warriors,GSW,2161440
+poolejo01,2022,Golden State Warriors,GSW,3901399
+poolejo01,2023,Washington Wizards,WAS,27455357
+poolejo01,2024,Washington Wizards,WAS,29651786
+poolejo01,2025,New Orleans Pelicans,NOP,31848215
+giddejo01,2021,Oklahoma City Thunder,OKC,5988000
+giddejo01,2022,Oklahoma City Thunder,OKC,6287400
+giddejo01,2023,Oklahoma City Thunder,OKC,6587040
+giddejo01,2024,Chicago Bulls,CHI,8352367
+giddejo01,2025,Chicago Bulls,CHI,25000000
 huertke01,2018,Atlanta Hawks,ATL,2250960
 huertke01,2019,Atlanta Hawks,ATL,2636280
 huertke01,2020,Atlanta Hawks,ATL,2761920
@@ -898,16 +890,6 @@ zubaciv01,2022,Los Angeles Clippers,LAC,10123457
 zubaciv01,2023,Los Angeles Clippers,LAC,10933333
 zubaciv01,2024,Los Angeles Clippers,LAC,11743210
 zubaciv01,2025,Indiana Pacers,IND,18893980
-hieldbu01,2016,Sacramento Kings,SAC,3517200
-hieldbu01,2017,Sacramento Kings,SAC,3675480
-hieldbu01,2018,Sacramento Kings,SAC,3833760
-hieldbu01,2019,Sacramento Kings,SAC,4861208
-hieldbu01,2020,Sacramento Kings,SAC,24701834
-hieldbu01,2021,Indiana Pacers,IND,22477273
-hieldbu01,2022,Indiana Pacers,IND,21177750
-hieldbu01,2023,Philadelphia 76ers,PHI,19845098
-hieldbu01,2024,Golden State Warriors,GSW,8780488
-hieldbu01,2025,Atlanta Hawks,ATL,9219512
 sextoco01,2018,Cleveland Cavaliers,CLE,4068600
 sextoco01,2019,Cleveland Cavaliers,CLE,4764960
 sextoco01,2020,Cleveland Cavaliers,CLE,4991880
@@ -916,6 +898,10 @@ sextoco01,2022,Utah Jazz,UTA,16500000
 sextoco01,2023,Utah Jazz,UTA,17325000
 sextoco01,2024,Utah Jazz,UTA,18350000
 sextoco01,2025,Chicago Bulls,CHI,18975000
+watsope01,2022,Denver Nuggets,DEN,2193960
+watsope01,2023,Denver Nuggets,DEN,2303520
+watsope01,2024,Denver Nuggets,DEN,2413560
+watsope01,2025,Denver Nuggets,DEN,4356476
 jonesde02,2016,Phoenix Suns,PHO,543471
 jonesde02,2017,Phoenix Suns,PHO,400458
 jonesde02,2017,Miami Heat,MIA,0
@@ -928,18 +914,36 @@ jonesde02,2023,Chicago Bulls,CHI,3360000
 jonesde02,2023,Dallas Mavericks,DAL,2019706
 jonesde02,2024,Los Angeles Clippers,LAC,9523810
 jonesde02,2025,Los Angeles Clippers,LAC,10000000
-poolejo01,2019,Golden State Warriors,GSW,1964760
-poolejo01,2020,Golden State Warriors,GSW,2063280
-poolejo01,2021,Golden State Warriors,GSW,2161440
-poolejo01,2022,Golden State Warriors,GSW,3901399
-poolejo01,2023,Washington Wizards,WAS,27455357
-poolejo01,2024,Washington Wizards,WAS,29651786
-poolejo01,2025,New Orleans Pelicans,NOP,31848215
-giddejo01,2021,Oklahoma City Thunder,OKC,5988000
-giddejo01,2022,Oklahoma City Thunder,OKC,6287400
-giddejo01,2023,Oklahoma City Thunder,OKC,6587040
-giddejo01,2024,Chicago Bulls,CHI,8352367
-giddejo01,2025,Chicago Bulls,CHI,25000000
+foxde01,2017,Sacramento Kings,SAC,4609200
+foxde01,2018,Sacramento Kings,SAC,5470920
+foxde01,2019,Sacramento Kings,SAC,6392760
+foxde01,2020,Sacramento Kings,SAC,8099627
+foxde01,2021,Sacramento Kings,SAC,28103500
+foxde01,2022,Sacramento Kings,SAC,30351780
+foxde01,2023,Sacramento Kings,SAC,32600060
+foxde01,2024,San Antonio Spurs,SAS,34848340
+foxde01,2025,San Antonio Spurs,SAS,37096620
+larsspe01,2024,Miami Heat,MIA,1157153
+larsspe01,2025,Miami Heat,MIA,1955377
+quetane01,2021,Sacramento Kings,SAC,0
+quetane01,2022,Sacramento Kings,SAC,
+quetane01,2023,Sacramento Kings,SAC,250000
+quetane01,2023,Boston Celtics,BOS,81253
+quetane01,2023,Boston Celtics,BOS,
+quetane01,2024,Boston Celtics,BOS,2162606
+quetane01,2025,Boston Celtics,BOS,2349578
+hieldbu01,2016,Sacramento Kings,SAC,3517200
+hieldbu01,2017,Sacramento Kings,SAC,3675480
+hieldbu01,2018,Sacramento Kings,SAC,3833760
+hieldbu01,2019,Sacramento Kings,SAC,4861208
+hieldbu01,2020,Sacramento Kings,SAC,24701834
+hieldbu01,2021,Indiana Pacers,IND,22477273
+hieldbu01,2022,Indiana Pacers,IND,21177750
+hieldbu01,2023,Philadelphia 76ers,PHI,19845098
+hieldbu01,2024,Golden State Warriors,GSW,8780488
+hieldbu01,2025,Atlanta Hawks,ATL,9219512
+risacza01,2024,Atlanta Hawks,ATL,12569040
+risacza01,2025,Atlanta Hawks,ATL,13197720
 simonan01,2018,Portland Trail Blazers,POR,1835520
 simonan01,2019,Portland Trail Blazers,POR,2149560
 simonan01,2020,Portland Trail Blazers,POR,2252040
@@ -948,6 +952,14 @@ simonan01,2022,Portland Trail Blazers,POR,22321429
 simonan01,2023,Portland Trail Blazers,POR,24107143
 simonan01,2024,Portland Trail Blazers,POR,25892857
 simonan01,2025,Chicago Bulls,CHI,27678571
+suggsja01,2021,Orlando Magic,ORL,6592920
+suggsja01,2022,Orlando Magic,ORL,6922320
+suggsja01,2023,Orlando Magic,ORL,7252080
+suggsja01,2024,Orlando Magic,ORL,9188385
+suggsja01,2025,Orlando Magic,ORL,35000000
+battlja01,2024,Toronto Raptors,TOR,1000000
+battlja01,2024,Toronto Raptors,TOR,
+battlja01,2025,Toronto Raptors,TOR,1955377
 poeltja01,2016,Toronto Raptors,TOR,2703960
 poeltja01,2017,Toronto Raptors,TOR,2825640
 poeltja01,2018,San Antonio Spurs,SAS,2947320
@@ -958,6 +970,12 @@ poeltja01,2022,Toronto Raptors,TOR,9398148
 poeltja01,2023,Toronto Raptors,TOR,19500000
 poeltja01,2024,Toronto Raptors,TOR,19500000
 poeltja01,2025,Toronto Raptors,TOR,19500000
+stewais01,2020,Detroit Pistons,DET,3121080
+stewais01,2021,Detroit Pistons,DET,3277080
+stewais01,2022,Detroit Pistons,DET,3433320
+stewais01,2023,Detroit Pistons,DET,5266713
+stewais01,2024,Detroit Pistons,DET,15000000
+stewais01,2025,Detroit Pistons,DET,15000000
 gilleco01,2022,Denver Nuggets,DEN,
 gilleco01,2023,Denver Nuggets,DEN,
 gilleco01,2024,Phoenix Suns,PHO,
@@ -966,44 +984,6 @@ daniedy01,2022,New Orleans Pelicans,NOP,5508600
 daniedy01,2023,New Orleans Pelicans,NOP,5784120
 daniedy01,2024,Atlanta Hawks,ATL,6059520
 daniedy01,2025,Atlanta Hawks,ATL,7707709
-larsspe01,2024,Miami Heat,MIA,1157153
-larsspe01,2025,Miami Heat,MIA,1955377
-battlja01,2024,Toronto Raptors,TOR,1000000
-battlja01,2024,Toronto Raptors,TOR,
-battlja01,2025,Toronto Raptors,TOR,1955377
-sharpda01,2021,Brooklyn Nets,BRK,2009040
-sharpda01,2022,Brooklyn Nets,BRK,2109480
-sharpda01,2023,Brooklyn Nets,BRK,2210040
-sharpda01,2024,Brooklyn Nets,BRK,3989122
-sharpda01,2025,Brooklyn Nets,BRK,6250000
-dortlu01,2019,Oklahoma City Thunder,OKC,155647
-dortlu01,2020,Oklahoma City Thunder,OKC,1517981
-dortlu01,2021,Oklahoma City Thunder,OKC,1782621
-dortlu01,2022,Oklahoma City Thunder,OKC,15277778
-dortlu01,2023,Oklahoma City Thunder,OKC,15277778
-dortlu01,2024,Oklahoma City Thunder,OKC,16500000
-dortlu01,2025,Oklahoma City Thunder,OKC,18222222
-hayesja02,2019,New Orleans Pelicans,NOP,4862040
-hayesja02,2020,New Orleans Pelicans,NOP,5105160
-hayesja02,2021,New Orleans Pelicans,NOP,5348280
-hayesja02,2022,New Orleans Pelicans,NOP,6803012
-hayesja02,2023,Los Angeles Lakers,LAL,2165000
-hayesja02,2024,Los Angeles Lakers,LAL,2463946
-hayesja02,2025,Los Angeles Lakers,LAL,3449323
-marshna01,2020,New Orleans Pelicans,NOP,120000
-marshna01,2021,New Orleans Pelicans,NOP,1517981
-marshna01,2022,New Orleans Pelicans,NOP,1782621
-marshna01,2023,New Orleans Pelicans,NOP,1930681
-marshna01,2024,Dallas Mavericks,DAL,8571429
-marshna01,2025,Dallas Mavericks,DAL,9000000
-stewais01,2020,Detroit Pistons,DET,3121080
-stewais01,2021,Detroit Pistons,DET,3277080
-stewais01,2022,Detroit Pistons,DET,3433320
-stewais01,2023,Detroit Pistons,DET,5266713
-stewais01,2024,Detroit Pistons,DET,15000000
-stewais01,2025,Detroit Pistons,DET,15000000
-risacza01,2024,Atlanta Hawks,ATL,12569040
-risacza01,2025,Atlanta Hawks,ATL,13197720
 bassech01,2021,Philadelphia 76ers,PHI,925258
 bassech01,2022,San Antonio Spurs,SAS,2600000
 bassech01,2022,Philadelphia 76ers,PHI,74742
@@ -1016,6 +996,22 @@ bassech01,2025,Memphis Grizzlies,MEM,131970
 bassech01,2025,Philadelphia 76ers,PHI,131970
 bassech01,2025,Philadelphia 76ers,PHI,131970
 bassech01,2025,Golden State Warriors,GSW,105576
+murraco01,2025,Toronto Raptors,TOR,6332520
+willike04,2018,New Orleans Pelicans,NOP,838464
+willike04,2019,New Orleans Pelicans,NOP,1416852
+willike04,2020,Oklahoma City Thunder,OKC,2000000
+willike04,2021,Oklahoma City Thunder,OKC,2000000
+willike04,2022,Oklahoma City Thunder,OKC,2000000
+willike04,2023,Oklahoma City Thunder,OKC,6175000
+willike04,2024,Oklahoma City Thunder,OKC,6669000
+willike04,2025,Oklahoma City Thunder,OKC,7163000
+moranja01,2019,Memphis Grizzlies,MEM,8730240
+moranja01,2020,Memphis Grizzlies,MEM,9166800
+moranja01,2021,Memphis Grizzlies,MEM,9603360
+moranja01,2022,Memphis Grizzlies,MEM,12119440
+moranja01,2023,Memphis Grizzlies,MEM,34005250
+moranja01,2024,Memphis Grizzlies,MEM,36725670
+moranja01,2025,Memphis Grizzlies,MEM,39446090
 derozde01,2009,Toronto Raptors,TOR,2282640
 derozde01,2010,Toronto Raptors,TOR,2453880
 derozde01,2011,Toronto Raptors,TOR,2625000
@@ -1033,36 +1029,32 @@ derozde01,2022,Chicago Bulls,CHI,27300000
 derozde01,2023,Chicago Bulls,CHI,28600000
 derozde01,2024,Sacramento Kings,SAC,23400000
 derozde01,2025,Sacramento Kings,SAC,24570000
-suggsja01,2021,Orlando Magic,ORL,6592920
-suggsja01,2022,Orlando Magic,ORL,6922320
-suggsja01,2023,Orlando Magic,ORL,7252080
-suggsja01,2024,Orlando Magic,ORL,9188385
-suggsja01,2025,Orlando Magic,ORL,35000000
-moranja01,2019,Memphis Grizzlies,MEM,8730240
-moranja01,2020,Memphis Grizzlies,MEM,9166800
-moranja01,2021,Memphis Grizzlies,MEM,9603360
-moranja01,2022,Memphis Grizzlies,MEM,12119440
-moranja01,2023,Memphis Grizzlies,MEM,34005250
-moranja01,2024,Memphis Grizzlies,MEM,36725670
-moranja01,2025,Memphis Grizzlies,MEM,39446090
-diabamo01,2022,Los Angeles Clippers,LAC,
-diabamo01,2023,Los Angeles Clippers,LAC,
-diabamo01,2024,Charlotte Hornets,CHO,957763
-diabamo01,2024,Charlotte Hornets,CHO,
-diabamo01,2025,Charlotte Hornets,CHO,2270735
-hausesa01,2021,Boston Celtics,BOS,313737
-hausesa01,2022,Boston Celtics,BOS,1637966
-hausesa01,2023,Boston Celtics,BOS,1927896
-hausesa01,2024,Boston Celtics,BOS,2092344
-hausesa01,2025,Boston Celtics,BOS,10044644
-willike04,2018,New Orleans Pelicans,NOP,838464
-willike04,2019,New Orleans Pelicans,NOP,1416852
-willike04,2020,Oklahoma City Thunder,OKC,2000000
-willike04,2021,Oklahoma City Thunder,OKC,2000000
-willike04,2022,Oklahoma City Thunder,OKC,2000000
-willike04,2023,Oklahoma City Thunder,OKC,6175000
-willike04,2024,Oklahoma City Thunder,OKC,6669000
-willike04,2025,Oklahoma City Thunder,OKC,7163000
+marshna01,2020,New Orleans Pelicans,NOP,120000
+marshna01,2021,New Orleans Pelicans,NOP,1517981
+marshna01,2022,New Orleans Pelicans,NOP,1782621
+marshna01,2023,New Orleans Pelicans,NOP,1930681
+marshna01,2024,Dallas Mavericks,DAL,8571429
+marshna01,2025,Dallas Mavericks,DAL,9000000
+sharpda01,2021,Brooklyn Nets,BRK,2009040
+sharpda01,2022,Brooklyn Nets,BRK,2109480
+sharpda01,2023,Brooklyn Nets,BRK,2210040
+sharpda01,2024,Brooklyn Nets,BRK,3989122
+sharpda01,2025,Brooklyn Nets,BRK,6250000
+demineg01,2025,Brooklyn Nets,BRK,6889200
+dortlu01,2019,Oklahoma City Thunder,OKC,155647
+dortlu01,2020,Oklahoma City Thunder,OKC,1517981
+dortlu01,2021,Oklahoma City Thunder,OKC,1782621
+dortlu01,2022,Oklahoma City Thunder,OKC,15277778
+dortlu01,2023,Oklahoma City Thunder,OKC,15277778
+dortlu01,2024,Oklahoma City Thunder,OKC,16500000
+dortlu01,2025,Oklahoma City Thunder,OKC,18222222
+hayesja02,2019,New Orleans Pelicans,NOP,4862040
+hayesja02,2020,New Orleans Pelicans,NOP,5105160
+hayesja02,2021,New Orleans Pelicans,NOP,5348280
+hayesja02,2022,New Orleans Pelicans,NOP,6803012
+hayesja02,2023,Los Angeles Lakers,LAL,2165000
+hayesja02,2024,Los Angeles Lakers,LAL,2463946
+hayesja02,2025,Los Angeles Lakers,LAL,3449323
 reedpa01,2020,Philadelphia 76ers,PHI,609128
 reedpa01,2021,Philadelphia 76ers,PHI,1517981
 reedpa01,2022,Philadelphia 76ers,PHI,1782621
@@ -1070,12 +1062,53 @@ reedpa01,2023,Philadelphia 76ers,PHI,7723000
 reedpa01,2024,Detroit Pistons,DET,2485563
 reedpa01,2024,Detroit Pistons,DET,1427671
 reedpa01,2025,Detroit Pistons,DET,5335894
+goberru01,2013,Utah Jazz,UTA,1078800
+goberru01,2014,Utah Jazz,UTA,1127400
+goberru01,2015,Utah Jazz,UTA,1175880
+goberru01,2016,Utah Jazz,UTA,2121288
+goberru01,2017,Utah Jazz,UTA,21974719
+goberru01,2018,Utah Jazz,UTA,23241573
+goberru01,2019,Utah Jazz,UTA,25008427
+goberru01,2020,Utah Jazz,UTA,27525281
+goberru01,2021,Utah Jazz,UTA,35344828
+goberru01,2022,Minnesota Timberwolves,MIN,38172414
+goberru01,2023,Minnesota Timberwolves,MIN,41000000
+goberru01,2024,Minnesota Timberwolves,MIN,43827586
+goberru01,2025,Minnesota Timberwolves,MIN,35000000
 achiupr01,2020,Miami Heat,MIA,2582160
 achiupr01,2021,Toronto Raptors,TOR,2711280
 achiupr01,2022,Toronto Raptors,TOR,2840160
 achiupr01,2023,New York Knicks,NYK,4379527
 achiupr01,2024,New York Knicks,NYK,6000000
 achiupr01,2025,Sacramento Kings,SAC,2111516
+diabamo01,2022,Los Angeles Clippers,LAC,
+diabamo01,2023,Los Angeles Clippers,LAC,
+diabamo01,2024,Charlotte Hornets,CHO,957763
+diabamo01,2024,Charlotte Hornets,CHO,
+diabamo01,2025,Charlotte Hornets,CHO,2270735
+joeis01,2020,Philadelphia 76ers,PHI,898310
+joeis01,2021,Philadelphia 76ers,PHI,1517981
+joeis01,2022,Oklahoma City Thunder,OKC,1836090
+joeis01,2023,Oklahoma City Thunder,OKC,1997238
+joeis01,2024,Oklahoma City Thunder,OKC,12991650
+joeis01,2025,Oklahoma City Thunder,OKC,12362338
+hausesa01,2021,Boston Celtics,BOS,313737
+hausesa01,2022,Boston Celtics,BOS,1637966
+hausesa01,2023,Boston Celtics,BOS,1927896
+hausesa01,2024,Boston Celtics,BOS,2092344
+hausesa01,2025,Boston Celtics,BOS,10044644
+gordoaa01,2014,Orlando Magic,ORL,3992040
+gordoaa01,2015,Orlando Magic,ORL,4171680
+gordoaa01,2016,Orlando Magic,ORL,4351320
+gordoaa01,2017,Orlando Magic,ORL,5504420
+gordoaa01,2018,Orlando Magic,ORL,21590909
+gordoaa01,2019,Orlando Magic,ORL,19863636
+gordoaa01,2020,Denver Nuggets,DEN,18136364
+gordoaa01,2021,Denver Nuggets,DEN,16409091
+gordoaa01,2022,Denver Nuggets,DEN,19690909
+gordoaa01,2023,Denver Nuggets,DEN,22266182
+gordoaa01,2024,Denver Nuggets,DEN,22841455
+gordoaa01,2025,Denver Nuggets,DEN,22841455
 markkla01,2017,Chicago Bulls,CHI,3821640
 markkla01,2018,Chicago Bulls,CHI,4536120
 markkla01,2019,Chicago Bulls,CHI,5300400
@@ -1093,46 +1126,13 @@ meltode01,2022,Philadelphia 76ers,PHI,8250000
 meltode01,2023,Philadelphia 76ers,PHI,8000000
 meltode01,2024,Brooklyn Nets,BRK,12822000
 meltode01,2025,Golden State Warriors,GSW,3080921
-goberru01,2013,Utah Jazz,UTA,1078800
-goberru01,2014,Utah Jazz,UTA,1127400
-goberru01,2015,Utah Jazz,UTA,1175880
-goberru01,2016,Utah Jazz,UTA,2121288
-goberru01,2017,Utah Jazz,UTA,21974719
-goberru01,2018,Utah Jazz,UTA,23241573
-goberru01,2019,Utah Jazz,UTA,25008427
-goberru01,2020,Utah Jazz,UTA,27525281
-goberru01,2021,Utah Jazz,UTA,35344828
-goberru01,2022,Minnesota Timberwolves,MIN,38172414
-goberru01,2023,Minnesota Timberwolves,MIN,41000000
-goberru01,2024,Minnesota Timberwolves,MIN,43827586
-goberru01,2025,Minnesota Timberwolves,MIN,35000000
-murraco01,2025,Toronto Raptors,TOR,6332520
 sheppre01,2024,Houston Rockets,HOU,10098960
 sheppre01,2025,Houston Rockets,HOU,10603560
-demineg01,2025,Brooklyn Nets,BRK,6889200
-joeis01,2020,Philadelphia 76ers,PHI,898310
-joeis01,2021,Philadelphia 76ers,PHI,1517981
-joeis01,2022,Oklahoma City Thunder,OKC,1836090
-joeis01,2023,Oklahoma City Thunder,OKC,1997238
-joeis01,2024,Oklahoma City Thunder,OKC,12991650
-joeis01,2025,Oklahoma City Thunder,OKC,12362338
 willibr03,2021,Portland Trail Blazers,POR,53176
 willibr03,2023,Dallas Mavericks,DAL,
 willibr03,2024,Dallas Mavericks,DAL,47989
 willibr03,2024,Dallas Mavericks,DAL,
 willibr03,2025,Dallas Mavericks,DAL,2270735
-gordoaa01,2014,Orlando Magic,ORL,3992040
-gordoaa01,2015,Orlando Magic,ORL,4171680
-gordoaa01,2016,Orlando Magic,ORL,4351320
-gordoaa01,2017,Orlando Magic,ORL,5504420
-gordoaa01,2018,Orlando Magic,ORL,21590909
-gordoaa01,2019,Orlando Magic,ORL,19863636
-gordoaa01,2020,Denver Nuggets,DEN,18136364
-gordoaa01,2021,Denver Nuggets,DEN,16409091
-gordoaa01,2022,Denver Nuggets,DEN,19690909
-gordoaa01,2023,Denver Nuggets,DEN,22266182
-gordoaa01,2024,Denver Nuggets,DEN,22841455
-gordoaa01,2025,Denver Nuggets,DEN,22841455
 mamuksa01,2021,Milwaukee Bucks,MIL,0
 mamuksa01,2022,San Antonio Spurs,SAS,357717
 mamuksa01,2022,San Antonio Spurs,SAS,
@@ -1148,6 +1148,28 @@ okorois01,2022,Cleveland Cavaliers,CLE,7040880
 okorois01,2023,Cleveland Cavaliers,CLE,8920795
 okorois01,2024,Cleveland Cavaliers,CLE,10185186
 okorois01,2025,Chicago Bulls,CHI,11000000
+harteis01,2018,Houston Rockets,HOU,838464
+harteis01,2019,Houston Rockets,HOU,1416852
+harteis01,2020,Cleveland Cavaliers,CLE,1620564
+harteis01,2021,Los Angeles Clippers,LAC,1729217
+harteis01,2022,New York Knicks,NYK,7804879
+harteis01,2023,New York Knicks,NYK,9245121
+harteis01,2024,Oklahoma City Thunder,OKC,30000000
+harteis01,2025,Oklahoma City Thunder,OKC,28500000
+sheadja01,2024,Toronto Raptors,TOR,1862265
+sheadja01,2025,Toronto Raptors,TOR,1955377
+grantje01,2014,Philadelphia 76ers,PHI,884879
+grantje01,2015,Philadelphia 76ers,PHI,845059
+grantje01,2016,Oklahoma City Thunder,OKC,980431
+grantje01,2017,Oklahoma City Thunder,OKC,1524305
+grantje01,2018,Oklahoma City Thunder,OKC,8653847
+grantje01,2019,Denver Nuggets,DEN,9346153
+grantje01,2020,Detroit Pistons,DET,19050000
+grantje01,2021,Detroit Pistons,DET,20002500
+grantje01,2022,Portland Trail Blazers,POR,20955000
+grantje01,2023,Portland Trail Blazers,POR,27586207
+grantje01,2024,Portland Trail Blazers,POR,29793104
+grantje01,2025,Portland Trail Blazers,POR,32000001
 maluakh01,2025,Phoenix Suns,PHO,6016080
 wiggian01,2014,Minnesota Timberwolves,MIN,5510640
 wiggian01,2015,Minnesota Timberwolves,MIN,5758680
@@ -1161,25 +1183,9 @@ wiggian01,2022,Golden State Warriors,GSW,33616770
 wiggian01,2023,Golden State Warriors,GSW,24330357
 wiggian01,2024,Miami Heat,MIA,26276786
 wiggian01,2025,Miami Heat,MIA,28223215
-sheadja01,2024,Toronto Raptors,TOR,1862265
-sheadja01,2025,Toronto Raptors,TOR,1955377
-cissosi01,2023,San Antonio Spurs,SAS,1119563
-cissosi01,2024,Washington Wizards,WAS,1891857
-cissosi01,2024,Portland Trail Blazers,POR,
-cissosi01,2025,Portland Trail Blazers,POR,686243
-cissosi01,2025,Portland Trail Blazers,POR,
-grantje01,2014,Philadelphia 76ers,PHI,884879
-grantje01,2015,Philadelphia 76ers,PHI,845059
-grantje01,2016,Oklahoma City Thunder,OKC,980431
-grantje01,2017,Oklahoma City Thunder,OKC,1524305
-grantje01,2018,Oklahoma City Thunder,OKC,8653847
-grantje01,2019,Denver Nuggets,DEN,9346153
-grantje01,2020,Detroit Pistons,DET,19050000
-grantje01,2021,Detroit Pistons,DET,20002500
-grantje01,2022,Portland Trail Blazers,POR,20955000
-grantje01,2023,Portland Trail Blazers,POR,27586207
-grantje01,2024,Portland Trail Blazers,POR,29793104
-grantje01,2025,Portland Trail Blazers,POR,32000001
+santogu01,2023,Golden State Warriors,GSW,1029483
+santogu01,2024,Golden State Warriors,GSW,1891857
+santogu01,2025,Golden State Warriors,GSW,2221677
 lylestr01,2015,Utah Jazz,UTA,2239800
 lylestr01,2016,Utah Jazz,UTA,2340600
 lylestr01,2017,Denver Nuggets,DEN,2441400
@@ -1190,33 +1196,28 @@ lylestr01,2021,Sacramento Kings,SAC,2500000
 lylestr01,2022,Sacramento Kings,SAC,2625000
 lylestr01,2023,Sacramento Kings,SAC,8000000
 lylestr01,2024,Sacramento Kings,SAC,8000000
+edeyza01,2024,Memphis Grizzlies,MEM,5756880
+edeyza01,2025,Memphis Grizzlies,MEM,6045000
 willizi02,2021,Memphis Grizzlies,MEM,4373160
 willizi02,2022,Memphis Grizzlies,MEM,4591680
 willizi02,2023,Memphis Grizzlies,MEM,4810200
 willizi02,2024,Brooklyn Nets,BRK,6133005
 willizi02,2025,Brooklyn Nets,BRK,6250000
-johnstr03,2025,Washington Wizards,WAS,8237640
 wolfda01,2025,Brooklyn Nets,BRK,2801280
-edeyza01,2024,Memphis Grizzlies,MEM,5756880
-edeyza01,2025,Memphis Grizzlies,MEM,6045000
-harteis01,2018,Houston Rockets,HOU,838464
-harteis01,2019,Houston Rockets,HOU,1416852
-harteis01,2020,Cleveland Cavaliers,CLE,1620564
-harteis01,2021,Los Angeles Clippers,LAC,1729217
-harteis01,2022,New York Knicks,NYK,7804879
-harteis01,2023,New York Knicks,NYK,9245121
-harteis01,2024,Oklahoma City Thunder,OKC,30000000
-harteis01,2025,Oklahoma City Thunder,OKC,28500000
-johnske04,2019,San Antonio Spurs,SAS,1950600
-johnske04,2020,San Antonio Spurs,SAS,2048040
-johnske04,2021,San Antonio Spurs,SAS,2145720
-johnske04,2022,San Antonio Spurs,SAS,3873025
-johnske04,2023,San Antonio Spurs,SAS,20000000
-johnske04,2024,San Antonio Spurs,SAS,19000000
-johnske04,2025,San Antonio Spurs,SAS,17500000
-santogu01,2023,Golden State Warriors,GSW,1029483
-santogu01,2024,Golden State Warriors,GSW,1891857
-santogu01,2025,Golden State Warriors,GSW,2221677
+cissosi01,2023,San Antonio Spurs,SAS,1119563
+cissosi01,2024,Washington Wizards,WAS,1891857
+cissosi01,2024,Portland Trail Blazers,POR,
+cissosi01,2025,Portland Trail Blazers,POR,686243
+cissosi01,2025,Portland Trail Blazers,POR,
+johnstr03,2025,Washington Wizards,WAS,8237640
+merrisa01,2020,Milwaukee Bucks,MIL,898310
+merrisa01,2021,Memphis Grizzlies,MEM,1517981
+merrisa01,2022,Cleveland Cavaliers,CLE,850000
+merrisa01,2022,Sacramento Kings,SAC,150000
+merrisa01,2022,Cleveland Cavaliers,CLE,105522
+merrisa01,2023,Cleveland Cavaliers,CLE,1997238
+merrisa01,2024,Cleveland Cavaliers,CLE,2164993
+merrisa01,2025,Cleveland Cavaliers,CLE,8482144
 portibo01,2015,Chicago Bulls,CHI,1391160
 portibo01,2016,Chicago Bulls,CHI,1453680
 portibo01,2017,Chicago Bulls,CHI,1516320
@@ -1228,6 +1229,16 @@ portibo01,2022,Milwaukee Bucks,MIL,10843350
 portibo01,2023,Milwaukee Bucks,MIL,11710818
 portibo01,2024,Milwaukee Bucks,MIL,12578286
 portibo01,2025,Milwaukee Bucks,MIL,13445754
+johnske04,2019,San Antonio Spurs,SAS,1950600
+johnske04,2020,San Antonio Spurs,SAS,2048040
+johnske04,2021,San Antonio Spurs,SAS,2145720
+johnske04,2022,San Antonio Spurs,SAS,3873025
+johnske04,2023,San Antonio Spurs,SAS,20000000
+johnske04,2024,San Antonio Spurs,SAS,19000000
+johnske04,2025,San Antonio Spurs,SAS,17500000
+hendrta01,2023,Utah Jazz,UTA,5569920
+hendrta01,2024,Utah Jazz,UTA,5848680
+hendrta01,2025,Memphis Grizzlies,MEM,6127080
 kispeco01,2021,Washington Wizards,WAS,3383640
 kispeco01,2022,Washington Wizards,WAS,3552840
 kispeco01,2023,Washington Wizards,WAS,3722040
@@ -1246,74 +1257,7 @@ mccolcj01,2022,New Orleans Pelicans,NOP,33333333
 mccolcj01,2023,New Orleans Pelicans,NOP,35802469
 mccolcj01,2024,New Orleans Pelicans,NOP,33333333
 mccolcj01,2025,Atlanta Hawks,ATL,30666666
-hendrta01,2023,Utah Jazz,UTA,5569920
-hendrta01,2024,Utah Jazz,UTA,5848680
-hendrta01,2025,Memphis Grizzlies,MEM,6127080
-claytwa01,2025,Memphis Grizzlies,MEM,3991320
-scheiba01,2024,Boston Celtics,BOS,2494320
-scheiba01,2025,Boston Celtics,BOS,2619000
 smallja01,2025,Memphis Grizzlies,MEM,
-jacksqu01,2022,Washington Wizards,WAS,
-jacksqu01,2023,Indiana Pacers,IND,
-jacksqu01,2024,Indiana Pacers,IND,
-jacksqu01,2025,Indiana Pacers,IND,601553
-jacksqu01,2025,Indiana Pacers,IND,
-ingrabr01,2016,Los Angeles Lakers,LAL,5281680
-ingrabr01,2017,Los Angeles Lakers,LAL,5519400
-ingrabr01,2018,Los Angeles Lakers,LAL,5757120
-ingrabr01,2019,New Orleans Pelicans,NOP,7265485
-ingrabr01,2020,New Orleans Pelicans,NOP,27285000
-ingrabr01,2021,New Orleans Pelicans,NOP,29467800
-ingrabr01,2022,New Orleans Pelicans,NOP,31650600
-ingrabr01,2023,New Orleans Pelicans,NOP,33833400
-ingrabr01,2024,Toronto Raptors,TOR,36016200
-ingrabr01,2025,Toronto Raptors,TOR,38095238
-laravja01,2022,Memphis Grizzlies,MEM,3047640
-laravja01,2023,Memphis Grizzlies,MEM,3199920
-laravja01,2024,Sacramento Kings,SAC,3352680
-laravja01,2025,Los Angeles Lakers,LAL,6000000
-merrisa01,2020,Milwaukee Bucks,MIL,898310
-merrisa01,2021,Memphis Grizzlies,MEM,1517981
-merrisa01,2022,Cleveland Cavaliers,CLE,850000
-merrisa01,2022,Sacramento Kings,SAC,150000
-merrisa01,2022,Cleveland Cavaliers,CLE,105522
-merrisa01,2023,Cleveland Cavaliers,CLE,1997238
-merrisa01,2024,Cleveland Cavaliers,CLE,2164993
-merrisa01,2025,Cleveland Cavaliers,CLE,8482144
-goodwjo01,2021,Washington Wizards,WAS,53176
-goodwjo01,2022,Washington Wizards,WAS,900000
-goodwjo01,2022,Washington Wizards,WAS,
-goodwjo01,2023,Brooklyn Nets,BRK,1927896
-goodwjo01,2023,Memphis Grizzlies,MEM,116075
-goodwjo01,2023,Memphis Grizzlies,MEM,
-goodwjo01,2024,Los Angeles Lakers,LAL,223718
-goodwjo01,2024,Los Angeles Lakers,LAL,
-goodwjo01,2025,Phoenix Suns,PHO,2349578
-hartjo01,2017,Los Angeles Lakers,LAL,1394520
-hartjo01,2018,Los Angeles Lakers,LAL,1655160
-hartjo01,2019,New Orleans Pelicans,NOP,1934160
-hartjo01,2020,New Orleans Pelicans,NOP,3491159
-hartjo01,2021,Portland Trail Blazers,POR,12000000
-hartjo01,2022,New York Knicks,NYK,12960000
-hartjo01,2023,New York Knicks,NYK,12960000
-hartjo01,2024,New York Knicks,NYK,18144000
-hartjo01,2025,New York Knicks,NYK,19472240
-jacksis01,2021,Indiana Pacers,IND,2451120
-jacksis01,2022,Indiana Pacers,IND,2573760
-jacksis01,2023,Indiana Pacers,IND,2696280
-jacksis01,2024,Indiana Pacers,IND,4435381
-jacksis01,2025,Los Angeles Clippers,LAC,7600000
-proctty01,2025,Cleveland Cavaliers,CLE,1272870
-hezonma01,2015,Orlando Magic,ORL,3741480
-hezonma01,2016,Orlando Magic,ORL,3909840
-hezonma01,2017,Orlando Magic,ORL,4078320
-hezonma01,2018,New York Knicks,NYK,6500000
-hezonma01,2019,Portland Trail Blazers,POR,1737145
-hezonma01,2020,Memphis Grizzlies,MEM,1977011
-murrake02,2022,Sacramento Kings,SAC,8008440
-murrake02,2023,Sacramento Kings,SAC,8409000
-murrake02,2024,Sacramento Kings,SAC,8809560
-murrake02,2025,Sacramento Kings,SAC,11144093
 murrade01,2016,San Antonio Spurs,SAS,1180080
 murrade01,2017,San Antonio Spurs,SAS,1312611
 murrade01,2018,San Antonio Spurs,SAS,1544951
@@ -1324,31 +1268,50 @@ murrade01,2022,Atlanta Hawks,ATL,16571120
 murrade01,2023,Atlanta Hawks,ATL,18214000
 murrade01,2024,New Orleans Pelicans,NOP,29517135
 murrade01,2025,New Orleans Pelicans,NOP,30801103
-thybuma01,2019,Philadelphia 76ers,PHI,2582160
-thybuma01,2020,Philadelphia 76ers,PHI,2711280
-thybuma01,2021,Philadelphia 76ers,PHI,2840160
-thybuma01,2022,Portland Trail Blazers,POR,4379527
-thybuma01,2023,Portland Trail Blazers,POR,10500000
-thybuma01,2024,Portland Trail Blazers,POR,11025000
-thybuma01,2025,Portland Trail Blazers,POR,11550000
+claytwa01,2025,Memphis Grizzlies,MEM,3991320
+laravja01,2022,Memphis Grizzlies,MEM,3047640
+laravja01,2023,Memphis Grizzlies,MEM,3199920
+laravja01,2024,Sacramento Kings,SAC,3352680
+laravja01,2025,Los Angeles Lakers,LAL,6000000
 greenaj01,2022,Milwaukee Bucks,MIL,
 greenaj01,2023,Milwaukee Bucks,MIL,1901769
 greenaj01,2024,Milwaukee Bucks,MIL,2120693
 greenaj01,2025,Milwaukee Bucks,MIL,2301587
-traorno01,2025,Brooklyn Nets,BRK,3811560
-carusal01,2016,Oklahoma City Thunder,OKC,50000
-carusal01,2017,Los Angeles Lakers,LAL,0
-carusal01,2018,Los Angeles Lakers,LAL,0
-carusal01,2019,Los Angeles Lakers,LAL,2750000
-carusal01,2020,Los Angeles Lakers,LAL,2750000
-carusal01,2021,Chicago Bulls,CHI,8604651
-carusal01,2022,Chicago Bulls,CHI,9030000
-carusal01,2023,Chicago Bulls,CHI,9460000
-carusal01,2024,Oklahoma City Thunder,OKC,9890000
-carusal01,2025,Oklahoma City Thunder,OKC,18102000
-coulibi01,2023,Washington Wizards,WAS,6614280
-coulibi01,2024,Washington Wizards,WAS,6945240
-coulibi01,2025,Washington Wizards,WAS,7275600
+goodwjo01,2021,Washington Wizards,WAS,53176
+goodwjo01,2022,Washington Wizards,WAS,900000
+goodwjo01,2022,Washington Wizards,WAS,
+goodwjo01,2023,Brooklyn Nets,BRK,1927896
+goodwjo01,2023,Memphis Grizzlies,MEM,116075
+goodwjo01,2023,Memphis Grizzlies,MEM,
+goodwjo01,2024,Los Angeles Lakers,LAL,223718
+goodwjo01,2024,Los Angeles Lakers,LAL,
+goodwjo01,2025,Phoenix Suns,PHO,2349578
+ingrabr01,2016,Los Angeles Lakers,LAL,5281680
+ingrabr01,2017,Los Angeles Lakers,LAL,5519400
+ingrabr01,2018,Los Angeles Lakers,LAL,5757120
+ingrabr01,2019,New Orleans Pelicans,NOP,7265485
+ingrabr01,2020,New Orleans Pelicans,NOP,27285000
+ingrabr01,2021,New Orleans Pelicans,NOP,29467800
+ingrabr01,2022,New Orleans Pelicans,NOP,31650600
+ingrabr01,2023,New Orleans Pelicans,NOP,33833400
+ingrabr01,2024,Toronto Raptors,TOR,36016200
+ingrabr01,2025,Toronto Raptors,TOR,38095238
+hartjo01,2017,Los Angeles Lakers,LAL,1394520
+hartjo01,2018,Los Angeles Lakers,LAL,1655160
+hartjo01,2019,New Orleans Pelicans,NOP,1934160
+hartjo01,2020,New Orleans Pelicans,NOP,3491159
+hartjo01,2021,Portland Trail Blazers,POR,12000000
+hartjo01,2022,New York Knicks,NYK,12960000
+hartjo01,2023,New York Knicks,NYK,12960000
+hartjo01,2024,New York Knicks,NYK,18144000
+hartjo01,2025,New York Knicks,NYK,19472240
+scheiba01,2024,Boston Celtics,BOS,2494320
+scheiba01,2025,Boston Celtics,BOS,2619000
+jacksqu01,2022,Washington Wizards,WAS,
+jacksqu01,2023,Indiana Pacers,IND,
+jacksqu01,2024,Indiana Pacers,IND,
+jacksqu01,2025,Indiana Pacers,IND,601553
+jacksqu01,2025,Indiana Pacers,IND,
 monkma01,2017,Charlotte Hornets,CHO,2904480
 monkma01,2018,Charlotte Hornets,CHO,3447480
 monkma01,2019,Charlotte Hornets,CHO,4028400
@@ -1358,6 +1321,32 @@ monkma01,2022,Sacramento Kings,SAC,9472219
 monkma01,2023,Sacramento Kings,SAC,9945830
 monkma01,2024,Sacramento Kings,SAC,17405203
 monkma01,2025,Sacramento Kings,SAC,18797619
+jacksis01,2021,Indiana Pacers,IND,2451120
+jacksis01,2022,Indiana Pacers,IND,2573760
+jacksis01,2023,Indiana Pacers,IND,2696280
+jacksis01,2024,Indiana Pacers,IND,4435381
+jacksis01,2025,Los Angeles Clippers,LAC,7600000
+proctty01,2025,Cleveland Cavaliers,CLE,1272870
+thybuma01,2019,Philadelphia 76ers,PHI,2582160
+thybuma01,2020,Philadelphia 76ers,PHI,2711280
+thybuma01,2021,Philadelphia 76ers,PHI,2840160
+thybuma01,2022,Portland Trail Blazers,POR,4379527
+thybuma01,2023,Portland Trail Blazers,POR,10500000
+thybuma01,2024,Portland Trail Blazers,POR,11025000
+thybuma01,2025,Portland Trail Blazers,POR,11550000
+coulibi01,2023,Washington Wizards,WAS,6614280
+coulibi01,2024,Washington Wizards,WAS,6945240
+coulibi01,2025,Washington Wizards,WAS,7275600
+hezonma01,2015,Orlando Magic,ORL,3741480
+hezonma01,2016,Orlando Magic,ORL,3909840
+hezonma01,2017,Orlando Magic,ORL,4078320
+hezonma01,2018,New York Knicks,NYK,6500000
+hezonma01,2019,Portland Trail Blazers,POR,1737145
+hezonma01,2020,Memphis Grizzlies,MEM,1977011
+murrake02,2022,Sacramento Kings,SAC,8008440
+murrake02,2023,Sacramento Kings,SAC,8409000
+murrake02,2024,Sacramento Kings,SAC,8809560
+murrake02,2025,Sacramento Kings,SAC,11144093
 niangge01,2016,Indiana Pacers,IND,650000
 niangge01,2017,Indiana Pacers,IND,100000
 niangge01,2017,Utah Jazz,UTA,0
@@ -1369,15 +1358,26 @@ niangge01,2022,Philadelphia 76ers,PHI,3465000
 niangge01,2023,Cleveland Cavaliers,CLE,8800000
 niangge01,2024,Atlanta Hawks,ATL,8500000
 niangge01,2025,Memphis Grizzlies,MEM,8200000
-mykhasv01,2018,Detroit Pistons,DET,1487694
-mykhasv01,2019,Detroit Pistons,DET,1416852
-mykhasv01,2020,Oklahoma City Thunder,OKC,1663861
-mykhasv01,2021,Toronto Raptors,TOR,1729217
-mykhasv01,2022,Toronto Raptors,TOR,1878720
-mykhasv01,2022,Charlotte Hornets,CHO,1836090
-mykhasv01,2023,Boston Celtics,BOS,2019706
-mykhasv01,2024,Utah Jazz,UTA,3500000
-mykhasv01,2025,Utah Jazz,UTA,3675000
+traorno01,2025,Brooklyn Nets,BRK,3811560
+carusal01,2016,Oklahoma City Thunder,OKC,50000
+carusal01,2017,Los Angeles Lakers,LAL,0
+carusal01,2018,Los Angeles Lakers,LAL,0
+carusal01,2019,Los Angeles Lakers,LAL,2750000
+carusal01,2020,Los Angeles Lakers,LAL,2750000
+carusal01,2021,Chicago Bulls,CHI,8604651
+carusal01,2022,Chicago Bulls,CHI,9030000
+carusal01,2023,Chicago Bulls,CHI,9460000
+carusal01,2024,Oklahoma City Thunder,OKC,9890000
+carusal01,2025,Oklahoma City Thunder,OKC,18102000
+wagnemo01,2018,Los Angeles Lakers,LAL,1762080
+wagnemo01,2019,Washington Wizards,WAS,2063520
+wagnemo01,2020,Boston Celtics,BOS,2161920
+wagnemo01,2020,Orlando Magic,ORL,221995
+wagnemo01,2021,Orlando Magic,ORL,1729217
+wagnemo01,2022,Orlando Magic,ORL,1878720
+wagnemo01,2023,Orlando Magic,ORL,8000000
+wagnemo01,2024,Orlando Magic,ORL,11000000
+wagnemo01,2025,Orlando Magic,ORL,5000000
 strusma01,2019,Boston Celtics,BOS,415414
 strusma01,2019,Chicago Bulls,CHI,0
 strusma01,2020,Miami Heat,MIA,0
@@ -1401,15 +1401,34 @@ caldwke01,2022,Denver Nuggets,DEN,14004703
 caldwke01,2023,Denver Nuggets,DEN,14704938
 caldwke01,2024,Orlando Magic,ORL,22757000
 caldwke01,2025,Memphis Grizzlies,MEM,21621500
-wagnemo01,2018,Los Angeles Lakers,LAL,1762080
-wagnemo01,2019,Washington Wizards,WAS,2063520
-wagnemo01,2020,Boston Celtics,BOS,2161920
-wagnemo01,2020,Orlando Magic,ORL,221995
-wagnemo01,2021,Orlando Magic,ORL,1729217
-wagnemo01,2022,Orlando Magic,ORL,1878720
-wagnemo01,2023,Orlando Magic,ORL,8000000
-wagnemo01,2024,Orlando Magic,ORL,11000000
-wagnemo01,2025,Orlando Magic,ORL,5000000
+hollaro01,2024,Detroit Pistons,DET,8245320
+hollaro01,2025,Detroit Pistons,DET,8657280
+baglema01,2018,Sacramento Kings,SAC,7305600
+baglema01,2019,Sacramento Kings,SAC,8556120
+baglema01,2020,Sacramento Kings,SAC,8963640
+baglema01,2021,Detroit Pistons,DET,11312114
+baglema01,2022,Detroit Pistons,DET,12500000
+baglema01,2023,Washington Wizards,WAS,12500000
+baglema01,2024,Memphis Grizzlies,MEM,12500000
+baglema01,2025,Dallas Mavericks,DAL,2296274
+mykhasv01,2018,Detroit Pistons,DET,1487694
+mykhasv01,2019,Detroit Pistons,DET,1416852
+mykhasv01,2020,Oklahoma City Thunder,OKC,1663861
+mykhasv01,2021,Toronto Raptors,TOR,1729217
+mykhasv01,2022,Toronto Raptors,TOR,1878720
+mykhasv01,2022,Charlotte Hornets,CHO,1836090
+mykhasv01,2023,Boston Celtics,BOS,2019706
+mykhasv01,2024,Utah Jazz,UTA,3500000
+mykhasv01,2025,Utah Jazz,UTA,3675000
+kennalu01,2017,Detroit Pistons,DET,2759280
+kennalu01,2018,Detroit Pistons,DET,3275280
+kennalu01,2019,Detroit Pistons,DET,3827160
+kennalu01,2020,Los Angeles Clippers,LAC,5273826
+kennalu01,2021,Los Angeles Clippers,LAC,12727273
+kennalu01,2022,Memphis Grizzlies,MEM,14415545
+kennalu01,2023,Memphis Grizzlies,MEM,14763636
+kennalu01,2024,Memphis Grizzlies,MEM,9250000
+kennalu01,2025,Los Angeles Lakers,LAL,11000000
 jakucka01,2025,Miami Heat,MIA,3658800
 smartma01,2014,Boston Celtics,BOS,3283320
 smartma01,2015,Boston Celtics,BOS,3431040
@@ -1424,27 +1443,21 @@ smartma01,2023,Memphis Grizzlies,MEM,18833713
 smartma01,2024,Washington Wizards,WAS,20210284
 smartma01,2025,Washington Wizards,WAS,14786855
 smartma01,2025,Los Angeles Lakers,LAL,5134000
-hollaro01,2024,Detroit Pistons,DET,8245320
-hollaro01,2025,Detroit Pistons,DET,8657280
 joneshe01,2021,New Orleans Pelicans,NOP,1700000
 joneshe01,2022,New Orleans Pelicans,NOP,1785000
 joneshe01,2023,New Orleans Pelicans,NOP,12015150
 joneshe01,2024,New Orleans Pelicans,NOP,12976362
 joneshe01,2025,New Orleans Pelicans,NOP,13937574
-halibty01,2020,Sacramento Kings,SAC,3831840
-halibty01,2021,Indiana Pacers,IND,4023600
-halibty01,2022,Indiana Pacers,IND,4215120
-halibty01,2023,Indiana Pacers,IND,5808435
-halibty01,2024,Indiana Pacers,IND,42176400
-halibty01,2025,Indiana Pacers,IND,45550512
-baglema01,2018,Sacramento Kings,SAC,7305600
-baglema01,2019,Sacramento Kings,SAC,8556120
-baglema01,2020,Sacramento Kings,SAC,8963640
-baglema01,2021,Detroit Pistons,DET,11312114
-baglema01,2022,Detroit Pistons,DET,12500000
-baglema01,2023,Washington Wizards,WAS,12500000
-baglema01,2024,Memphis Grizzlies,MEM,12500000
-baglema01,2025,Dallas Mavericks,DAL,2296274
+greenja02,2019,Boston Celtics,BOS,898310
+greenja02,2020,Chicago Bulls,CHI,1517981
+greenja02,2021,Chicago Bulls,CHI,1669178
+greenja02,2022,Chicago Bulls,CHI,1815677
+greenja02,2023,Chicago Bulls,CHI,127683
+greenja02,2023,Chicago Bulls,CHI,116075
+greenja02,2024,New Orleans Pelicans,NOP,1728488
+greenja02,2024,Cleveland Cavaliers,CLE,599862
+greenja02,2025,Detroit Pistons,DET,2296274
+richawi02,2025,Golden State Warriors,GSW,1272870
 dunnkr01,2016,Minnesota Timberwolves,MIN,3872520
 dunnkr01,2017,Chicago Bulls,CHI,4046760
 dunnkr01,2018,Chicago Bulls,CHI,4221000
@@ -1458,30 +1471,41 @@ dunnkr01,2022,Utah Jazz,UTA,105522
 dunnkr01,2023,Utah Jazz,UTA,2586665
 dunnkr01,2024,Los Angeles Clippers,LAC,5168000
 dunnkr01,2025,Los Angeles Clippers,LAC,5426400
+chrisma02,2022,Los Angeles Lakers,LAL,1017781
+chrisma02,2023,Los Angeles Lakers,LAL,1719864
+chrisma02,2024,Dallas Mavericks,DAL,7142857
+chrisma02,2025,Dallas Mavericks,DAL,7714286
+claxtni01,2019,Brooklyn Nets,BRK,898310
+claxtni01,2020,Brooklyn Nets,BRK,1517981
+claxtni01,2021,Brooklyn Nets,BRK,1782621
+claxtni01,2022,Brooklyn Nets,BRK,8500000
+claxtni01,2023,Brooklyn Nets,BRK,9625000
+claxtni01,2024,Brooklyn Nets,BRK,27556817
+claxtni01,2025,Brooklyn Nets,BRK,25352272
+halibty01,2020,Sacramento Kings,SAC,3831840
+halibty01,2021,Indiana Pacers,IND,4023600
+halibty01,2022,Indiana Pacers,IND,4215120
+halibty01,2023,Indiana Pacers,IND,5808435
+halibty01,2024,Indiana Pacers,IND,42176400
+halibty01,2025,Indiana Pacers,IND,45550512
+bryanth01,2017,Los Angeles Lakers,LAL,815615
+bryanth01,2018,Washington Wizards,WAS,1378242
+bryanth01,2019,Washington Wizards,WAS,8000000
+bryanth01,2020,Washington Wizards,WAS,8333333
+bryanth01,2021,Washington Wizards,WAS,8666667
+bryanth01,2022,Denver Nuggets,DEN,1836090
+bryanth01,2023,Miami Heat,MIA,2528233
+bryanth01,2024,Indiana Pacers,IND,2087519
+bryanth01,2025,Cleveland Cavaliers,CLE,2296274
 garzalu01,2021,Detroit Pistons,DET,925258
 garzalu01,2022,Minnesota Timberwolves,MIN,
 garzalu01,2023,Minnesota Timberwolves,MIN,127683
 garzalu01,2023,Minnesota Timberwolves,MIN,
 garzalu01,2024,Minnesota Timberwolves,MIN,2162606
 garzalu01,2025,Boston Celtics,BOS,2461463
-greenja02,2019,Boston Celtics,BOS,898310
-greenja02,2020,Chicago Bulls,CHI,1517981
-greenja02,2021,Chicago Bulls,CHI,1669178
-greenja02,2022,Chicago Bulls,CHI,1815677
-greenja02,2023,Chicago Bulls,CHI,127683
-greenja02,2023,Chicago Bulls,CHI,116075
-greenja02,2024,New Orleans Pelicans,NOP,1728488
-greenja02,2024,Cleveland Cavaliers,CLE,599862
-greenja02,2025,Detroit Pistons,DET,2296274
-kennalu01,2017,Detroit Pistons,DET,2759280
-kennalu01,2018,Detroit Pistons,DET,3275280
-kennalu01,2019,Detroit Pistons,DET,3827160
-kennalu01,2020,Los Angeles Clippers,LAC,5273826
-kennalu01,2021,Los Angeles Clippers,LAC,12727273
-kennalu01,2022,Memphis Grizzlies,MEM,14415545
-kennalu01,2023,Memphis Grizzlies,MEM,14763636
-kennalu01,2024,Memphis Grizzlies,MEM,9250000
-kennalu01,2025,Los Angeles Lakers,LAL,11000000
+essenno01,2025,Chicago Bulls,CHI,5429520
+ighodos01,2024,Phoenix Suns,PHO,1157153
+ighodos01,2025,Phoenix Suns,PHO,1955377
 turnemy01,2015,Indiana Pacers,IND,2357760
 turnemy01,2016,Indiana Pacers,IND,2463840
 turnemy01,2017,Indiana Pacers,IND,2569920
@@ -1496,26 +1520,19 @@ turnemy01,2025,Milwaukee Bucks,MIL,25318251
 walshjo01,2023,Boston Celtics,BOS,1119563
 walshjo01,2024,Boston Celtics,BOS,1891857
 walshjo01,2025,Boston Celtics,BOS,2221677
-bryanth01,2017,Los Angeles Lakers,LAL,815615
-bryanth01,2018,Washington Wizards,WAS,1378242
-bryanth01,2019,Washington Wizards,WAS,8000000
-bryanth01,2020,Washington Wizards,WAS,8333333
-bryanth01,2021,Washington Wizards,WAS,8666667
-bryanth01,2022,Denver Nuggets,DEN,1836090
-bryanth01,2023,Miami Heat,MIA,2528233
-bryanth01,2024,Indiana Pacers,IND,2087519
-bryanth01,2025,Cleveland Cavaliers,CLE,2296274
-richawi02,2025,Golden State Warriors,GSW,1272870
-essenno01,2025,Chicago Bulls,CHI,5429520
-ighodos01,2024,Phoenix Suns,PHO,1157153
-ighodos01,2025,Phoenix Suns,PHO,1955377
-claxtni01,2019,Brooklyn Nets,BRK,898310
-claxtni01,2020,Brooklyn Nets,BRK,1517981
-claxtni01,2021,Brooklyn Nets,BRK,1782621
-claxtni01,2022,Brooklyn Nets,BRK,8500000
-claxtni01,2023,Brooklyn Nets,BRK,9625000
-claxtni01,2024,Brooklyn Nets,BRK,27556817
-claxtni01,2025,Brooklyn Nets,BRK,25352272
+martica02,2019,Charlotte Hornets,CHO,842166
+martica02,2020,Charlotte Hornets,CHO,1517981
+martica02,2021,Miami Heat,MIA,527615
+martica02,2022,Miami Heat,MIA,6479000
+martica02,2023,Miami Heat,MIA,6802950
+martica02,2024,Dallas Mavericks,DAL,9186594
+martica02,2025,Dallas Mavericks,DAL,9594044
+willipa01,2020,Chicago Bulls,CHI,7068360
+willipa01,2021,Chicago Bulls,CHI,7422000
+willipa01,2022,Chicago Bulls,CHI,7775400
+willipa01,2023,Chicago Bulls,CHI,9835881
+willipa01,2024,Chicago Bulls,CHI,18000000
+willipa01,2025,Chicago Bulls,CHI,18000000
 huffja01,2021,Los Angeles Lakers,LAL,0
 huffja01,2022,Washington Wizards,WAS,
 huffja01,2023,Denver Nuggets,DEN,
@@ -1535,27 +1552,12 @@ mcbrimi01,2022,New York Knicks,NYK,1563518
 mcbrimi01,2023,New York Knicks,NYK,1836096
 mcbrimi01,2024,New York Knicks,NYK,4710144
 mcbrimi01,2025,New York Knicks,NYK,4333333
-chrisma02,2022,Los Angeles Lakers,LAL,1017781
-chrisma02,2023,Los Angeles Lakers,LAL,1719864
-chrisma02,2024,Dallas Mavericks,DAL,7142857
-chrisma02,2025,Dallas Mavericks,DAL,7714286
-willipa01,2020,Chicago Bulls,CHI,7068360
-willipa01,2021,Chicago Bulls,CHI,7422000
-willipa01,2022,Chicago Bulls,CHI,7775400
-willipa01,2023,Chicago Bulls,CHI,9835881
-willipa01,2024,Chicago Bulls,CHI,18000000
-willipa01,2025,Chicago Bulls,CHI,18000000
 aldamsa01,2021,Memphis Grizzlies,MEM,1994520
 aldamsa01,2022,Memphis Grizzlies,MEM,2094120
 aldamsa01,2023,Memphis Grizzlies,MEM,2194200
 aldamsa01,2024,Memphis Grizzlies,MEM,3960531
 aldamsa01,2025,Memphis Grizzlies,MEM,18485916
-edwaran01,2020,Minnesota Timberwolves,MIN,9757440
-edwaran01,2021,Minnesota Timberwolves,MIN,10245480
-edwaran01,2022,Minnesota Timberwolves,MIN,10733400
-edwaran01,2023,Minnesota Timberwolves,MIN,13534817
-edwaran01,2024,Minnesota Timberwolves,MIN,42176400
-edwaran01,2025,Minnesota Timberwolves,MIN,45550512
+bryanca01,2025,San Antonio Spurs,SAS,4900320
 paytoga02,2016,Houston Rockets,HOU,543471
 paytoga02,2016,Milwaukee Bucks,MIL,35166
 paytoga02,2017,Los Angeles Lakers,LAL,0
@@ -1568,36 +1570,10 @@ paytoga02,2022,Golden State Warriors,GSW,8300000
 paytoga02,2023,Golden State Warriors,GSW,8715000
 paytoga02,2024,Golden State Warriors,GSW,9130000
 paytoga02,2025,Golden State Warriors,GSW,2296274
-bambamo01,2018,Orlando Magic,ORL,4865040
-bambamo01,2019,Orlando Magic,ORL,5697600
-bambamo01,2020,Orlando Magic,ORL,5969040
-bambamo01,2021,Orlando Magic,ORL,7568742
-bambamo01,2022,Los Angeles Lakers,LAL,10300000
-bambamo01,2023,Philadelphia 76ers,PHI,2019706
-bambamo01,2024,Utah Jazz,UTA,2087519
-bambamo01,2024,New Orleans Pelicans,NOP,119972
-bambamo01,2025,Toronto Raptors,TOR,194771
-bambamo01,2025,Utah Jazz,UTA,131970
-bambamo01,2025,Utah Jazz,UTA,131970
-berinjo01,2025,Minnesota Timberwolves,MIN,4201080
+kalkbry01,2025,Charlotte Hornets,CHO,2296274
 martial01,2025,Toronto Raptors,TOR,
-walkeja01,2022,Portland Trail Blazers,POR,1017781
-walkeja01,2023,Portland Trail Blazers,POR,1719864
-walkeja01,2024,Portland Trail Blazers,POR,2019699
-walkeja01,2025,Philadelphia 76ers,PHI,724598
-walkeja01,2025,Philadelphia 76ers,PHI,
-colliis01,2024,Utah Jazz,UTA,2512680
-colliis01,2025,Utah Jazz,UTA,2638200
-dickgr01,2023,Toronto Raptors,TOR,4536720
-dickgr01,2024,Toronto Raptors,TOR,4763760
-dickgr01,2025,Toronto Raptors,TOR,4990560
-martica02,2019,Charlotte Hornets,CHO,842166
-martica02,2020,Charlotte Hornets,CHO,1517981
-martica02,2021,Miami Heat,MIA,527615
-martica02,2022,Miami Heat,MIA,6479000
-martica02,2023,Miami Heat,MIA,6802950
-martica02,2024,Dallas Mavericks,DAL,9186594
-martica02,2025,Dallas Mavericks,DAL,9594044
+salauti01,2024,Charlotte Hornets,CHO,7488720
+salauti01,2025,Charlotte Hornets,CHO,7863240
 schrode01,2013,Atlanta Hawks,ATL,1348200
 schrode01,2014,Atlanta Hawks,ATL,1690680
 schrode01,2015,Atlanta Hawks,ATL,1763400
@@ -1611,6 +1587,32 @@ schrode01,2022,Los Angeles Lakers,LAL,1836090
 schrode01,2023,Brooklyn Nets,BRK,12405000
 schrode01,2024,Detroit Pistons,DET,13025250
 schrode01,2025,Cleveland Cavaliers,CLE,14104000
+edwaran01,2020,Minnesota Timberwolves,MIN,9757440
+edwaran01,2021,Minnesota Timberwolves,MIN,10245480
+edwaran01,2022,Minnesota Timberwolves,MIN,10733400
+edwaran01,2023,Minnesota Timberwolves,MIN,13534817
+edwaran01,2024,Minnesota Timberwolves,MIN,42176400
+edwaran01,2025,Minnesota Timberwolves,MIN,45550512
+bambamo01,2018,Orlando Magic,ORL,4865040
+bambamo01,2019,Orlando Magic,ORL,5697600
+bambamo01,2020,Orlando Magic,ORL,5969040
+bambamo01,2021,Orlando Magic,ORL,7568742
+bambamo01,2022,Los Angeles Lakers,LAL,10300000
+bambamo01,2023,Philadelphia 76ers,PHI,2019706
+bambamo01,2024,Utah Jazz,UTA,2087519
+bambamo01,2024,New Orleans Pelicans,NOP,119972
+bambamo01,2025,Toronto Raptors,TOR,194771
+bambamo01,2025,Utah Jazz,UTA,131970
+bambamo01,2025,Utah Jazz,UTA,131970
+berinjo01,2025,Minnesota Timberwolves,MIN,4201080
+walkeja01,2022,Portland Trail Blazers,POR,1017781
+walkeja01,2023,Portland Trail Blazers,POR,1719864
+walkeja01,2024,Portland Trail Blazers,POR,2019699
+walkeja01,2025,Philadelphia 76ers,PHI,724598
+walkeja01,2025,Philadelphia 76ers,PHI,
+dickgr01,2023,Toronto Raptors,TOR,4536720
+dickgr01,2024,Toronto Raptors,TOR,4763760
+dickgr01,2025,Toronto Raptors,TOR,4990560
 williro04,2018,Boston Celtics,BOS,1654440
 williro04,2019,Boston Celtics,BOS,1937520
 williro04,2020,Boston Celtics,BOS,2029920
@@ -1619,9 +1621,18 @@ williro04,2022,Boston Celtics,BOS,10937502
 williro04,2023,Portland Trail Blazers,POR,11571429
 williro04,2024,Portland Trail Blazers,POR,12428571
 williro04,2025,Portland Trail Blazers,POR,13285713
-kalkbry01,2025,Charlotte Hornets,CHO,2296274
-salauti01,2024,Charlotte Hornets,CHO,7488720
-salauti01,2025,Charlotte Hornets,CHO,7863240
+colliis01,2024,Utah Jazz,UTA,2512680
+colliis01,2025,Utah Jazz,UTA,2638200
+diengou01,2022,Oklahoma City Thunder,OKC,4569840
+diengou01,2023,Oklahoma City Thunder,OKC,4798440
+diengou01,2024,Oklahoma City Thunder,OKC,5027040
+diengou01,2025,Milwaukee Bucks,MIL,6670882
+rileywi01,2025,Washington Wizards,WAS,3512520
+elliske01,2022,Sacramento Kings,SAC,
+elliske01,2023,Sacramento Kings,SAC,683430
+elliske01,2023,Sacramento Kings,SAC,
+elliske01,2024,Sacramento Kings,SAC,2120693
+elliske01,2025,Cleveland Cavaliers,CLE,2301587
 gonzahu01,2025,Boston Celtics,BOS,2783880
 robinmi01,2018,New York Knicks,NYK,1485440
 robinmi01,2019,New York Knicks,NYK,1559712
@@ -1631,11 +1642,37 @@ robinmi01,2022,New York Knicks,NYK,17045454
 robinmi01,2023,New York Knicks,NYK,15681818
 robinmi01,2024,New York Knicks,NYK,14318182
 robinmi01,2025,New York Knicks,NYK,12954546
-bryanca01,2025,San Antonio Spurs,SAS,4900320
-diengou01,2022,Oklahoma City Thunder,OKC,4569840
-diengou01,2023,Oklahoma City Thunder,OKC,4798440
-diengou01,2024,Oklahoma City Thunder,OKC,5027040
-diengou01,2025,Milwaukee Bucks,MIL,6670882
+murrakr01,2023,Portland Trail Blazers,POR,2847480
+murrakr01,2024,Portland Trail Blazers,POR,2990040
+murrakr01,2025,Portland Trail Blazers,POR,3132000
+vucevni01,2011,Philadelphia 76ers,PHI,1645400
+vucevni01,2012,Orlando Magic,ORL,1768800
+vucevni01,2013,Orlando Magic,ORL,1793520
+vucevni01,2014,Orlando Magic,ORL,2751260
+vucevni01,2015,Orlando Magic,ORL,11250000
+vucevni01,2016,Orlando Magic,ORL,11750000
+vucevni01,2017,Orlando Magic,ORL,12250000
+vucevni01,2018,Orlando Magic,ORL,12750000
+vucevni01,2019,Orlando Magic,ORL,28000000
+vucevni01,2020,Chicago Bulls,CHI,26000000
+vucevni01,2021,Chicago Bulls,CHI,24000000
+vucevni01,2022,Chicago Bulls,CHI,22000000
+vucevni01,2023,Chicago Bulls,CHI,18518519
+vucevni01,2024,Chicago Bulls,CHI,20000000
+vucevni01,2025,Boston Celtics,BOS,21481481
+dunnry01,2024,Phoenix Suns,PHO,2530800
+dunnry01,2025,Phoenix Suns,PHO,2657760
+nancela02,2015,Los Angeles Lakers,LAL,1155600
+nancela02,2016,Los Angeles Lakers,LAL,1207680
+nancela02,2017,Cleveland Cavaliers,CLE,1471382
+nancela02,2018,Cleveland Cavaliers,CLE,2272391
+nancela02,2019,Cleveland Cavaliers,CLE,12727273
+nancela02,2020,Cleveland Cavaliers,CLE,11709091
+nancela02,2021,New Orleans Pelicans,NOP,10690909
+nancela02,2022,New Orleans Pelicans,NOP,9672727
+nancela02,2023,New Orleans Pelicans,NOP,10375000
+nancela02,2024,Atlanta Hawks,ATL,11205000
+nancela02,2025,Cleveland Cavaliers,CLE,2296274
 barneha02,2012,Golden State Warriors,GSW,2798040
 barneha02,2013,Golden State Warriors,GSW,2923920
 barneha02,2014,Golden State Warriors,GSW,3049920
@@ -1659,6 +1696,12 @@ jacksja02,2023,Memphis Grizzlies,MEM,27102202
 jacksja02,2024,Memphis Grizzlies,MEM,25257798
 jacksja02,2025,Utah Jazz,UTA,35000000
 jamessi01,2025,Charlotte Hornets,CHO,2296274
+slawsja01,2023,Sacramento Kings,SAC,
+slawsja01,2025,Indiana Pacers,IND,
+jovicni01,2022,Miami Heat,MIA,2239920
+jovicni01,2023,Miami Heat,MIA,2352000
+jovicni01,2024,Miami Heat,MIA,2464200
+jovicni01,2025,Miami Heat,MIA,4445417
 mccontj01,2015,Philadelphia 76ers,PHI,525093
 mccontj01,2016,Philadelphia 76ers,PHI,874636
 mccontj01,2017,Philadelphia 76ers,PHI,1471382
@@ -1670,9 +1713,6 @@ mccontj01,2022,Indiana Pacers,IND,8100000
 mccontj01,2023,Indiana Pacers,IND,8700000
 mccontj01,2024,Indiana Pacers,IND,9300000
 mccontj01,2025,Indiana Pacers,IND,10200000
-dunnry01,2024,Phoenix Suns,PHO,2530800
-dunnry01,2025,Phoenix Suns,PHO,2657760
-rileywi01,2025,Washington Wizards,WAS,3512520
 bogdabo01,2017,Sacramento Kings,SAC,9470614
 bogdabo01,2018,Sacramento Kings,SAC,9000000
 bogdabo01,2019,Sacramento Kings,SAC,8529386
@@ -1685,41 +1725,25 @@ bogdabo01,2025,Los Angeles Clippers,LAC,16020000
 hawkijo01,2023,New Orleans Pelicans,NOP,4310160
 hawkijo01,2024,New Orleans Pelicans,NOP,4525680
 hawkijo01,2025,New Orleans Pelicans,NOP,4741320
-murrakr01,2023,Portland Trail Blazers,POR,2847480
-murrakr01,2024,Portland Trail Blazers,POR,2990040
-murrakr01,2025,Portland Trail Blazers,POR,3132000
 tysonja01,2024,Cleveland Cavaliers,CLE,3326160
 tysonja01,2025,Cleveland Cavaliers,CLE,3492480
 walkeja02,2023,Indiana Pacers,IND,6059520
 walkeja02,2024,Indiana Pacers,IND,6362520
 walkeja02,2025,Indiana Pacers,IND,6665520
-elliske01,2022,Sacramento Kings,SAC,
-elliske01,2023,Sacramento Kings,SAC,683430
-elliske01,2023,Sacramento Kings,SAC,
-elliske01,2024,Sacramento Kings,SAC,2120693
-elliske01,2025,Cleveland Cavaliers,CLE,2301587
+cryerlj01,2025,Golden State Warriors,GSW,
 matkoka01,2024,New Orleans Pelicans,NOP,1407153
 matkoka01,2025,New Orleans Pelicans,NOP,1955377
-nancela02,2015,Los Angeles Lakers,LAL,1155600
-nancela02,2016,Los Angeles Lakers,LAL,1207680
-nancela02,2017,Cleveland Cavaliers,CLE,1471382
-nancela02,2018,Cleveland Cavaliers,CLE,2272391
-nancela02,2019,Cleveland Cavaliers,CLE,12727273
-nancela02,2020,Cleveland Cavaliers,CLE,11709091
-nancela02,2021,New Orleans Pelicans,NOP,10690909
-nancela02,2022,New Orleans Pelicans,NOP,9672727
-nancela02,2023,New Orleans Pelicans,NOP,10375000
-nancela02,2024,Atlanta Hawks,ATL,11205000
-nancela02,2025,Cleveland Cavaliers,CLE,2296274
-slawsja01,2023,Sacramento Kings,SAC,
-slawsja01,2025,Indiana Pacers,IND,
 mcgowbr01,2022,Charlotte Hornets,CHO,1075000
 mcgowbr01,2022,Charlotte Hornets,CHO,
 mcgowbr01,2023,Charlotte Hornets,CHO,1719864
 mcgowbr01,2024,Portland Trail Blazers,POR,
 mcgowbr01,2025,New Orleans Pelicans,NOP,724598
 mcgowbr01,2025,New Orleans Pelicans,NOP,
-cryerlj01,2025,Golden State Warriors,GSW,
+strawju01,2023,Denver Nuggets,DEN,2431080
+strawju01,2024,Denver Nuggets,DEN,2552520
+strawju01,2025,Denver Nuggets,DEN,2674200
+missiyv01,2024,New Orleans Pelicans,NOP,3193200
+missiyv01,2025,New Orleans Pelicans,NOP,3353040
 okogijo01,2018,Minnesota Timberwolves,MIN,2160720
 okogijo01,2019,Minnesota Timberwolves,MIN,2530680
 okogijo01,2020,Minnesota Timberwolves,MIN,2651040
@@ -1728,10 +1752,6 @@ okogijo01,2022,Phoenix Suns,PHO,1836090
 okogijo01,2023,Phoenix Suns,PHO,2815937
 okogijo01,2024,Charlotte Hornets,CHO,8250000
 okogijo01,2025,Houston Rockets,HOU,2296274
-jovicni01,2022,Miami Heat,MIA,2239920
-jovicni01,2023,Miami Heat,MIA,2352000
-jovicni01,2024,Miami Heat,MIA,2464200
-jovicni01,2025,Miami Heat,MIA,4445417
 prospol01,2023,Dallas Mavericks,DAL,2733720
 prospol01,2024,Dallas Mavericks,DAL,2870400
 prospol01,2025,Dallas Mavericks,DAL,1002360
@@ -1763,41 +1783,6 @@ horfoal01,2022,Boston Celtics,BOS,26500000
 horfoal01,2023,Boston Celtics,BOS,10000000
 horfoal01,2024,Boston Celtics,BOS,9500000
 horfoal01,2025,Golden State Warriors,GSW,5685000
-carrica01,2024,Washington Wizards,WAS,4454880
-carrica01,2025,Washington Wizards,WAS,4677600
-landajo01,2021,San Antonio Spurs,SAS,925258
-landajo01,2022,Phoenix Suns,PHO,1563518
-landajo01,2023,Houston Rockets,HOU,8000000
-landajo01,2024,Houston Rockets,HOU,8000000
-landajo01,2025,Atlanta Hawks,ATL,2296274
-vucevni01,2011,Philadelphia 76ers,PHI,1645400
-vucevni01,2012,Orlando Magic,ORL,1768800
-vucevni01,2013,Orlando Magic,ORL,1793520
-vucevni01,2014,Orlando Magic,ORL,2751260
-vucevni01,2015,Orlando Magic,ORL,11250000
-vucevni01,2016,Orlando Magic,ORL,11750000
-vucevni01,2017,Orlando Magic,ORL,12250000
-vucevni01,2018,Orlando Magic,ORL,12750000
-vucevni01,2019,Orlando Magic,ORL,28000000
-vucevni01,2020,Chicago Bulls,CHI,26000000
-vucevni01,2021,Chicago Bulls,CHI,24000000
-vucevni01,2022,Chicago Bulls,CHI,22000000
-vucevni01,2023,Chicago Bulls,CHI,18518519
-vucevni01,2024,Chicago Bulls,CHI,20000000
-vucevni01,2025,Boston Celtics,BOS,21481481
-missiyv01,2024,New Orleans Pelicans,NOP,3193200
-missiyv01,2025,New Orleans Pelicans,NOP,3353040
-carteje01,2018,Memphis Grizzlies,MEM,838464
-carteje01,2019,Phoenix Suns,PHO,1416852
-carteje01,2020,Phoenix Suns,PHO,3925000
-carteje01,2021,Brooklyn Nets,BRK,3650000
-carteje01,2021,Milwaukee Bucks,MIL,457149
-carteje01,2022,Brooklyn Nets,BRK,3925000
-carteje01,2022,Milwaukee Bucks,MIL,2100000
-carteje01,2023,Chicago Bulls,CHI,6190476
-carteje01,2024,Chicago Bulls,CHI,6500000
-carteje01,2025,Chicago Bulls,CHI,6809524
-carteje01,2025,Orlando Magic,ORL,871000
 kornelu01,2017,New York Knicks,NYK,0
 kornelu01,2018,New York Knicks,NYK,1619260
 kornelu01,2019,Chicago Bulls,CHI,2250000
@@ -1809,9 +1794,6 @@ kornelu01,2022,Boston Celtics,BOS,2133278
 kornelu01,2023,Boston Celtics,BOS,2413304
 kornelu01,2024,Boston Celtics,BOS,2087519
 kornelu01,2025,San Antonio Spurs,SAS,11000000
-strawju01,2023,Denver Nuggets,DEN,2431080
-strawju01,2024,Denver Nuggets,DEN,2552520
-strawju01,2025,Denver Nuggets,DEN,2674200
 trentga02,2018,Portland Trail Blazers,POR,838464
 trentga02,2019,Portland Trail Blazers,POR,1416852
 trentga02,2020,Toronto Raptors,TOR,1663861
@@ -1820,9 +1802,48 @@ trentga02,2022,Toronto Raptors,TOR,17505000
 trentga02,2023,Toronto Raptors,TOR,18560000
 trentga02,2024,Milwaukee Bucks,MIL,2087519
 trentga02,2025,Milwaukee Bucks,MIL,3697105
+carrica01,2024,Washington Wizards,WAS,4454880
+carrica01,2025,Washington Wizards,WAS,4677600
+kolekty01,2024,New York Knicks,NYK,2087519
+kolekty01,2025,New York Knicks,NYK,2191897
+landajo01,2021,San Antonio Spurs,SAS,925258
+landajo01,2022,Phoenix Suns,PHO,1563518
+landajo01,2023,Houston Rockets,HOU,8000000
+landajo01,2024,Houston Rockets,HOU,8000000
+landajo01,2025,Atlanta Hawks,ATL,2296274
+watfotr01,2021,Portland Trail Blazers,POR,436482
+watfotr01,2022,Portland Trail Blazers,POR,1563518
+watfotr01,2023,Brooklyn Nets,BRK,2019706
+watfotr01,2024,Brooklyn Nets,BRK,2726603
+watfotr01,2025,Philadelphia 76ers,PHI,2461463
+carteje01,2018,Memphis Grizzlies,MEM,838464
+carteje01,2019,Phoenix Suns,PHO,1416852
+carteje01,2020,Phoenix Suns,PHO,3925000
+carteje01,2021,Brooklyn Nets,BRK,3650000
+carteje01,2021,Milwaukee Bucks,MIL,457149
+carteje01,2022,Brooklyn Nets,BRK,3925000
+carteje01,2022,Milwaukee Bucks,MIL,2100000
+carteje01,2023,Chicago Bulls,CHI,6190476
+carteje01,2024,Chicago Bulls,CHI,6500000
+carteje01,2025,Chicago Bulls,CHI,6809524
+carteje01,2025,Orlando Magic,ORL,871000
+cliffni01,2025,Sacramento Kings,SAC,3108120
+porteke02,2019,Cleveland Cavaliers,CLE,1290960
+porteke02,2020,Houston Rockets,HOU,1717981
+porteke02,2021,Houston Rockets,HOU,1782621
+porteke02,2022,Houston Rockets,HOU,3217631
+porteke02,2023,Oklahoma City Thunder,OKC,15860000
+porteke02,2024,Milwaukee Bucks,MIL,2366937
+porteke02,2024,Oklahoma City Thunder,OKC,1000000
+porteke02,2025,Milwaukee Bucks,MIL,5134000
 millele01,2023,Minnesota Timberwolves,MIN,1800000
 millele01,2024,Minnesota Timberwolves,MIN,1891857
 millele01,2025,Chicago Bulls,CHI,2221677
+alvarjo01,2021,New Orleans Pelicans,NOP,1500000
+alvarjo01,2022,New Orleans Pelicans,NOP,1563518
+alvarjo01,2023,New Orleans Pelicans,NOP,1836096
+alvarjo01,2024,New Orleans Pelicans,NOP,1988598
+alvarjo01,2025,New York Knicks,NYK,4500000
 barlodo01,2022,San Antonio Spurs,SAS,
 barlodo01,2023,San Antonio Spurs,SAS,455620
 barlodo01,2023,San Antonio Spurs,SAS,
@@ -1830,8 +1851,7 @@ barlodo01,2024,Atlanta Hawks,ATL,491887
 barlodo01,2024,Atlanta Hawks,ATL,
 barlodo01,2025,Philadelphia 76ers,PHI,3415000
 barlodo01,2025,Philadelphia 76ers,PHI,
-kolekty01,2024,New York Knicks,NYK,2087519
-kolekty01,2025,New York Knicks,NYK,2191897
+kentja01,2025,Portland Trail Blazers,POR,
 onealro01,2017,Utah Jazz,UTA,815615
 onealro01,2018,Utah Jazz,UTA,1378242
 onealro01,2019,Utah Jazz,UTA,1618520
@@ -1849,11 +1869,6 @@ greenjo02,2022,Dallas Mavericks,DAL,3098400
 greenjo02,2023,Dallas Mavericks,DAL,4765339
 greenjo02,2024,Charlotte Hornets,CHO,12654321
 greenjo02,2025,Charlotte Hornets,CHO,13666667
-watfotr01,2021,Portland Trail Blazers,POR,436482
-watfotr01,2022,Portland Trail Blazers,POR,1563518
-watfotr01,2023,Brooklyn Nets,BRK,2019706
-watfotr01,2024,Brooklyn Nets,BRK,2726603
-watfotr01,2025,Philadelphia 76ers,PHI,2461463
 greendr01,2012,Golden State Warriors,GSW,850000
 greendr01,2013,Golden State Warriors,GSW,875500
 greendr01,2014,Golden State Warriors,GSW,915243
@@ -1868,8 +1883,8 @@ greendr01,2022,Golden State Warriors,GSW,25806468
 greendr01,2023,Golden State Warriors,GSW,22321429
 greendr01,2024,Golden State Warriors,GSW,24107143
 greendr01,2025,Golden State Warriors,GSW,25892857
-kentja01,2025,Portland Trail Blazers,POR,
-cliffni01,2025,Sacramento Kings,SAC,3108120
+blackle01,2023,Charlotte Hornets,CHO,
+blackle01,2025,Washington Wizards,WAS,
 aytonde01,2018,Phoenix Suns,PHO,8165160
 aytonde01,2019,Phoenix Suns,PHO,9562920
 aytonde01,2020,Phoenix Suns,PHO,10018200
@@ -1879,27 +1894,28 @@ aytonde01,2023,Portland Trail Blazers,POR,32459438
 aytonde01,2024,Portland Trail Blazers,POR,34005126
 aytonde01,2025,Portland Trail Blazers,POR,25550814
 aytonde01,2025,Los Angeles Lakers,LAL,8104000
-porteke02,2019,Cleveland Cavaliers,CLE,1290960
-porteke02,2020,Houston Rockets,HOU,1717981
-porteke02,2021,Houston Rockets,HOU,1782621
-porteke02,2022,Houston Rockets,HOU,3217631
-porteke02,2023,Oklahoma City Thunder,OKC,15860000
-porteke02,2024,Milwaukee Bucks,MIL,2366937
-porteke02,2024,Oklahoma City Thunder,OKC,1000000
-porteke02,2025,Milwaukee Bucks,MIL,5134000
-alvarjo01,2021,New Orleans Pelicans,NOP,1500000
-alvarjo01,2022,New Orleans Pelicans,NOP,1563518
-alvarjo01,2023,New Orleans Pelicans,NOP,1836096
-alvarjo01,2024,New Orleans Pelicans,NOP,1988598
-alvarjo01,2025,New York Knicks,NYK,4500000
-blackle01,2023,Charlotte Hornets,CHO,
-blackle01,2025,Washington Wizards,WAS,
+cainja01,2022,Miami Heat,MIA,
+cainja01,2023,Miami Heat,MIA,
+cainja01,2024,New Orleans Pelicans,NOP,
+cainja01,2025,Orlando Magic,ORL,328120
+cainja01,2025,Orlando Magic,ORL,
+nancepe01,2023,Cleveland Cavaliers,CLE,64343
+nancepe01,2023,Cleveland Cavaliers,CLE,
+nancepe01,2024,Milwaukee Bucks,MIL,
+nancepe01,2024,Philadelphia 76ers,PHI,
+nancepe01,2024,Philadelphia 76ers,PHI,
+nancepe01,2025,Milwaukee Bucks,MIL,600000
+nancepe01,2025,Milwaukee Bucks,MIL,
+richaja02,2025,Orlando Magic,ORL,2983320
 thomaca02,2021,Brooklyn Nets,BRK,2036280
 thomaca02,2022,Brooklyn Nets,BRK,2138160
 thomaca02,2023,Brooklyn Nets,BRK,2240160
 thomaca02,2024,Brooklyn Nets,BRK,4041249
 thomaca02,2025,Brooklyn Nets,BRK,5993172
 thomaca02,2025,Milwaukee Bucks,MIL,844607
+pullizy01,2024,Memphis Grizzlies,MEM,
+pullizy01,2024,Miami Heat,MIA,
+pullizy01,2025,Minnesota Timberwolves,MIN,
 jacksgg01,2023,Memphis Grizzlies,MEM,1991428
 jacksgg01,2023,Memphis Grizzlies,MEM,
 jacksgg01,2024,Memphis Grizzlies,MEM,1891857
@@ -1916,19 +1932,13 @@ nurkiju01,2022,Portland Trail Blazers,POR,15625000
 nurkiju01,2023,Phoenix Suns,PHO,16875000
 nurkiju01,2024,Charlotte Hornets,CHO,18125000
 nurkiju01,2025,Utah Jazz,UTA,19375000
-richaja02,2025,Orlando Magic,ORL,2983320
-cainja01,2022,Miami Heat,MIA,
-cainja01,2023,Miami Heat,MIA,
-cainja01,2024,New Orleans Pelicans,NOP,
-cainja01,2025,Orlando Magic,ORL,328120
-cainja01,2025,Orlando Magic,ORL,
-nancepe01,2023,Cleveland Cavaliers,CLE,64343
-nancepe01,2023,Cleveland Cavaliers,CLE,
-nancepe01,2024,Milwaukee Bucks,MIL,
-nancepe01,2024,Philadelphia 76ers,PHI,
-nancepe01,2024,Philadelphia 76ers,PHI,
-nancepe01,2025,Milwaukee Bucks,MIL,600000
-nancepe01,2025,Milwaukee Bucks,MIL,
+wadede01,2019,Cleveland Cavaliers,CLE,375000
+wadede01,2020,Cleveland Cavaliers,CLE,1517981
+wadede01,2021,Cleveland Cavaliers,CLE,1782621
+wadede01,2022,Cleveland Cavaliers,CLE,1930681
+wadede01,2023,Cleveland Cavaliers,CLE,5709877
+wadede01,2024,Cleveland Cavaliers,CLE,6166667
+wadede01,2025,Cleveland Cavaliers,CLE,6623456
 drumman01,2012,Detroit Pistons,DET,2356320
 drumman01,2013,Detroit Pistons,DET,2462400
 drumman01,2014,Detroit Pistons,DET,2568360
@@ -1962,16 +1972,6 @@ pippesc02,2022,Los Angeles Lakers,LAL,
 pippesc02,2023,Memphis Grizzlies,MEM,
 pippesc02,2024,Memphis Grizzlies,MEM,2087519
 pippesc02,2025,Memphis Grizzlies,MEM,2270735
-pullizy01,2024,Memphis Grizzlies,MEM,
-pullizy01,2024,Miami Heat,MIA,
-pullizy01,2025,Minnesota Timberwolves,MIN,
-wadede01,2019,Cleveland Cavaliers,CLE,375000
-wadede01,2020,Cleveland Cavaliers,CLE,1517981
-wadede01,2021,Cleveland Cavaliers,CLE,1782621
-wadede01,2022,Cleveland Cavaliers,CLE,1930681
-wadede01,2023,Cleveland Cavaliers,CLE,5709877
-wadede01,2024,Cleveland Cavaliers,CLE,6166667
-wadede01,2025,Cleveland Cavaliers,CLE,6623456
 hardati02,2013,New York Knicks,NYK,1196760
 hardati02,2014,New York Knicks,NYK,1250640
 hardati02,2015,Atlanta Hawks,ATL,1304520
@@ -2005,15 +2005,17 @@ conlemi01,2023,Minnesota Timberwolves,MIN,24360000
 conlemi01,2024,Minnesota Timberwolves,MIN,9975962
 conlemi01,2025,Charlotte Hornets,CHO,10774038
 conlemi01,2025,Minnesota Timberwolves,MIN,725834
-mathube01,2022,Indiana Pacers,IND,6586800
-mathube01,2023,Indiana Pacers,IND,6916080
-mathube01,2024,Indiana Pacers,IND,7245720
-mathube01,2025,Los Angeles Clippers,LAC,9187573
-johnsch06,2025,Brooklyn Nets,BRK,
 clarkja02,2023,Minnesota Timberwolves,MIN,
 clarkja02,2024,Minnesota Timberwolves,MIN,492323
 clarkja02,2024,Minnesota Timberwolves,MIN,
 clarkja02,2025,Minnesota Timberwolves,MIN,2191897
+mathube01,2022,Indiana Pacers,IND,6586800
+mathube01,2023,Indiana Pacers,IND,6916080
+mathube01,2024,Indiana Pacers,IND,7245720
+mathube01,2025,Los Angeles Clippers,LAC,9187573
+raynama01,2025,Sacramento Kings,SAC,1272870
+johnsch06,2025,Brooklyn Nets,BRK,
+cardwdy01,2025,Sacramento Kings,SAC,
 clarkjo01,2014,Los Angeles Lakers,LAL,507336
 clarkjo01,2015,Los Angeles Lakers,LAL,845059
 clarkjo01,2016,Los Angeles Lakers,LAL,12500000
@@ -2028,9 +2030,13 @@ clarkjo01,2024,Utah Jazz,UTA,14092577
 clarkjo01,2025,Utah Jazz,UTA,10651561
 clarkjo01,2025,New York Knicks,NYK,2296274
 laniech01,2025,Detroit Pistons,DET,1372870
-sassema01,2023,Detroit Pistons,DET,2624040
-sassema01,2024,Detroit Pistons,DET,2755080
-sassema01,2025,Detroit Pistons,DET,2886720
+mclaujo01,2019,Minnesota Timberwolves,MIN,0
+mclaujo01,2020,Minnesota Timberwolves,MIN,0
+mclaujo01,2021,Minnesota Timberwolves,MIN,2000000
+mclaujo01,2022,Minnesota Timberwolves,MIN,2160000
+mclaujo01,2023,Minnesota Timberwolves,MIN,2320000
+mclaujo01,2024,San Antonio Spurs,SAS,2087519
+mclaujo01,2025,San Antonio Spurs,SAS,2296274
 gardnmy01,2025,Miami Heat,MIA,395029
 gardnmy01,2025,Miami Heat,MIA,
 colliza01,2017,Portland Trail Blazers,POR,3057240
@@ -2042,13 +2048,18 @@ colliza01,2022,San Antonio Spurs,SAS,7350000
 colliza01,2023,San Antonio Spurs,SAS,7700000
 colliza01,2024,Chicago Bulls,CHI,16741200
 colliza01,2025,Chicago Bulls,CHI,18080496
-mclaujo01,2019,Minnesota Timberwolves,MIN,0
-mclaujo01,2020,Minnesota Timberwolves,MIN,0
-mclaujo01,2021,Minnesota Timberwolves,MIN,2000000
-mclaujo01,2022,Minnesota Timberwolves,MIN,2160000
-mclaujo01,2023,Minnesota Timberwolves,MIN,2320000
-mclaujo01,2024,San Antonio Spurs,SAS,2087519
-mclaujo01,2025,San Antonio Spurs,SAS,2296274
+sassema01,2023,Detroit Pistons,DET,2624040
+sassema01,2024,Detroit Pistons,DET,2755080
+sassema01,2025,Detroit Pistons,DET,2886720
+wisemja01,2020,Golden State Warriors,GSW,8730240
+wisemja01,2021,Golden State Warriors,GSW,9166800
+wisemja01,2022,Detroit Pistons,DET,9603360
+wisemja01,2023,Detroit Pistons,DET,12119440
+wisemja01,2024,Toronto Raptors,TOR,2237691
+wisemja01,2025,Indiana Pacers,IND,1000000
+wisemja01,2025,Indiana Pacers,IND,131970
+bonaad01,2024,Philadelphia 76ers,PHI,1157153
+bonaad01,2025,Philadelphia 76ers,PHI,1955377
 postqu01,2024,Golden State Warriors,GSW,438920
 postqu01,2024,Golden State Warriors,GSW,
 postqu01,2025,Golden State Warriors,GSW,1955377
@@ -2057,36 +2068,14 @@ harpero02,2023,Toronto Raptors,TOR,
 harpero02,2024,Detroit Pistons,DET,
 harpero02,2025,Boston Celtics,BOS,123045
 harpero02,2025,Boston Celtics,BOS,
-wisemja01,2020,Golden State Warriors,GSW,8730240
-wisemja01,2021,Golden State Warriors,GSW,9166800
-wisemja01,2022,Detroit Pistons,DET,9603360
-wisemja01,2023,Detroit Pistons,DET,12119440
-wisemja01,2024,Toronto Raptors,TOR,2237691
-wisemja01,2025,Indiana Pacers,IND,1000000
-wisemja01,2025,Indiana Pacers,IND,131970
 peavymi01,2025,New Orleans Pelicans,NOP,1272870
-raynama01,2025,Sacramento Kings,SAC,1272870
 fontesi01,2022,Utah Jazz,UTA,3205128
 fontesi01,2023,Detroit Pistons,DET,3044872
 fontesi01,2024,Detroit Pistons,DET,7692308
 fontesi01,2025,Miami Heat,MIA,8307692
-bonaad01,2024,Philadelphia 76ers,PHI,1157153
-bonaad01,2025,Philadelphia 76ers,PHI,1955377
-cardwdy01,2025,Sacramento Kings,SAC,
 plowdda01,2024,Atlanta Hawks,ATL,
 plowdda01,2024,Golden State Warriors,GSW,
 plowdda01,2025,Sacramento Kings,SAC,
-smithto05,2024,Detroit Pistons,DET,
-smithto05,2025,Detroit Pistons,DET,70638
-smithto05,2025,Detroit Pistons,DET,
-diawamo01,2025,New York Knicks,NYK,1272870
-banchpa01,2022,Orlando Magic,ORL,11055120
-banchpa01,2023,Orlando Magic,ORL,11608080
-banchpa01,2024,Orlando Magic,ORL,12160800
-banchpa01,2025,Orlando Magic,ORL,15334769
-jackstr02,2023,Golden State Warriors,GSW,1119563
-jackstr02,2024,Golden State Warriors,GSW,1891857
-jackstr02,2025,Toronto Raptors,TOR,2221677
 bouyeja01,2022,Miami Heat,MIA,58493
 bouyeja01,2022,Washington Wizards,WAS,58493
 bouyeja01,2023,Miami Heat,MIA,
@@ -2096,17 +2085,37 @@ bouyeja01,2024,Milwaukee Bucks,MIL,
 bouyeja01,2025,Phoenix Suns,PHO,574210
 bouyeja01,2025,Milwaukee Bucks,MIL,
 bouyeja01,2025,Phoenix Suns,PHO,
+dadiepa01,2024,New York Knicks,NYK,1808080
+dadiepa01,2025,New York Knicks,NYK,2847600
+smithto05,2024,Detroit Pistons,DET,
+smithto05,2025,Detroit Pistons,DET,70638
+smithto05,2025,Detroit Pistons,DET,
+vincega01,2019,Miami Heat,MIA,0
+vincega01,2020,Miami Heat,MIA,0
+vincega01,2021,Miami Heat,MIA,1669178
+vincega01,2022,Miami Heat,MIA,1815677
+vincega01,2023,Los Angeles Lakers,LAL,10500000
+vincega01,2024,Los Angeles Lakers,LAL,11000000
+vincega01,2025,Atlanta Hawks,ATL,11500000
+diawamo01,2025,New York Knicks,NYK,1272870
+banchpa01,2022,Orlando Magic,ORL,11055120
+banchpa01,2023,Orlando Magic,ORL,11608080
+banchpa01,2024,Orlando Magic,ORL,12160800
+banchpa01,2025,Orlando Magic,ORL,15334769
+jackstr02,2023,Golden State Warriors,GSW,1119563
+jackstr02,2024,Golden State Warriors,GSW,1891857
+jackstr02,2025,Toronto Raptors,TOR,2221677
 nembhry01,2025,Dallas Mavericks,DAL,321875
 nembhry01,2025,Dallas Mavericks,DAL,
-portecr01,2023,Cleveland Cavaliers,CLE,1500000
-portecr01,2023,Cleveland Cavaliers,CLE,
-portecr01,2024,Cleveland Cavaliers,CLE,1891857
-portecr01,2025,Cleveland Cavaliers,CLE,2221677
 pottemi01,2021,Detroit Pistons,DET,53176
 pottemi01,2022,Utah Jazz,UTA,
 pottemi01,2023,Utah Jazz,UTA,
 pottemi01,2024,Utah Jazz,UTA,
 pottemi01,2025,Indiana Pacers,IND,1527805
+portecr01,2023,Cleveland Cavaliers,CLE,1500000
+portecr01,2023,Cleveland Cavaliers,CLE,
+portecr01,2024,Cleveland Cavaliers,CLE,1891857
+portecr01,2025,Cleveland Cavaliers,CLE,2221677
 adamsst01,2013,Oklahoma City Thunder,OKC,2090880
 adamsst01,2014,Oklahoma City Thunder,OKC,2184960
 adamsst01,2015,Oklahoma City Thunder,OKC,2279040
@@ -2120,17 +2129,28 @@ adamsst01,2022,Memphis Grizzlies,MEM,17926829
 adamsst01,2023,Houston Rockets,HOU,12600000
 adamsst01,2024,Houston Rockets,HOU,12600000
 adamsst01,2025,Houston Rockets,HOU,14130434
+jonessp01,2024,Denver Nuggets,DEN,
+jonessp01,2025,Denver Nuggets,DEN,623967
+jonessp01,2025,Denver Nuggets,DEN,
 youngch01,2025,Oklahoma City Thunder,OKC,
 youngch01,2025,Portland Trail Blazers,POR,
-vincega01,2019,Miami Heat,MIA,0
-vincega01,2020,Miami Heat,MIA,0
-vincega01,2021,Miami Heat,MIA,1669178
-vincega01,2022,Miami Heat,MIA,1815677
-vincega01,2023,Los Angeles Lakers,LAL,10500000
-vincega01,2024,Los Angeles Lakers,LAL,11000000
-vincega01,2025,Atlanta Hawks,ATL,11500000
-dadiepa01,2024,New York Knicks,NYK,1808080
-dadiepa01,2025,New York Knicks,NYK,2847600
+harrito02,2011,Milwaukee Bucks,MIL,1418160
+harrito02,2012,Orlando Magic,ORL,1524480
+harrito02,2013,Orlando Magic,ORL,1545840
+harrito02,2014,Orlando Magic,ORL,2380594
+harrito02,2015,Detroit Pistons,DET,16000000
+harrito02,2016,Detroit Pistons,DET,17200000
+harrito02,2017,Los Angeles Clippers,LAC,16000000
+harrito02,2018,Philadelphia 76ers,PHI,14800000
+harrito02,2019,Philadelphia 76ers,PHI,32742000
+harrito02,2020,Philadelphia 76ers,PHI,34358850
+harrito02,2021,Philadelphia 76ers,PHI,35995950
+harrito02,2022,Philadelphia 76ers,PHI,37633050
+harrito02,2023,Philadelphia 76ers,PHI,39270150
+harrito02,2024,Detroit Pistons,DET,25365854
+harrito02,2025,Detroit Pistons,DET,26634146
+topicni01,2024,Oklahoma City Thunder,OKC,4935960
+topicni01,2025,Oklahoma City Thunder,OKC,5182920
 willija06,2022,Oklahoma City Thunder,OKC,4341480
 willija06,2023,Oklahoma City Thunder,OKC,4558680
 willija06,2024,Oklahoma City Thunder,OKC,4775760
@@ -2138,6 +2158,12 @@ willija06,2025,Oklahoma City Thunder,OKC,6580997
 edwarju01,2024,Philadelphia 76ers,PHI,425619
 edwarju01,2024,Philadelphia 76ers,PHI,
 edwarju01,2025,Philadelphia 76ers,PHI,2048494
+carlsbr01,2024,Oklahoma City Thunder,OKC,365767
+carlsbr01,2024,Oklahoma City Thunder,OKC,65376
+carlsbr01,2024,Oklahoma City Thunder,OKC,65376
+carlsbr01,2024,Oklahoma City Thunder,OKC,
+carlsbr01,2024,Toronto Raptors,TOR,
+carlsbr01,2025,Oklahoma City Thunder,OKC,
 leonaka01,2011,San Antonio Spurs,SAS,1731960
 leonaka01,2012,San Antonio Spurs,SAS,1861920
 leonaka01,2013,San Antonio Spurs,SAS,1887840
@@ -2153,12 +2179,10 @@ leonaka01,2022,Los Angeles Clippers,LAC,42492492
 leonaka01,2023,Los Angeles Clippers,LAC,45640084
 leonaka01,2024,Los Angeles Clippers,LAC,49205800
 leonaka01,2025,Los Angeles Clippers,LAC,50000000
+nelsogr02,2025,Brooklyn Nets,BRK,73153
 omierno01,2025,Los Angeles Clippers,LAC,
 harklej01,2024,Utah Jazz,UTA,
 harklej01,2025,Utah Jazz,UTA,
-jonessp01,2024,Denver Nuggets,DEN,
-jonessp01,2025,Denver Nuggets,DEN,623967
-jonessp01,2025,Denver Nuggets,DEN,
 durenja01,2022,Detroit Pistons,DET,4124280
 durenja01,2023,Detroit Pistons,DET,4330680
 durenja01,2024,Detroit Pistons,DET,4536840
@@ -2167,6 +2191,7 @@ minotjo01,2022,Minnesota Timberwolves,MIN,1017781
 minotjo01,2023,Minnesota Timberwolves,MIN,1719864
 minotjo01,2024,Minnesota Timberwolves,MIN,2019699
 minotjo01,2025,Brooklyn Nets,BRK,2378870
+yangha01,2025,Portland Trail Blazers,POR,4422360
 holmgch01,2022,Oklahoma City Thunder,OKC,9891240
 holmgch01,2023,Oklahoma City Thunder,OKC,10386000
 holmgch01,2024,Oklahoma City Thunder,OKC,10880640
@@ -2183,15 +2208,7 @@ jonesty01,2023,Washington Wizards,WAS,14000000
 jonesty01,2024,Phoenix Suns,PHO,2087519
 jonesty01,2025,Dallas Mavericks,DAL,7000000
 jonesty01,2025,Denver Nuggets,DEN,514682
-topicni01,2024,Oklahoma City Thunder,OKC,4935960
-topicni01,2025,Oklahoma City Thunder,OKC,5182920
-carlsbr01,2024,Oklahoma City Thunder,OKC,365767
-carlsbr01,2024,Oklahoma City Thunder,OKC,65376
-carlsbr01,2024,Oklahoma City Thunder,OKC,65376
-carlsbr01,2024,Oklahoma City Thunder,OKC,
-carlsbr01,2024,Toronto Raptors,TOR,
-carlsbr01,2025,Oklahoma City Thunder,OKC,
-nelsogr02,2025,Brooklyn Nets,BRK,73153
+konanya01,2025,Los Angeles Clippers,LAC,2743800
 brownko01,2023,Los Angeles Clippers,LAC,2413320
 brownko01,2024,Los Angeles Clippers,LAC,2533920
 brownko01,2025,Indiana Pacers,IND,2654880
@@ -2216,12 +2233,21 @@ dennira01,2024,Washington Wizards,WAS,
 dennira01,2025,Atlanta Hawks,ATL,
 dennira01,2025,Indiana Pacers,IND,
 dennira01,2025,Los Angeles Clippers,LAC,
-yangha01,2025,Portland Trail Blazers,POR,4422360
+chrisca02,2024,Los Angeles Clippers,LAC,1157153
+chrisca02,2025,Los Angeles Clippers,LAC,1955377
 crawfis01,2024,Sacramento Kings,SAC,
 crawfis01,2025,Houston Rockets,HOU,
 tshieos01,2023,Indiana Pacers,IND,
 tshieos01,2024,Utah Jazz,UTA,
 tshieos01,2025,Utah Jazz,UTA,
+vandeja01,2018,Denver Nuggets,DEN,838464
+vandeja01,2019,Minnesota Timberwolves,MIN,1416852
+vandeja01,2020,Minnesota Timberwolves,MIN,1663861
+vandeja01,2021,Minnesota Timberwolves,MIN,4000000
+vandeja01,2022,Los Angeles Lakers,LAL,4374000
+vandeja01,2023,Los Angeles Lakers,LAL,4698000
+vandeja01,2024,Los Angeles Lakers,LAL,10714286
+vandeja01,2025,Los Angeles Lakers,LAL,11571429
 jordade01,2008,Los Angeles Clippers,LAC,550000
 jordade01,2009,Los Angeles Clippers,LAC,736420
 jordade01,2010,Los Angeles Clippers,LAC,854389
@@ -2262,14 +2288,6 @@ leverca01,2022,Cleveland Cavaliers,CLE,18796296
 leverca01,2023,Cleveland Cavaliers,CLE,15384616
 leverca01,2024,Atlanta Hawks,ATL,16615384
 leverca01,2025,Detroit Pistons,DET,14104000
-vandeja01,2018,Denver Nuggets,DEN,838464
-vandeja01,2019,Minnesota Timberwolves,MIN,1416852
-vandeja01,2020,Minnesota Timberwolves,MIN,1663861
-vandeja01,2021,Minnesota Timberwolves,MIN,4000000
-vandeja01,2022,Los Angeles Lakers,LAL,4374000
-vandeja01,2023,Los Angeles Lakers,LAL,4698000
-vandeja01,2024,Los Angeles Lakers,LAL,10714286
-vandeja01,2025,Los Angeles Lakers,LAL,11571429
 mcneeli01,2025,Charlotte Hornets,CHO,2763960
 smithdr01,2022,Brooklyn Nets,BRK,
 smithdr01,2022,Miami Heat,MIA,
@@ -2278,36 +2296,27 @@ smithdr01,2023,Miami Heat,MIA,1801769
 smithdr01,2024,Miami Heat,MIA,
 smithdr01,2025,Miami Heat,MIA,2378870
 barnhbr01,2025,Oklahoma City Thunder,OKC,
-harrito02,2011,Milwaukee Bucks,MIL,1418160
-harrito02,2012,Orlando Magic,ORL,1524480
-harrito02,2013,Orlando Magic,ORL,1545840
-harrito02,2014,Orlando Magic,ORL,2380594
-harrito02,2015,Detroit Pistons,DET,16000000
-harrito02,2016,Detroit Pistons,DET,17200000
-harrito02,2017,Los Angeles Clippers,LAC,16000000
-harrito02,2018,Philadelphia 76ers,PHI,14800000
-harrito02,2019,Philadelphia 76ers,PHI,32742000
-harrito02,2020,Philadelphia 76ers,PHI,34358850
-harrito02,2021,Philadelphia 76ers,PHI,35995950
-harrito02,2022,Philadelphia 76ers,PHI,37633050
-harrito02,2023,Philadelphia 76ers,PHI,39270150
-harrito02,2024,Detroit Pistons,DET,25365854
-harrito02,2025,Detroit Pistons,DET,26634146
+knechda01,2024,Los Angeles Lakers,LAL,3819120
+knechda01,2025,Los Angeles Lakers,LAL,4010160
 smithma02,2025,Brooklyn Nets,BRK,73153
 smithma02,2025,Brooklyn Nets,BRK,73153
 smithma02,2025,Brooklyn Nets,BRK,65838
 smithma02,2025,Brooklyn Nets,BRK,42650
-konanya01,2025,Los Angeles Clippers,LAC,2743800
+simsje01,2021,New York Knicks,NYK,0
+simsje01,2022,New York Knicks,NYK,1639842
+simsje01,2023,New York Knicks,NYK,1927896
+simsje01,2024,Milwaukee Bucks,MIL,2092344
+simsje01,2025,Milwaukee Bucks,MIL,2461463
 flemira01,2025,Phoenix Suns,PHO,1272870
-knechda01,2024,Los Angeles Lakers,LAL,3819120
-knechda01,2025,Los Angeles Lakers,LAL,4010160
+pickeja02,2023,Denver Nuggets,DEN,1708143
+pickeja02,2024,Denver Nuggets,DEN,1891857
+pickeja02,2025,Denver Nuggets,DEN,2221677
+moralal01,2025,Orlando Magic,ORL,
 mashaja01,2025,Memphis Grizzlies,MEM,
 reathdu01,2023,Portland Trail Blazers,POR,1951220
 reathdu01,2023,Portland Trail Blazers,POR,
 reathdu01,2024,Portland Trail Blazers,POR,2048780
 reathdu01,2025,Atlanta Hawks,ATL,2221677
-chrisca02,2024,Los Angeles Clippers,LAC,1157153
-chrisca02,2025,Los Angeles Clippers,LAC,1955377
 cissemo01,2025,Dallas Mavericks,DAL,
 fallta01,2019,Boston Celtics,BOS,0
 fallta01,2020,Boston Celtics,BOS,0
@@ -2317,11 +2326,8 @@ krejcvi01,2022,Atlanta Hawks,ATL,1563518
 krejcvi01,2023,Atlanta Hawks,ATL,
 krejcvi01,2024,Atlanta Hawks,ATL,2162606
 krejcvi01,2025,Portland Trail Blazers,POR,2349578
-simsje01,2021,New York Knicks,NYK,0
-simsje01,2022,New York Knicks,NYK,1639842
-simsje01,2023,New York Knicks,NYK,1927896
-simsje01,2024,Milwaukee Bucks,MIL,2092344
-simsje01,2025,Milwaukee Bucks,MIL,2461463
+leonsma01,2024,Oklahoma City Thunder,OKC,126356
+leonsma01,2025,Golden State Warriors,GSW,
 tonjejo01,2025,Boston Celtics,BOS,73153
 tonjejo01,2025,Boston Celtics,BOS,
 tonjejo01,2025,Boston Celtics,BOS,
@@ -2355,16 +2361,10 @@ bradlto01,2025,Indiana Pacers,IND,131970
 bradlto01,2025,Indiana Pacers,IND,131970
 bradlto01,2025,Atlanta Hawks,ATL,92379
 newelas01,2025,Atlanta Hawks,ATL,3237480
-pickeja02,2023,Denver Nuggets,DEN,1708143
-pickeja02,2024,Denver Nuggets,DEN,1891857
-pickeja02,2025,Denver Nuggets,DEN,2221677
 ryanco01,2025,Milwaukee Bucks,MIL,
 whitmca01,2023,Houston Rockets,HOU,3218160
 whitmca01,2024,Houston Rockets,HOU,3379080
 whitmca01,2025,Washington Wizards,WAS,3539760
-leonsma01,2024,Oklahoma City Thunder,OKC,126356
-leonsma01,2025,Golden State Warriors,GSW,
-moralal01,2025,Orlando Magic,ORL,
 richani01,2020,Charlotte Hornets,CHO,1000000
 richani01,2021,Charlotte Hornets,CHO,1517981
 richani01,2022,Charlotte Hornets,CHO,1782621
@@ -2421,6 +2421,11 @@ ruperra01,2024,Portland Trail Blazers,POR,1891857
 ruperra01,2025,Portland Trail Blazers,POR,2221677
 ruperra01,2025,Memphis Grizzlies,MEM,131970
 ruperra01,2025,Memphis Grizzlies,MEM,
+weslebl01,2022,San Antonio Spurs,SAS,2385480
+weslebl01,2023,San Antonio Spurs,SAS,2504640
+weslebl01,2024,San Antonio Spurs,SAS,2624280
+weslebl01,2025,Washington Wizards,WAS,3347458
+weslebl01,2025,Portland Trail Blazers,POR,2296274
 hardyja02,2022,Dallas Mavericks,DAL,1017781
 hardyja02,2023,Dallas Mavericks,DAL,1719864
 hardyja02,2024,Dallas Mavericks,DAL,2019699
@@ -2433,11 +2438,6 @@ tateja01,2023,Houston Rockets,HOU,6500000
 tateja01,2024,Houston Rockets,HOU,7565217
 tateja01,2025,Houston Rockets,HOU,2296274
 broomjo01,2025,Philadelphia 76ers,PHI,1272870
-weslebl01,2022,San Antonio Spurs,SAS,2385480
-weslebl01,2023,San Antonio Spurs,SAS,2504640
-weslebl01,2024,San Antonio Spurs,SAS,2624280
-weslebl01,2025,Washington Wizards,WAS,3347458
-weslebl01,2025,Portland Trail Blazers,POR,2296274
 gillan01,2020,Washington Wizards,WAS,898310
 gillan01,2021,Washington Wizards,WAS,1517981
 gillan01,2022,Washington Wizards,WAS,1836090
@@ -2446,6 +2446,9 @@ gillan01,2024,Washington Wizards,WAS,2237691
 gillan01,2025,Washington Wizards,WAS,2296274
 jamesbr02,2024,Los Angeles Lakers,LAL,1157153
 jamesbr02,2025,Los Angeles Lakers,LAL,1955377
+jonesda06,2024,Philadelphia 76ers,PHI,
+jonesda06,2024,Utah Jazz,UTA,
+jonesda06,2025,San Antonio Spurs,SAS,
 loveca01,2025,Portland Trail Blazers,POR,
 enarutr01,2025,Cleveland Cavaliers,CLE,
 finnedo01,2016,Dallas Mavericks,DAL,543471
@@ -2461,9 +2464,6 @@ finnedo01,2025,Houston Rockets,HOU,12700000
 johnsaj01,2024,Washington Wizards,WAS,2795294
 johnsaj01,2025,Dallas Mavericks,DAL,3090480
 loverla01,2025,Memphis Grizzlies,MEM,87784
-jonesda06,2024,Philadelphia 76ers,PHI,
-jonesda06,2024,Utah Jazz,UTA,
-jonesda06,2025,San Antonio Spurs,SAS,
 jonesis01,2024,Sacramento Kings,SAC,152957
 jonesis01,2024,Sacramento Kings,SAC,
 jonesis01,2025,Detroit Pistons,DET,1955377
@@ -2485,6 +2485,8 @@ spencpa01,2024,Golden State Warriors,GSW,438810
 spencpa01,2024,Golden State Warriors,GSW,
 spencpa01,2025,Golden State Warriors,GSW,857804
 spencpa01,2025,Golden State Warriors,GSW,
+furphjo01,2024,Indiana Pacers,IND,1850842
+furphjo01,2025,Indiana Pacers,IND,1955377
 holmeda01,2024,Denver Nuggets,DEN,3065640
 holmeda01,2025,Denver Nuggets,DEN,3218760
 knuepko01,2025,Charlotte Hornets,CHO,10015680
@@ -2495,6 +2497,7 @@ wilsoja03,2023,Brooklyn Nets,BRK,850000
 wilsoja03,2023,Brooklyn Nets,BRK,
 wilsoja03,2024,Brooklyn Nets,BRK,1891857
 wilsoja03,2025,Brooklyn Nets,BRK,2221677
+joneska03,2025,Indiana Pacers,IND,1272870
 manonch01,2025,Los Angeles Lakers,LAL,
 peterdr01,2023,Boston Celtics,BOS,
 peterdr01,2024,Boston Celtics,BOS,
@@ -2531,8 +2534,6 @@ bufkiko01,2025,Los Angeles Lakers,LAL,131970
 bufkiko01,2025,Memphis Grizzlies,MEM,131970
 cartede02,2024,Sacramento Kings,SAC,4689000
 cartede02,2025,Sacramento Kings,SAC,4923720
-furphjo01,2024,Indiana Pacers,IND,1850842
-furphjo01,2025,Indiana Pacers,IND,1955377
 hallpj01,2024,Denver Nuggets,DEN,
 hallpj01,2025,Charlotte Hornets,CHO,
 ingraha01,2024,San Antonio Spurs,SAS,
@@ -2826,7 +2827,6 @@ payneca01,2023,San Antonio Spurs,SAS,6500000
 payneca01,2023,Philadelphia 76ers,PHI,2019706
 payneca01,2024,New York Knicks,NYK,2087519
 payneca01,2025,Philadelphia 76ers,PHI,712637
-joneska03,2025,Indiana Pacers,IND,1272870
 balllo01,2017,Los Angeles Lakers,LAL,6286560
 balllo01,2018,Los Angeles Lakers,LAL,7461960
 balllo01,2019,New Orleans Pelicans,NOP,8719320
