@@ -87,6 +87,17 @@ def parse_table(table) -> pd.DataFrame:
     return df
 
 
+def cash_due(soup) -> dict:
+    """The Cash Flows table's "Cash Due" by year for the current contract: {'2026': 1049656.0, ...}."""
+    t = soup.select_one("table.cash-flow-table")
+    rows = [[c.get_text(strip=True) for c in tr.find_all(["th", "td"])] for tr in t.find_all("tr")] if t else []
+    due = next((r for r in rows if r and r[0] == "Cash Due"), None)
+    if not due:
+        return {}
+    years = [y for y in rows[0] if re.fullmatch(r"\d{4}", y)]
+    return dict(zip(years, map(to_number, due[1:])))
+
+
 def table_under_heading(soup, heading: str):
     h = soup.find(lambda t: t.name in ("h3", "h4", "h5") and t.get_text(strip=True) == heading)
     return h.find_next("table") if h else None
@@ -151,6 +162,8 @@ def parse_profile(html: str) -> dict:
         tables[name] = parse_table(t) if t is not None else pd.DataFrame()
     cc = soup.select_one("table.current-contract")
     tables["current_contract"] = parse_table(cc) if cc is not None else pd.DataFrame()
+    if len(tables["current_contract"]):
+        tables["current_contract"]["cash_due"] = tables["current_contract"]["year"].map(cash_due(soup))
     return {"info": info, "tables": tables}
 
 
@@ -199,6 +212,11 @@ def main(refresh: bool = False) -> None:
     contracts = pd.concat(collected["contracts"], ignore_index=True)
     contracts["year_signed"] = contracts["year_signed"].astype("Int64")
     contracts["yrs"] = contracts["yrs"].astype("Int64")
+    # No signing year = not a real contract. OTC has had a junk row of injected text on a player page.
+    junk = contracts["year_signed"].fillna(0) == 0
+    if junk.any():
+        print(f"Dropped {junk.sum()} contract row(s) with no signing year: {contracts.loc[junk, 'player'].tolist()}")
+    contracts = contracts[~junk].copy()
     contracts["is_rookie_contract"] = contracts["contract_type"].isin(ROOKIE_TYPES)
     contracts.to_csv(DATA / "otc_profile_contracts.csv", index=False)
 

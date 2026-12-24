@@ -16,6 +16,9 @@ Rules
   signed on or before Y.
 - Season cash comes from OTC's season history. Money paid out as dead money is in the
   dead money table, so the dashboard adds the two together.
+- OTC drops a season from the season history when a QB is released during it, and lists that
+  year's pay as dead money only. If he played for that team that year, the charge becomes his
+  season row (cash and cap from the charge), so his pay and his stats stay together.
 - Projected seasons (after the current one) and void years are dropped.
 - Cap-adjusted dollars use OTC's own inflation factor (current-season cap / that year's
   cap), read off OTC's "inflated" contract values.
@@ -166,6 +169,32 @@ def cap_history(factor: pd.Series, season: pd.DataFrame, current: int) -> pd.Dat
     return pd.DataFrame(out, dtype=object)
 
 
+def released_seasons(sh, dead, starts, stats, xwalk, factor, current):
+    """Season rows for QBs released mid-season, whose pay OTC lists only as dead money.
+
+    Returns the rows to add and the dead money rows they replace. A QB who already has a season
+    row that year (with his next team) keeps it; his earlier team's charge is credited below.
+    """
+    fr = lambda t: OTC_FRANCHISE.get(t, t)
+    started = starts.groupby(["player_id", "season", "franchise"]).size()
+    st = stats[stats.games > 0].drop_duplicates(["player_id", "season"])
+    played = {k: 0 for k in zip(st.player_id, st.season, st.team.map(ABBR))}
+    played.update(started.to_dict())
+    gsis = xwalk.dropna().drop_duplicates("player_url").set_index("player_url").gsis_id
+    have = set(zip(sh.player_url, sh.year))
+    d = dead[(dead.year <= current)].copy()
+    d["key"] = [(gsis.get(u), y, fr(t)) for u, y, t in zip(d.player_url, d.year, d.team)]
+    d = d[[k in played and (u, y) not in have for k, u, y in zip(d.key, d.player_url, d.year)]]
+    d["n"] = d.key.map(played)
+    g = d.groupby(["player_url", "player", "year", "team", "key", "n"], as_index=False)[["cap_charge", "cash_paid"]].sum()
+    g = g[g.cash_paid > 0].sort_values("n", ascending=False).drop_duplicates(["player_url", "year"])
+    used = d.index[d.key.isin(set(g.key))]
+    cap_now = LEAGUE_CAP[1] * factor[LEAGUE_CAP[0]]
+    g["cap_pct"] = (g.cap_charge * g.year.map(factor) / cap_now * 100).round(1)
+    g = g.rename(columns={"cap_charge": "cap_number"}).drop(columns=["key", "n"])
+    return g.assign(is_projected=False, is_void_year=False), used
+
+
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     season = pd.read_csv(DATA / "otc_profile_season_history_clean.csv")
@@ -218,6 +247,11 @@ def main() -> None:
 
     # ---- seasons --------------------------------------------------------------------
     sh = season[~season.is_projected & ~season.is_void_year].copy()
+    extra_rows, used = released_seasons(sh, dead, starts, stats, xwalk, factor, current)
+    sh = pd.concat([sh, extra_rows], ignore_index=True)
+    dead = dead.drop(index=used)
+    print("released mid-season, pay moved from dead money to the season:",
+          ", ".join(f"{r.player} {r.year}" for r in extra_rows.sort_values("year").itertuples()))
     assert not sh.duplicated(["player_url", "year"]).any()
     gov = [governing(u, t, y) for u, t, y in zip(sh.player_url, sh.team, sh.year)]
     sh["contract_type"] = [g.contract_type if g is not None else None for g in gov]

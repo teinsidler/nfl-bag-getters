@@ -30,6 +30,10 @@ Fixes:
   5. is_rookie_contract recomputed as contract_type in {Drafted, UDFA}.
   6. 'Void' salary cells -> NaN with is_void_year flag; season-history placeholder
      salaries in void years -> NaN; is_projected = year > current season.
+  7. OTC publishes no season history for a rookie until his first season ends. His current
+     season is added from his current contract (row_source "current_contract"), only when the
+     year's cash due equals career earnings so far + base salary and the cap number adds up from
+     his salary and bonuses (it doesn't on a reduced injured-reserve salary).
 """
 import re
 import sys
@@ -168,6 +172,22 @@ def clean_current(cc, cur):
     return cc
 
 
+def rookie_seasons(p, c, cc_clean, sh, cur):
+    """This season's row for rookies on their first contract that OTC has no season history for yet."""
+    first = c[c.is_rookie_contract & (c.year_signed == cur)].drop_duplicates("player_url").set_index("player_url").team
+    r = cc_clean[(cc_clean.year == cur) & cc_clean.player_url.isin(first.index) & ~cc_clean.player_url.isin(sh.player_url)].copy()
+    earned = r.player_url.map(p.drop_duplicates("player_url").set_index("player_url").career_earnings)
+    r = r[(r.cash_due - (earned + r.base_salary)).abs() <= 1]
+    # a cap number below salary + bonuses means a reduced (split) salary, which cash due ignores
+    parts = ["base_salary", "prorated_bonus_signing", "prorated_bonus_option", "roster_bonus", "workout_bonus", "other_bonus"]
+    r = r[(r.cap_number - r[[x for x in parts if x in r]].sum(axis=1)).abs() <= 1]
+    r["team"] = r.player_url.map(first)
+    r["cash_paid"] = r.cash_due
+    r["prorated_bonus"] = r[["prorated_bonus_signing", "prorated_bonus_option"]].sum(axis=1)
+    r["row_source"] = "current_contract"
+    return r[[col for col in r.columns if col in sh.columns or col == "row_source"]]
+
+
 def clean_season(sh, cc_clean, cur):
     sh = sh.copy()
     voids = cc_clean.loc[cc_clean.is_void_year, ["player_url", "year", "void_columns"]]
@@ -215,7 +235,8 @@ def main():
     p["has_rookie_contract_row"] = p.player_url.isin(c.loc[c.is_rookie_contract, "player_url"])
 
     cc_clean = clean_current(cc, cur)
-    sh_clean = clean_season(sh, cc_clean, cur)
+    rookies = rookie_seasons(p, c, cc_clean, sh, cur)
+    sh_clean = clean_season(pd.concat([sh.assign(row_source="otc_profile"), rookies], ignore_index=True), cc_clean, cur)
 
     p.to_csv(DATA / "otc_profile_players_clean.csv", index=False)
     c.to_csv(DATA / "otc_profile_contracts_clean.csv", index=False)
@@ -230,6 +251,7 @@ def main():
     for _, r in changed.iterrows():
         print(f"  retyped {r.player} {r.team} {r.year_signed} {r.otc_contract_type} -> {r.contract_type} "
               f"({r.contract_type_source})")
+    print(f"added {len(rookies)} rookie seasons for {cur}: {', '.join(rookies.player)}")
     print("overrides:")
     for oid, msg in log:
         print(f"  {oid}: {msg}")

@@ -127,7 +127,9 @@ leaves the latest seasons complete. Basketball-Reference asks for at least 3 sec
 requests and blocks clients that send more than about 20 a minute, so the fetcher waits 3.5
 seconds or more between requests and stops on HTTP 429 (blocks can last a day; rerun later and
 it picks up from the cache). A first full run downloads about 2,800 pages, around three hours.
-It never requests the game-log, splits, on/off, lineup or shooting pages that Basketball-Reference's
+The cache is not committed, so a new machine needs that full run once; until it finishes, step 2
+stops without touching `data/nba/` (`--allow-partial` overrides that).
+The fetcher never requests the game-log, splits, on/off, lineup or shooting pages that Basketball-Reference's
 robots.txt rules out; game logs come from sportsdataverse instead.
 
 **During the season:**
@@ -151,6 +153,12 @@ season needs no edits. The notes on what drove a big cap move are `CAP_NOTES` in
   season under his last team. The Teams view credits each team with the starts he made there
   and the money it paid him before the move (OTC lists that as dead money). Trades come from
   nflverse's trades list, which lags in-season, backed up by OTC's "Traded" contract status.
+- When a quarterback is released mid-season, Over The Cap drops that season from his history and
+  lists the pay as dead money. If he played for that team that year, the dashboard counts it as
+  his season's pay, beside his stats.
+- Over The Cap has no season history for rookies until their first season ends. Their first
+  season's pay comes from their contract's cash due for the full year, and only where it agrees
+  with their career earnings.
 - A game's "starter" is the QB who took most of the snaps, so rest-game records can differ
   slightly from Pro-Football-Reference.
 - Contract figures are Over The Cap's. Cash paid includes signing bonuses in the year paid;

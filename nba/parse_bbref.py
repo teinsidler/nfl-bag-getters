@@ -14,10 +14,15 @@ Writes:
   current_contracts.csv  each current team's payroll page: salary by future season, options,
                       guaranteed money and the contract notes ("Signed 3-yr/$146M ...")
 
+Stops without writing anything if pages are missing from the cache, since it would replace
+complete CSVs with partial ones; --allow-partial writes what there is.
+
     python nba/parse_bbref.py
+    python nba/parse_bbref.py --allow-partial
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import datetime as dt
 import gzip
@@ -32,6 +37,7 @@ from bs4 import BeautifulSoup, SoupStrainer
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import (CACHE, DATA, FIRST_SEASON, FRANCHISES, MULTI_TEAM, bbref_year, code_for_name,  # noqa: E402
                     current_season, season_from_label)
+from fetch_bbref import Fetcher, player_path, players_in_totals, season_paths, teams_in_totals  # noqa: E402
 
 COMMENT = re.compile(r"<!--|-->")
 NBA_ID = re.compile(r"stats\.nba\.com/player/(\d+)")
@@ -363,9 +369,30 @@ def player_from_cache(pid: str):
     return None if s is None else parse_player(pid, s)
 
 
+def missing_pages(seasons: list[int]) -> list[str]:
+    """Pages the CSVs need that fetch_bbref.py hasn't downloaded (known 404s don't count)."""
+    cache = Fetcher()
+    need = [path for s in seasons for path in season_paths(s)] + ["/contracts/salary-cap-history.html"]
+    pids, teams = set(), []
+    for s in seasons:  # newest first
+        path = season_paths(s)[0]
+        html = (cache.get(path) or "") if cache.cached(path) else ""
+        pids.update(players_in_totals(html))
+        teams = teams or teams_in_totals(html)
+    need += [f"/contracts/{t}.html" for t in teams] + [player_path(pid) for pid in sorted(pids)]
+    return [path for path in need if not cache.cached(path)]
+
+
 def main() -> None:
+    ap = argparse.ArgumentParser(description="Parse cached Basketball-Reference pages into data/nba/*.csv")
+    ap.add_argument("--allow-partial", action="store_true", help="write the CSVs even if pages are missing")
+    args = ap.parse_args()
     cur = current_season()
     seasons = list(range(cur, FIRST_SEASON - 1, -1))
+    gone = missing_pages(seasons)
+    if gone and not args.allow_partial:
+        sys.exit(f"{len(gone):,} pages are not in {CACHE} (first: {', '.join(gone[:3])}). Nothing was written. "
+                 "Run nba/fetch_bbref.py to download them, or pass --allow-partial.")
     # who to parse: everyone in the seasons' totals pages
     pids, missing = [], []
     seen = set()
