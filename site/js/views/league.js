@@ -79,6 +79,12 @@
       const c3 = tr.insertCell(); c3.className = 'num'; c3.textContent = BG.num(r.perf, BG.dec(p.perf));
       if (p.perf === 'wins') c3.textContent = p.part === 'post' ? BG.wl(r.po_wins, r.po_losses) : p.part === 'all' ? BG.wl(r.wins + r.po_wins, r.losses + r.po_losses, r.ties) : BG.wl(r.wins, r.losses, r.ties);
       const c4 = tr.insertCell(); c4.className = 'num'; c4.textContent = BG.unit(r.per_unit, p).split(' / ')[0];
+      if (rate && rate.rate > 0) {
+        const comparison = document.createElement('small');
+        comparison.className = 'bg-mobile-rate';
+        comparison.textContent = (r.per_unit / rate.rate).toFixed(2) + '× avg';
+        c4.append(comparison);
+      }
       const c5 = tr.insertCell(); c5.className = 'bg-barcell bg-hide-sm';
       if (rate) { const tk = document.createElement('i'); tk.className = 'bg-rate-tick'; tk.style.left = Math.min(100, rate.rate / max * 100) + '%'; c5.append(tk); }
       const bar = document.createElement('div'); bar.className = 'bg-bar' + (rate && !BG.isBag(r, rate, p) ? ' good' : '');

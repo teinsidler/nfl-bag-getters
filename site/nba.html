@@ -24,14 +24,13 @@
 <p id="load-error" class="site-error" role="alert" hidden></p>
 <div class="bg">
   <header id="intro">
+    <h1><span class="bg-mark" aria-hidden="true"></span>Bag Getters</h1>
     <nav class="bg-sport" aria-label="Sport">
       <a href="./">NFL quarterbacks</a>
       <a href="nba.html" aria-current="page">NBA players</a>
     </nav>
-    <h1>NBA Bag Getters</h1>
     <p class="bg-fresh" data-draw="fresh" data-source="meta"></p>
     <p class="bg-lede bg-only-players" data-draw="lede">—</p>
-    <p class="bg-sub bg-only-players">Salaries and stats from Basketball-Reference (1999-2000 on), this season's games from sportsdataverse. Pick how to count the money and the production, and the dashboard ranks every player by what teams paid for each unit they delivered. Tap any player to see their money against their play, season by season.</p>
     <p class="bg-sub bg-only-teams" hidden>Salaries from Basketball-Reference. Pick a team and a range of seasons to see where its payroll went: to starters, rotation players, the end of the bench, players who didn't play, or dead money for players it had already waived. Tap a player to open their profile.</p>
   </header>
 
@@ -41,14 +40,6 @@
   </nav>
 
   <section class="bg-card bg-controls" id="controls" aria-label="Filters">
-    <div class="bg-field bg-controls-wide">
-      <span id="mode-label">Contracts counted</span>
-      <div class="bg-seg" role="group" aria-labelledby="mode-label">
-        <button type="button" data-mode="all" aria-pressed="true">All contracts</button>
-        <button type="button" data-mode="veteran" aria-pressed="false">No rookie deals</button>
-        <button type="button" data-mode="rookie" aria-pressed="false">Rookie deals only</button>
-      </div>
-    </div>
     <label class="bg-field"><span>Money</span>
       <select class="dash-select" id="money">
         <option value="cash">Salary paid</option>
@@ -78,54 +69,68 @@
         <select class="dash-select" id="to" aria-label="Last season"></select>
       </div>
     </div>
-    <div class="bg-field bg-controls-wide bg-only-players"><span id="part-label">Games counted</span>
-      <div class="bg-seg" role="group" aria-labelledby="part-label">
-        <button type="button" data-part="reg" aria-pressed="true">Regular season</button>
-        <button type="button" data-part="post" aria-pressed="false">Playoffs</button>
-        <button type="button" data-part="all" aria-pressed="false">Both</button>
-      </div>
-      <small class="bg-hint" data-draw="part-note">—</small>
-    </div>
-    <label class="bg-field bg-only-players"><span>Look up a player</span>
+    <label class="bg-field bg-only-players"><span>Find a player</span>
       <select class="dash-select" id="pick" data-draw="pick" data-source="players"></select>
     </label>
-    <label class="bg-field bg-only-players"><span>Position</span>
-      <select class="dash-select" id="pos">
-        <option value="any">Any position</option>
-        <option value="G">Guards</option>
-        <option value="F">Forwards</option>
-        <option value="C">Centers</option>
-      </select>
-    </label>
-    <label class="bg-field bg-only-players"><span>Seasons as a starter</span>
-      <select class="dash-select" id="minstart">
-        <option value="0">Any</option>
-        <option value="1">1+</option>
-        <option value="3">3+</option>
-        <option value="5">5+</option>
-        <option value="8">8+</option>
-        <option value="10">10+</option>
-      </select>
-    </label>
-    <label class="bg-field bg-only-players"><span>Championships</span>
-      <select class="dash-select" id="title">
-        <option value="any">Any player</option>
-        <option value="finals">Played in the Finals</option>
-        <option value="won">Won a title</option>
-        <option value="won2">Won 2 or more</option>
-        <option value="none">Never played in the Finals</option>
-      </select>
-    </label>
-    <label class="bg-field bg-only-players"><span>Minimum minutes</span>
-      <select class="dash-select" id="minmp">
-        <option value="0">Any</option>
-        <option value="500">500+</option>
-        <option value="2000">2,000+</option>
-        <option value="5000">5,000+</option>
-        <option value="10000">10,000+</option>
-        <option value="20000">20,000+</option>
-      </select>
-    </label>
+    <div class="bg-field bg-contract-filter">
+      <span id="mode-label">Contracts</span>
+      <div class="bg-seg" role="group" aria-labelledby="mode-label">
+        <button type="button" data-mode="all" aria-pressed="true">All contracts</button>
+        <button type="button" data-mode="veteran" aria-pressed="false">Veterans</button>
+        <button type="button" data-mode="rookie" aria-pressed="false">Rookies</button>
+      </div>
+    </div>
+    <div class="bg-filter-actions">
+      <button type="button" id="more-filters" class="bg-only-players" aria-controls="advanced" aria-expanded="false">More filters</button>
+      <button type="button" id="reset-filters">Reset</button>
+    </div>
+    <div class="bg-advanced-wrap bg-only-players"><div id="advanced" hidden>
+      <div class="bg-field bg-controls-wide bg-only-players"><span id="part-label">Games counted</span>
+        <div class="bg-seg" role="group" aria-labelledby="part-label">
+          <button type="button" data-part="reg" aria-pressed="true">Regular season</button>
+          <button type="button" data-part="post" aria-pressed="false">Playoffs</button>
+          <button type="button" data-part="all" aria-pressed="false">Both</button>
+        </div>
+        <small class="bg-hint" data-draw="part-note">—</small>
+      </div>
+      <label class="bg-field bg-only-players"><span>Position</span>
+        <select class="dash-select" id="pos">
+          <option value="any">Any position</option>
+          <option value="G">Guards</option>
+          <option value="F">Forwards</option>
+          <option value="C">Centers</option>
+        </select>
+      </label>
+      <label class="bg-field bg-only-players"><span>Seasons as a starter</span>
+        <select class="dash-select" id="minstart">
+          <option value="0">Any</option>
+          <option value="1">1+</option>
+          <option value="3">3+</option>
+          <option value="5">5+</option>
+          <option value="8">8+</option>
+          <option value="10">10+</option>
+        </select>
+      </label>
+      <label class="bg-field bg-only-players"><span>Championships</span>
+        <select class="dash-select" id="title">
+          <option value="any">Any player</option>
+          <option value="finals">Played in the Finals</option>
+          <option value="won">Won a title</option>
+          <option value="won2">Won 2 or more</option>
+          <option value="none">Never played in the Finals</option>
+        </select>
+      </label>
+      <label class="bg-field bg-only-players"><span>Minimum minutes</span>
+        <select class="dash-select" id="minmp">
+          <option value="0">Any</option>
+          <option value="500">500+</option>
+          <option value="2000">2,000+</option>
+          <option value="5000">5,000+</option>
+          <option value="10000">10,000+</option>
+          <option value="20000">20,000+</option>
+        </select>
+      </label>
+    </div></div>
   </section>
 
   <section class="bg-card bg-qb bg-section" id="player" hidden aria-live="polite">
@@ -243,7 +248,7 @@
   <section class="bg-section bg-only-players" id="leaderboard">
     <div>
       <h2 data-draw="board-title">—</h2>
-      <p class="bg-sub">Money divided by production over the seasons you picked. The bar compares each player with the league rate across everyone ranked. Tap a name for the full breakdown.</p>
+      <p class="bg-sub">Select a player for details. Compare cost per unit with the league rate.</p>
     </div>
     <div class="bg-seg" role="group" aria-label="Sort" style="max-width: 420px">
       <button type="button" data-sort="most" aria-pressed="true">Biggest bag getters</button>

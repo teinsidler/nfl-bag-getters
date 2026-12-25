@@ -111,7 +111,27 @@
     for (const id of stale) delete cache[id];
   }
 
+  // Reset only filters, keeping the current view, selected profile/team and sort.
+  const more = document.getElementById('more-filters');
+  const advanced = document.getElementById('advanced');
+  const reset = document.getElementById('reset-filters');
+  const extraKeys = ['part', ...Array.from(advanced.querySelectorAll('select'), el => el.id)];
+  const filterKeys = ['mode', 'money', 'perf', 'from', 'to', ...extraKeys];
+  more.addEventListener('click', () => {
+    advanced.hidden = !advanced.hidden;
+    more.setAttribute('aria-expanded', String(!advanced.hidden));
+  });
+  reset.addEventListener('click', () => {
+    if (base) dash.setParams(Object.fromEntries(filterKeys.map(k => [k, base[k]])));
+  });
+
   function run() {
+    if (base) {
+      const changed = k => String(params[k]) !== String(base[k]);
+      const count = extraKeys.filter(changed).length;
+      more.textContent = count ? 'More filters (' + count + ')' : 'More filters';
+      reset.disabled = !filterKeys.some(changed);
+    }
     for (const f of onDataFns) { try { f(); } catch (e) { errors.push('onData: ' + e.stack); } }
     for (const [name, f] of draws) {
       document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => {
