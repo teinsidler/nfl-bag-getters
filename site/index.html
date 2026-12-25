@@ -68,9 +68,14 @@
         <select class="dash-select" id="to" aria-label="Last season"></select>
       </div>
     </div>
-    <label class="bg-field bg-only-qbs"><span>Find a quarterback</span>
-      <select class="dash-select" id="pick" data-draw="pick" data-source="players"></select>
-    </label>
+    <div class="bg-field bg-search bg-only-qbs">
+      <label for="pick">Find a quarterback</label>
+      <input id="pick" type="search" role="combobox" autocomplete="off" spellcheck="false"
+             aria-autocomplete="list" aria-controls="pick-options" aria-expanded="false"
+             data-draw="pick" placeholder="Search by name" disabled>
+      <div id="pick-options" role="listbox" aria-label="Matching players" hidden></div>
+      <div id="pick-status" role="status"></div>
+    </div>
     <div class="bg-field bg-contract-filter">
       <span id="mode-label">Contracts</span>
       <div class="bg-seg" role="group" aria-labelledby="mode-label">
@@ -123,6 +128,7 @@
     </div></div>
   </section>
 
+  <div class="bg-detail-status" role="status"><div id="contracts-status"></div><div id="game_log-status"></div></div>
   <section class="bg-card bg-qb bg-section" id="qb" hidden aria-live="polite">
     <div class="bg-qb-head">
       <div>

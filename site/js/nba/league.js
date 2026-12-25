@@ -242,13 +242,7 @@
   });
 
   // ---- player picker ----
-  dash.draw('pick', (sel) => {
-    const pl = dash.data('players');
-    const rows = pl.status === 'ok' && Array.isArray(pl.data) ? pl.data.filter((r) => r.has_pay).sort((a, b) => a.player.localeCompare(b.player)) : [];
-    sel.replaceChildren(new Option(rows.length ? 'Choose a player' : 'Loading…', ''), ...rows.map((r) => new Option(r.player + ' (' + BG.span2(r.first, r.last) + ')', r.pid)));
-    sel.value = P().player || '';
-    sel.onchange = () => { if (sel.value) BG.open(sel.value); else dash.setParams({ player: '' }); };
-  });
+  dash.draw('pick', BG.playerSearch('player', r => r.has_pay, r => r.player + ' (' + BG.span2(r.first, r.last) + ')'));
 
   // ---- playoffs ----
   dash.draw('po-th-money', (el) => { el.textContent = MONEY[P().money].short; });

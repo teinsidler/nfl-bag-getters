@@ -171,7 +171,7 @@ def test_nba_player_page(nba_page):
     page.locator("#player").wait_for(state="visible")
     assert page.locator('[data-draw="pl-name"]').inner_text().strip() not in ("", "—")
     assert page.locator('[data-draw="pl-seasons"] tr').count() >= 1
-    assert page.locator('[data-draw="pl-contracts"] tr').count() >= 1
+    page.locator('[data-draw="pl-contracts"] tr').first.wait_for()
     assert_clean(page)
 
 
@@ -183,3 +183,54 @@ def test_nba_teams_view(nba_page):
     assert page.locator('[data-draw="team-table"] tr').count() >= 1
     assert page.locator('[data-draw="team-bars"] g.row').count() == 30
     assert_clean(page)
+
+
+@pytest.mark.parametrize("path, name, profile", [
+    ("", "Aaron Rodgers", "#qb"), ("nba.html", "Victor Wembanyama", "#player")
+])
+def test_search_and_deferred_details(base_url, browser, path, name, profile):
+    page = browser.new_page()
+    requests = []
+    page.on("request", lambda req: requests.append(req.url.split("/")[-1]))
+    page.goto(base_url + path)
+    page.locator('[data-draw="board"] tr').first.wait_for()
+    assert "contracts.json" not in requests and "game_log.json" not in requests
+    search = page.locator("#pick")
+    search.fill("xyzxyzxyz")
+    assert "No matching" in page.locator("#pick-status").inner_text()
+    search.press("Escape")
+    search.fill(name.lower())
+    assert page.get_by_role("option", name=name).first.is_visible()
+    with page.expect_response("**/game_log.json"):
+        with page.expect_response("**/contracts.json"):
+            search.press("ArrowDown")
+            search.press("Enter")
+    page.locator(profile).wait_for()
+    assert name in search.input_value()
+    search.fill("unfinished")
+    search.press("Escape")
+    assert name in search.input_value()
+    page.go_back()
+    page.locator(profile).wait_for(state="hidden")
+    assert search.input_value() == ""
+    search.fill(name)
+    page.locator("#pick-options [role=option]").first.click()
+    page.locator(profile).wait_for()
+    assert requests.count("contracts.json") == requests.count("game_log.json") == 1
+    assert page.evaluate("window.__errors") == []
+    page.close()
+
+
+def test_contract_failure_is_local_and_retryable(base_url, browser):
+    page = browser.new_page()
+    page.route("**/contracts.json", lambda route: route.fulfill(status=503), times=1)
+    page.goto(base_url + "?qb=aaron-rodgers-1085")
+    retry = page.get_by_role("button", name="Retry contracts")
+    retry.wait_for()
+    assert page.locator('[data-draw="board"] tr').count() >= 10
+    assert page.locator("#qb").is_visible()
+    retry.click()
+    page.locator('[data-draw="qb-contracts"] tr').first.wait_for()
+    assert not retry.is_visible()
+    assert page.evaluate("window.__errors") == []
+    page.close()

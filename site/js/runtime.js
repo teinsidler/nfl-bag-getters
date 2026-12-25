@@ -30,7 +30,7 @@
       if (!changed.length) return;
       if (!fromUrl) writeUrl(changed.some((k) => PUSH.includes(k)));
       invalidate(changed);
-      if (data.seasons) run(); // synchronous, as the views expect (they scroll and focus right after)
+      if (base) run(); // only after all ranking dependencies are ready
     },
     // o.params (optional) lists the params a calc reads; it is then kept when only other params change
     calc(id, o) { calcs[id] = o; },
@@ -126,6 +126,10 @@
   });
 
   function run() {
+    if (params[ID]) {
+      requestDetail('contracts');
+      requestDetail('game_log');
+    }
     if (base) {
       const changed = k => String(params[k]) !== String(base[k]);
       const count = extraKeys.filter(changed).length;
@@ -133,7 +137,12 @@
       reset.disabled = !filterKeys.some(changed);
     }
     for (const f of onDataFns) { try { f(); } catch (e) { errors.push('onData: ' + e.stack); } }
+    paint();
+  }
+
+  function paint(only) {
     for (const [name, f] of draws) {
+      if (only && !only.includes(name)) continue;
       document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => {
         if (el.closest('[hidden]')) return; // drawn when its view is shown
         try {
@@ -149,7 +158,7 @@
 
   let queued = false;
   function schedule() {
-    if (queued || !data.seasons) return;
+    if (queued || !base) return;
     queued = true;
     requestAnimationFrame(() => { queued = false; run(); });
   }
@@ -157,14 +166,42 @@
   let lastWidth = window.innerWidth;
   window.addEventListener('resize', () => { if (window.innerWidth !== lastWidth) { lastWidth = window.innerWidth; schedule(); } });
 
+  async function fetchRows(name) {
+    if (window.DASH_INLINE) return window.DASH_INLINE[name];
+    const r = await fetch(DATA_DIR + name + '.json');
+    if (!r.ok) throw new Error(name + '.json: HTTP ' + r.status);
+    return unpack(await r.json());
+  }
+
+  // These tables have no downstream calculations. Repaint their consumers only,
+  // so a late response never replaces a focused row or resets a search.
+  const details = {
+    contracts: ['qb-contracts', 'pl-contracts', 'ctable', 'cap-moves'],
+    game_log: ['qb-games', 'pl-games', 'qb-games-title', 'pl-games-title']
+  };
+  const requested = new Set();
+  async function requestDetail(name) {
+    if (data[name] || requested.has(name)) return;
+    requested.add(name);
+    const notice = document.getElementById(name + '-status');
+    notice.textContent = name === 'contracts' ? 'Loading contracts…' : 'Loading game logs…';
+    try {
+      data[name] = await fetchRows(name);
+      notice.replaceChildren();
+      paint(details[name]);
+    } catch (e) {
+      const retry = document.createElement('button');
+      retry.type = 'button';
+      retry.textContent = name === 'contracts' ? 'Retry contracts' : 'Retry game logs';
+      retry.onclick = () => { requested.delete(name); requestDetail(name); };
+      notice.replaceChildren('Could not load optional data. ', retry);
+    }
+  }
+
   async function load() {
     try {
-      await Promise.all(DATASETS.map(async (n) => {
-        if (window.DASH_INLINE) { data[n] = window.DASH_INLINE[n]; return; } // offline single-file copy
-        const r = await fetch(DATA_DIR + n + '.json');
-        if (!r.ok) throw new Error(n + '.json: HTTP ' + r.status);
-        data[n] = unpack(await r.json());
-      }));
+      const initial = DATASETS.filter(n => window.DASH_INLINE || !(n in details));
+      await Promise.all(initial.map(async n => { data[n] = await fetchRows(n); }));
     } catch (e) {
       errors.push('load: ' + e.message);
       document.documentElement.classList.remove('is-loading');
@@ -181,6 +218,15 @@
     for (const k in cache) delete cache[k]; // drop anything computed before the data arrived
     document.documentElement.classList.remove('is-loading');
     run();
+    if (!window.DASH_INLINE && 'IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) {
+          observer.disconnect();
+          requestDetail('contracts');
+        }
+      }, { rootMargin: '600px' });
+      for (const section of document.querySelectorAll('#cap, #contracts')) observer.observe(section);
+    } else if (!window.DASH_INLINE) requestDetail('contracts');
     const profile = params[ID] && document.getElementById(ID);
     if (profile && window.scrollY === 0) profile.scrollIntoView({ block: 'start' }); // a link to a player opens at the profile
   }

@@ -3,6 +3,89 @@
 (function () {
   window.BG = window.BG || {};
 
+  // Build a searchable name index once. Only mount a short list of matches.
+  BG.playerSearch = (key, eligible, label) => {
+    const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f.'’\-\s]/g, '').toLowerCase();
+    let entries, selected, close;
+    return input => {
+      const id = dash.params()[key];
+      if (entries) {
+        if (selected !== id) { selected = id; close(); }
+        return;
+      }
+      const players = dash.data('players').data;
+      if (!players) return;
+      entries = players.filter(eligible).map(r => ({
+        id: r.player_url || r.pid, label: label(r), name: normalize(r.player)
+      })).sort((a, b) => a.label.localeCompare(b.label));
+      const labels = new Map(players.map(r => [r.player_url || r.pid, label(r)]));
+      const list = document.getElementById('pick-options');
+      const status = document.getElementById('pick-status');
+      let matches = [], active = -1;
+      close = () => {
+        input.value = labels.get(selected) || '';
+        input.setAttribute('aria-expanded', 'false');
+        input.removeAttribute('aria-activedescendant');
+        list.hidden = true;
+        status.textContent = '';
+        active = -1;
+      };
+      function choose(entry) {
+        selected = entry.id;
+        close();
+        input.blur();
+        BG.open(selected);
+      }
+      function highlight(index) {
+        if (active >= 0) list.children[active].setAttribute('aria-selected', 'false');
+        active = index;
+        const option = list.children[index];
+        option.setAttribute('aria-selected', 'true');
+        input.setAttribute('aria-activedescendant', option.id);
+        option.scrollIntoView({ block: 'nearest' });
+      }
+      function suggest() {
+        const q = normalize(input.value);
+        matches = entries.filter(r => r.name.includes(q)).slice(0, 12);
+        active = -1;
+        input.removeAttribute('aria-activedescendant');
+        list.replaceChildren(...matches.map((entry, i) => {
+          const option = document.createElement('div');
+          option.id = 'pick-option-' + i;
+          option.setAttribute('role', 'option');
+          option.setAttribute('aria-selected', 'false');
+          option.textContent = entry.label;
+          option.onmousedown = e => e.preventDefault();
+          option.onclick = () => choose(entry);
+          return option;
+        }));
+        list.hidden = !matches.length;
+        input.setAttribute('aria-expanded', String(!list.hidden));
+        status.textContent = matches.length ? '' : 'No matching players';
+      }
+      selected = id;
+      close();
+      input.disabled = false;
+      input.onfocus = () => input.select();
+      input.oninput = suggest;
+      input.onblur = close;
+      input.onkeydown = e => {
+        if (e.isComposing) return;
+        if (e.key === 'Escape') { e.preventDefault(); close(); input.select(); }
+        if (e.key === 'Enter' && !list.hidden) {
+          e.preventDefault();
+          choose(matches[Math.max(active, 0)]);
+        }
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+          e.preventDefault();
+          if (list.hidden) suggest();
+          if (matches.length) highlight(e.key === 'ArrowDown' ? (active + 1) % matches.length :
+            (active <= 0 ? matches.length - 1 : active - 1));
+        }
+      };
+    };
+  };
+
   BG.money = (v) => {
     if (v == null || !isFinite(v)) return '—';
     const a = Math.abs(v), s = v < 0 ? '-' : '';
