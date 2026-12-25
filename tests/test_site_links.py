@@ -66,6 +66,27 @@ def test_back_and_forward(visit, sport):
 
 
 @BOTH
+def test_reset_filters_preserves_profile_and_referrer(visit, sport):
+    path, key, pid, _, _, box = sport
+    page = visit(f"{path}?{key}={pid}&minstart=3&money=cash_adj&ref=mail")
+    more = page.locator("#more-filters")
+    assert more.inner_text() == "More filters (1)"
+    assert page.locator("#advanced").is_hidden()
+    more.click()
+    assert more.get_attribute("aria-expanded") == "true"
+    assert page.locator("#minstart").input_value() == "3"
+    page.locator("#reset-filters").click()
+    assert page.locator("#minstart").input_value() == "0"
+    assert page.locator("#money").input_value() == "cash"
+    assert page.locator(box).is_visible()
+    assert set(query(page)[1:].split("&")) == {f"{key}={pid}", "ref=mail"}
+    assert page.locator("#reset-filters").is_disabled()
+    more.click()
+    assert page.locator("#advanced").is_hidden()
+    assert_clean(page)
+
+
+@BOTH
 def test_filters_do_not_add_history(visit, sport):
     path, key, pid, _, _, box = sport
     page = visit(path)

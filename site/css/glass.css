@@ -370,3 +370,107 @@
 details.bg-more > summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-bottom: var(--cds-gap-sm); }
 .bg-mini .bg-capmark { fill: var(--color-fg-muted); opacity: .1; }
 .bg-mini .bg-capmark-lbl { fill: var(--color-fg-muted); font-size: 9px; }
+
+/* Shared standings layout. Keep charts and player details on the same theme. */
+#dash-root .bg {
+  --ink: light-dark(#126143, #9be6bb);
+  --glass-gloss: none;
+  --glass-shadow: none;
+  --glass-inset: none;
+  --glass-filter: none;
+  --seg-inset: none;
+  --seg-thumb-shadow: none;
+  --glass-radius: 12px;
+  color-scheme: light dark;
+  gap: 16px;
+  padding: 8px 0;
+  background-image: none;
+}
+:root[data-theme="light"] #dash-root .bg { color-scheme: light; }
+:root[data-theme="dark"] #dash-root .bg { color-scheme: dark; }
+.bg .bg-card::after, .bg .bg-seg::after { display: none; }
+#intro { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px 24px; }
+#intro h1 { display: flex; align-items: center; gap: 10px; font-size: 30px; letter-spacing: -.04em; }
+.bg-mark {
+  width: 25px; height: 25px; background: var(--ink); transform: skewX(-12deg);
+  clip-path: polygon(0 65%, 26% 65%, 26% 100%, 37% 100%, 37% 33%, 63% 33%, 63% 100%, 74% 100%, 74% 0, 100% 0, 100% 100%, 0 100%);
+}
+#intro .bg-sport { justify-self: start; margin: 0; }
+#intro .bg-fresh { margin: 0; text-align: right; }
+#intro .bg-lede, #intro .bg-sub {
+  grid-column: 1 / -1; max-width: none; margin: 0; padding-top: 12px;
+  border-top: 1px solid var(--glass-border);
+}
+.bg .bg-seg, .bg .bg-sport, .bg .dash-select { border-radius: 9px; box-shadow: none; }
+.bg .bg-seg::before, .bg .bg-seg button, .bg .bg-sport a { border-radius: 6px; }
+.bg .bg-seg::before, #intro .bg-sport a[aria-current] { background: var(--ink); box-shadow: none; }
+.bg .bg-seg button[aria-pressed="true"], #intro .bg-sport a[aria-current] {
+  color: var(--color-bg); font-weight: 600;
+}
+.bg .bg-viewseg { max-width: 310px; }
+#controls { grid-template-columns: 1fr 1fr 1.35fr 1fr; align-items: end; gap: 12px; padding: 14px; }
+#controls .bg-field-span2 { grid-column: auto; }
+#controls .bg-years select { min-width: 0; }
+.bg-contract-filter { grid-column: span 2; }
+.bg-contract-filter > span { position: absolute; clip-path: inset(50%); }
+.bg-filter-actions { grid-column: span 2; display: flex; gap: 12px; justify-content: flex-end; }
+.bg-filter-actions button {
+  border: 1px solid var(--glass-border); border-radius: 8px; padding: 8px 14px;
+  color: var(--color-fg); background: var(--glass-fill-soft); font: inherit; cursor: pointer;
+}
+#more-filters::after { content: ' +'; color: var(--ink); }
+#more-filters[aria-expanded="true"]::after { content: ' −'; }
+.bg-filter-actions button:disabled { opacity: .5; cursor: default; }
+.bg-filter-actions button:enabled:hover { background: var(--glass-hover); }
+.bg-advanced-wrap { grid-column: 1 / -1; }
+.bg-advanced-wrap:has(#advanced[hidden]) { display: none; }
+#advanced { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 12px; border-top: 1px solid var(--glass-border); padding-top: 12px; }
+#advanced .bg-seg { max-width: 460px; }
+#summary { gap: 10px; }
+#summary .bg-tile { padding: 14px; }
+#summary .bg-tile:first-child .bg-tile-label { color: var(--color-bad); }
+#summary .bg-tile:nth-child(2) .bg-tile-label { color: var(--ink); }
+#leaderboard { gap: 10px; }
+#leaderboard .bg-tablewrap { padding: 4px 10px; }
+#leaderboard .bg-bar.good { background: var(--ink); opacity: .7; }
+.bg-mobile-rate { display: none; }
+@media (max-width: 940px) {
+  #intro { grid-template-columns: auto 1fr; gap: 8px; }
+  #intro .bg-sport { justify-self: end; }
+  #intro .bg-fresh { grid-column: 1 / -1; text-align: left; }
+  #controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #controls .bg-contract-filter, #controls .bg-filter-actions { grid-column: span 1; }
+  #summary.bg-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  #dash-root { padding: 10px 12px; }
+  #dash-root .bg { gap: 10px; padding: 0; }
+  #intro h1 { gap: 6px; font-size: 22px; }
+  .bg-mark { width: 17px; height: 17px; }
+  #intro .bg-sport a { padding: 7px 5px; font-size: 11px; }
+  #intro .bg-fresh { font-size: 11px; }
+  #intro .bg-lede { padding-top: 8px; font-size: 13px; line-height: 1.4; }
+  .bg .bg-viewseg { max-width: none; }
+  #controls { padding: 9px; gap: 8px; }
+  #controls .bg-years { gap: 3px; }
+  #controls .bg-years select { font-size: 12px; padding: 6px 15px 6px 4px; background-position: right 4px center; }
+  #controls .bg-field:has(#from), #controls .bg-field:has(#pick) { grid-column: 1 / -1; }
+  #controls .bg-contract-filter, #controls .bg-filter-actions { grid-column: 1 / -1; }
+  #controls .bg-filter-actions { justify-content: space-between; }
+  .bg-filter-actions button { font-size: 13px; padding: 6px 10px; }
+  #summary .bg-tile:nth-child(-n+2), #summary .bg-tile-note { display: none; }
+  #summary .bg-tile { padding: 0; background: none; border: 0; gap: 2px; }
+  #summary .bg-big { font-size: 17px; }
+  #summary .bg-tile-label { font-size: 10px; }
+  #leaderboard h2 { font-size: 15px; }
+  #leaderboard .bg-tablewrap { padding: 2px; }
+  #leaderboard .bg-table { font-size: 12px; }
+  #leaderboard .bg-table :is(th, td) { padding-inline: 3px; }
+}
+@media (max-width: 560px) {
+  .bg-mobile-rate { display: block; color: var(--color-fg-muted); font-size: 11px; }
+}
+@media (max-width: 355px) {
+  #intro { grid-template-columns: 1fr; }
+  #intro .bg-sport { justify-self: start; }
+}

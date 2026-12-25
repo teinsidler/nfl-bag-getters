@@ -128,6 +128,11 @@ def test_phone_width(base_url, browser, path):
     pg = browser.new_page(viewport={"width": 375, "height": 812})
     pg.goto(base_url + path)
     pg.locator('[data-draw="board"] tr').first.wait_for(timeout=20000)
+    row = pg.locator('[data-draw="board"] tr').first
+    assert row.bounding_box()["y"] < 812, "the first ranking should appear on screen"
+    assert row.locator(".bg-mobile-rate").is_visible()
+    pg.locator("#more-filters").click()
+    assert pg.locator("#minstart").is_visible()
     overflow = pg.evaluate("document.documentElement.scrollWidth - window.innerWidth")
     errors = pg.evaluate("window.__errors")
     pg.close()
