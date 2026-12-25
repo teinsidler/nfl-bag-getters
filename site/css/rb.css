@@ -1,0 +1,26 @@
+*{box-sizing:border-box}body{background:#151715;color:#f4f3ea;font:15px system-ui;margin:0;color-scheme:dark}
+main{width:min(1080px,94%);margin:auto;padding:24px 0}
+header,.hero,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{border-bottom:1px solid #383b37;padding-bottom:18px;flex-wrap:wrap}
+strong,h1,h2,b{font-family:Georgia,serif;font-weight:normal;letter-spacing:-.035em}
+strong{font-size:26px}i,small,a,button{color:#ace7c3}nav{gap:3px;background:#262925;padding:4px;border-radius:10px}
+nav a{font-size:13px;text-decoration:none;padding:8px;color:#ccc;border-radius:7px}
+[aria-current]{background:#ace7c3;color:#122319}
+.hero{margin:26px 0 18px}h1{font-size:clamp(32px,5vw,54px);margin:4px 0}h2{font-size:26px;margin:0}
+small,label{font-size:12px;letter-spacing:.04em}label,p,footer,details,span{color:#b7bcb5}
+form,#summary,.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+select,input{display:block;font:14px system-ui;padding:10px;border:1px solid #434740;background:#222520;border-radius:9px;width:100%;min-width:0;margin-top:5px}
+label{min-width:0}.row select{width:auto}#summary{grid-template-columns:repeat(3,1fr);margin:18px 0 25px}
+article,#profile{padding:18px;background:#212420;border:1px solid #343832;border-radius:14px;min-width:0}
+article:first-child{background:#20362d}b{display:block;font-size:clamp(20px,3vw,29px);margin:6px 0}
+#profile{margin-bottom:22px;border-color:#6ca784;scroll-margin:12px}
+button{background:none;border:none;font:inherit;cursor:pointer;padding:6px 0;text-align:left}
+button:hover{text-decoration:underline}p,footer,details,span{font-size:13px;line-height:1.55}
+#board,.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid #343832;padding:11px 8px;text-align:right;white-space:nowrap}
+th{color:#b7bcb5;font-size:12px;font-weight:500}td:first-child,th:first-child,.names{text-align:left}
+tr:hover{background:#20241f}td:last-child{font-weight:600}summary{cursor:pointer}details,footer{margin:24px 0}
+.facts{margin:18px 0}.facts b{font:600 18px system-ui}
+@media(max-width:700px){main{padding-top:12px}form,.facts{grid-template-columns:1fr 1fr}
+#summary{gap:6px;margin:14px 0}article{padding:9px}article b{font-size:17px}article span,small{font-size:11px}
+.extra{display:none}td,th{padding:9px 3px;font-size:12px}.names{white-space:normal}h2{font-size:21px}nav a{font-size:11px;padding:7px 5px}strong{font-size:21px}.hero{margin:14px 0}header{padding-bottom:10px}.row select{font-size:12px}#profile{padding:12px}}

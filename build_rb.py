@@ -1,0 +1,113 @@
+"""Build RB data from cached nflverse releases. Pass --refresh for updated bulk files."""
+import argparse
+import json
+import math
+from pathlib import Path
+
+from fetch_qb_stats import CACHE, RB, URL, pd, position_rows
+
+OUT = Path(__file__).parent / "data/dashboard/rb.json"
+BASE = "https://github.com/nflverse/nflverse-data/releases/download/"
+FIELDS = "games carries rushing_yards targets receptions receiving_yards touches scrimmage_yards total_tds first_downs fumbles_lost total_epa epa_per_opportunity".split()
+
+
+def read(url, refresh):
+    path = CACHE / url.split("/")[-1]
+    if refresh or not path.exists():
+        import requests
+        response = requests.get(url, timeout=60)
+        response.raise_for_status()
+        tmp = path.with_suffix(".download")
+        tmp.write_bytes(response.content)
+        frame = pd.read_parquet(tmp)
+        if frame.empty:
+            raise ValueError(path)
+        tmp.replace(path)
+        return frame
+    return pd.read_parquet(path)
+
+
+def dollars(value):
+    if value is None or not math.isfinite(value) or value < 0:
+        return None
+    return round(value * 1_000_000)
+
+
+def histories(contracts, players):
+    links = {}
+    for row in players.dropna(subset=["otc_id", "gsis_id"]).itertuples():
+        links.setdefault(int(row.otc_id), set()).add(row.gsis_id)
+    pay, deals, seen = {}, {}, {}
+    backs = contracts[contracts.position == "RB"]
+    for otc, group in backs.groupby("otc_id"):
+        ids = set(group.gsis_id.dropna()) | links.get(int(otc), set())
+        if len(ids) != 1:
+            continue
+        pid = ids.pop()
+        if pid in seen:
+            raise ValueError(f"Multiple OTC IDs for {pid}")
+        seen[pid] = otc
+        # Each deal repeats the player's complete annual history.
+        histories_available = group.season_history.dropna()
+        if not histories_available.empty:
+            for h in histories_available.iloc[0]:
+                if not str(h["year"]).isdigit():
+                    continue
+                key = (pid, int(h["year"]))
+                if key in pay:
+                    raise ValueError(f"Duplicate annual pay {key}")
+                pay[key] = dict(cash=dollars(h["cash_paid"]), cap=dollars(h["cap_number"]),
+                                payer=h["team"], otc=int(otc))
+        deals[pid] = [dict(year=int(c.year_signed), team=c.team, years=c.years,
+                           value=dollars(c.value), apy=dollars(c.apy), guaranteed=dollars(c.guaranteed))
+                      for c in group.dropna(subset=["year_signed","team","years"]).itertuples()
+                      if c.year_signed > 0 and c.years > 0]
+        details = group.contract_history.dropna()
+        if not details.empty:
+            for deal in deals[pid]:
+                for h in details.iloc[0]:
+                    if (h["year_signed"], h["team"], dollars(h["total"]), dollars(h["guarantees"])) == (
+                            deal["year"], deal["team"], deal["value"], deal["guaranteed"]):
+                        deal.update(kind=h["contract_type"], status=h["status"])
+                        break
+    return pay, deals
+
+
+def main(refresh=False):
+    CACHE.mkdir(exist_ok=True)
+    pay, deals = histories(read(BASE+"contracts/historical_contracts.parquet",refresh),
+                           read(BASE+"players/players.parquet",refresh))
+    rows = []
+    for year in range(2013, 2026):
+        df = position_rows(read(URL.format(year=year),refresh), RB)
+        if df.player_id.duplicated().any() or not df.season.eq(year).all():
+            raise ValueError(year)
+        for r in df.itertuples():
+            record = {k: round(float(getattr(r,k)),5) if pd.notna(getattr(r,k)) else None for k in FIELDS}
+            record.update(id=r.player_id, name=r.player_name, team=r.team, year=year)
+            record.update(pay.get((r.player_id,year), {}))
+            rows.append(record)
+    for year in range(2013,2026):
+        cohort = [r for r in rows if r["year"] == year]
+        count = sum(bool(r.get("cash")) for r in cohort)
+        print(year,count,len(cohort))
+        if min(count,sum(bool(r.get("cap")) for r in cohort)) < .8*len(cohort):
+            raise ValueError(f"Low coverage {year}")
+    ids = {r["id"] for r in rows}
+    payload = dict(rows=rows,deals={k:v for k,v in deals.items() if k in ids})
+    if OUT.exists():
+        old = json.loads(OUT.read_text())
+        def paid(records):
+            return {(r["id"],r["year"]) for r in records if r.get("cash")}
+        lost = paid(old["rows"]) - paid(rows)
+        if lost:
+            raise ValueError(f"Review {len(lost)} lost cash records before replacing the snapshot")
+    tmp = OUT.with_suffix(".tmp")
+    tmp.write_text(json.dumps(payload,allow_nan=False,separators=(",",":")))
+    tmp.replace(OUT)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--refresh",action="store_true")
+    main(parser.parse_args().refresh)
