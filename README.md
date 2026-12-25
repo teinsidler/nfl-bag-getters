@@ -45,6 +45,12 @@ when a control changes: `site/js/views/` for the NFL page (data in `data/dashboa
 `site/js/nba/config.js`). `site/js/shared.js` holds the formatting and motion helpers both
 use. Season ranges and the current salary cap come from each page's `meta.json`, so a new
 season needs no front-end edits.
+
+The address bar holds the current view, so any player, team or filter setup can be shared as a
+link (`?qb=aaron-rodgers-1085&money=cap&from=2010`, `nba.html?view=teams&team=Spurs`) and Back
+works. Only settings that differ from the defaults appear, and values a page doesn't offer are
+ignored. `runtime.js` handles this for both pages.
+
 Ongoing work is tracked in [`planning/REFACTOR_PLAN.md`](planning/REFACTOR_PLAN.md).
 
 ### Run it locally

@@ -24,10 +24,11 @@
 
   window.dash = {
     params: () => Object.assign({}, params),
-    setParams(o) {
+    setParams(o, fromUrl) {
       const changed = Object.keys(o).filter((k) => String(params[k]) !== String(o[k]));
       Object.assign(params, o);
       if (!changed.length) return;
+      if (!fromUrl) writeUrl(changed.some((k) => PUSH.includes(k)));
       invalidate(changed);
       if (data.seasons) run(); // synchronous, as the views expect (they scroll and focus right after)
     },
@@ -45,6 +46,59 @@
     draw(name, f) { draws.push([name, f]); },
     onData(f) { onDataFns.push(f); }
   };
+
+  // ---- state in the URL: ?qb=a-j-mccarron-3103&money=cap&from=2010, only what differs from the defaults ----
+  // Opening a player, a team or a view adds a history entry; filters update the current one.
+  const ID = 'qb' in DEFAULTS ? 'qb' : 'player', PUSH = [ID, 'view', 'team'];
+  let base = null, slugOf = null, idOf = null; // set once the data is in
+
+  function initUrl() {
+    base = Object.assign({}, DEFAULTS, { from: params.from, to: params.to });
+    // NFL ids are Over The Cap URLs: ".../player/a-j-mccarron/3103/" -> "a-j-mccarron-3103". NBA ids are short already.
+    slugOf = new Map(data.players.map((r) => [r.player_url || r.pid, r.player_url ? r.player_url.replace(/^.*\/player\//, '').replace(/\/$/, '').replace(/\//g, '-') : r.pid]));
+    idOf = new Map([...slugOf].map(([id, slug]) => [slug, id]));
+  }
+
+  // the values a control on the page offers; views index lookup tables with these, so nothing else may get through
+  const offered = (k) => [...document.querySelectorAll('select#' + k + ' option')].map((o) => o.value)
+    .concat([...document.querySelectorAll('button[data-' + k + ']')].map((b) => b.dataset[k]));
+
+  function readUrl() {
+    const q = new URLSearchParams(location.search), o = {}, meta = data.meta[0];
+    for (const k of Object.keys(DEFAULTS)) {
+      const v = q.get(k);
+      if (v == null) continue;
+      if (k === ID) { if (idOf.has(v)) o[k] = idOf.get(v); }
+      else if (k === 'team') { if (data.team_seasons.some((r) => r.franchise === v)) o[k] = v; }
+      else if (k === 'from' || k === 'to') { if (/^\d{4}$/.test(v) && +v >= meta.first_stats_season && +v <= meta.current_season) o[k] = +v; }
+      else if (offered(k).includes(v)) o[k] = typeof DEFAULTS[k] === 'number' ? +v : v;
+    }
+    const from = o.from ?? base.from, to = o.to ?? base.to;
+    if (from > to) { o.from = to; o.to = from; }
+    if (o[ID]) o.view = DEFAULTS.view; // profiles live on the players view
+    return o;
+  }
+
+  function writeUrl(push) {
+    if (!base) return;
+    const q = new URLSearchParams(location.search); // keeps anything that isn't ours
+    for (const k of Object.keys(DEFAULTS)) {
+      if (String(params[k]) === String(base[k])) q.delete(k);
+      else q.set(k, k === ID ? slugOf.get(params[k]) : params[k]);
+    }
+    const s = q.toString();
+    if (s === new URLSearchParams(location.search).toString()) return;
+    try { history[push ? 'pushState' : 'replaceState'](null, '', location.pathname + (s ? '?' + s : '') + location.hash); }
+    catch (e) { /* a browser may refuse this for a local file; the page works without it */ }
+  }
+
+  window.addEventListener('popstate', () => {
+    if (!base) return;
+    dash.setParams(Object.assign({}, base, readUrl()), true);
+    // the views leave a focused select alone, so put its value back here
+    const el = document.activeElement;
+    if (el && el.tagName === 'SELECT' && el.id in DEFAULTS && el.id !== 'team') el.value = String(params[el.id]);
+  });
 
   // drop cached calcs that read a changed param, then everything computed from those
   function invalidate(changed) {
@@ -101,9 +155,14 @@
     const meta = data.meta[0] || {};
     if (params.from == null) params.from = meta.first_stats_season;
     if (params.to == null) params.to = meta.last_complete_season;
+    initUrl();
+    Object.assign(params, readUrl());
+    writeUrl(false); // tidy away anything invalid
     for (const k in cache) delete cache[k]; // drop anything computed before the data arrived
     document.documentElement.classList.remove('is-loading');
     run();
+    const profile = params[ID] && document.getElementById(ID);
+    if (profile && window.scrollY === 0) profile.scrollIntoView({ block: 'start' }); // a link to a player opens at the profile
   }
 
   document.addEventListener('DOMContentLoaded', load);

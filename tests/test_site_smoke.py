@@ -47,19 +47,20 @@ document.addEventListener('securitypolicyviolation',
   e => window.__csp.push(e.violatedDirective + ' ' + e.blockedURI));"""
 
 
-def open_page(browser, url):
+def open_page(browser, url, ready=None):
     pg = browser.new_page(viewport={"width": 1200, "height": 900})
     pg.problems = []
     pg.on("pageerror", lambda e: pg.problems.append(f"pageerror: {e}"))
     pg.on("console", lambda m: m.type == "error" and pg.problems.append(f"console: {m.text}"))
     pg.on("requestfailed", lambda r: pg.problems.append(f"request failed: {r.url}"))
-    site = url.rsplit("/", 1)[0] + "/"
+    site = url.split("?")[0].rsplit("/", 1)[0] + "/"
     pg.outside = []
     pg.on("request", lambda r: None if r.url.startswith(site) else pg.outside.append(r.url))
     pg.add_init_script(CSP_WATCH)
     pg.goto(url)
     # locator waits, not wait_for_function: polling a JS string needs eval, which the page's CSP blocks
-    pg.locator('[data-draw="lede"]', has_text="biggest bag").wait_for(timeout=20000)
+    done = pg.locator(ready) if ready else pg.locator('[data-draw="lede"]', has_text="biggest bag")
+    done.wait_for(timeout=20000)
     return pg
 
 
