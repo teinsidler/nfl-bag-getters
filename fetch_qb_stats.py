@@ -1,4 +1,4 @@
-"""Pull season-level regular-season stats for every NFL quarterback and write them to CSV.
+"""Pull regular-season NFL stats. Default QB; --position rb writes a separate pilot CSV.
 
 Source: nflverse season-level player stats files
 (github.com/nflverse/nflverse-data, release "stats_player", stats_player_reg_<year>).
@@ -8,11 +8,14 @@ Coverage note: nflverse player stats come from play-by-play data, which starts i
 
 Output: data/qb_season_stats.csv (incl. fumbles, fumbles_lost and turnovers = INT + fumbles lost)
 """
+import argparse
 from datetime import date
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+from nfl_positions import POSITIONS, QB, RB
 
 START_YEAR = 1999  # earliest season nflverse has (requested range started at 1983)
 OUT = Path(__file__).parent / "data" / "qb_season_stats.csv"
@@ -32,16 +35,6 @@ RENAMES = {
     "fumbles_lost_total": "fumbles_lost",
 }
 ID_COLS = ["player_id", "player_name", "position", "team", "season", "season_type", "headshot_url"]
-STAT_COLS = [
-    "games", "completions", "attempts", "passing_yards", "passing_tds", "interceptions",
-    "sacks", "sack_yards", "sack_fumbles", "sack_fumbles_lost",
-    "passing_air_yards", "passing_yards_after_catch", "passing_first_downs",
-    "passing_epa", "passing_cpoe", "passing_2pt_conversions", "pacr",
-    "carries", "rushing_yards", "rushing_tds", "rushing_fumbles", "rushing_fumbles_lost",
-    "rushing_first_downs", "rushing_epa", "rushing_2pt_conversions",
-    "fumbles", "fumbles_lost",
-    "fantasy_points", "fantasy_points_ppr",
-]
 CACHE = Path(__file__).parent / "data" / "nflverse_cache"
 
 
@@ -70,7 +63,27 @@ def add_rate_stats(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
-def main() -> None:
+def position_rows(df, position):
+    """Select by opportunity, including backs with targets but no catches."""
+    df = df.drop(columns=["player_name"]).rename(columns=RENAMES)
+    active = df[list(position.opportunities)].fillna(0).gt(0).any(axis=1)
+    out = df.loc[df.position.eq(position.code) & active, ID_COLS + list(position.stats)].copy()
+    if out.empty or out.player_id.isna().any() or not out.season_type.eq("REG").all():
+        raise ValueError(f"Invalid or missing {position.code} stats")
+    if position == RB:
+        out["touches"] = out.carries.fillna(0) + out.receptions.fillna(0)
+        out["opportunities"] = out.carries.fillna(0) + out.targets.fillna(0)
+        for label, stat in [("scrimmage_yards", "yards"), ("total_tds", "tds"),
+                            ("first_downs", "first_downs"), ("total_epa", "epa")]:
+            rush = out["rushing_" + stat].where(out.carries.fillna(0) > 0, 0)
+            rec = out["receiving_" + stat].where(out.targets.fillna(0) > 0, 0)
+            out[label] = rush + rec
+        out["epa_per_opportunity"] = out.total_epa / out.opportunities
+    return out
+
+
+def main(position=QB) -> None:
+    target = OUT.with_name(position.filename)
     frames = []
     CACHE.mkdir(parents=True, exist_ok=True)
     for year in range(START_YEAR, current_season() + 1):
@@ -87,21 +100,22 @@ def main() -> None:
             tmp = cached.with_suffix(".tmp")
             df.to_parquet(tmp, index=False)
             tmp.replace(cached)
-        df = df.drop(columns=["player_name"]).rename(columns=RENAMES)
-        df = df[(df["position"] == "QB") & (df["attempts"].fillna(0) > 0)]
-        if df.empty:
-            raise ValueError(f"No quarterbacks for {year}")
-        frames.append(df[ID_COLS + STAT_COLS])
-        print(f"{year}: {len(df)} QBs")
+        frames.append(position_rows(df, position))
+        print(f"{year}: {len(frames[-1])} {position.code}s")
 
-    out = add_rate_stats(pd.concat(frames, ignore_index=True))
-    assert not out.duplicated(["player_id", "season"]).any(), "duplicate player-seasons"
-    out = out.sort_values(["season", "passing_yards"], ascending=[True, False])
-    OUT.parent.mkdir(exist_ok=True)
-    out.to_csv(OUT, index=False)
+    out = pd.concat(frames, ignore_index=True)
+    if position == QB:
+        out = add_rate_stats(out)
+    if out.duplicated(["player_id", "season"]).any():
+        raise ValueError("duplicate player-seasons")
+    out = out.sort_values(["season", position.sort_stat], ascending=[True, False])
+    target.parent.mkdir(exist_ok=True)
+    out.to_csv(target, index=False)
     print(f"\nWrote {len(out)} rows ({out.season.min()}-{out.season.max()}, "
-          f"{out.player_id.nunique()} QBs) to {OUT}")
+          f"{out.player_id.nunique()} {position.code}s) to {target}")
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--position", type=str.lower, choices=POSITIONS, default="qb")
+    main(POSITIONS[parser.parse_args().position])

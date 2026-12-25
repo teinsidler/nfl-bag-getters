@@ -55,7 +55,11 @@ def main() -> None:
 
     # 1) match on Over The Cap id
     by_otc = nfl.dropna(subset=["otc_id"]).assign(otc_id=lambda d: d.otc_id.astype(str))
-    by_otc = by_otc.drop_duplicates("otc_id").set_index("otc_id")["gsis_id"]
+    by_otc = by_otc.dropna(subset=["gsis_id"]).drop_duplicates(["otc_id", "gsis_id"])
+    conflicts = by_otc.loc[by_otc.otc_id.duplicated(False) & by_otc.otc_id.isin(players.otc_id), "otc_id"]
+    if not conflicts.empty:
+        raise ValueError(f"Conflicting nflverse matches for OTC IDs: {sorted(set(conflicts))}")
+    by_otc = by_otc[by_otc.otc_id.isin(players.otc_id)].set_index("otc_id")["gsis_id"]
     players["gsis_id"] = players["otc_id"].map(by_otc)
     players["match_method"] = players["gsis_id"].notna().map({True: "otc_id", False: None})
 

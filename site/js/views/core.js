@@ -52,9 +52,8 @@
     fn: (seasons, deadMoney, meta) => {
       const M = meta[0];
       const p = Object.assign({ mode: 'all', money: 'cash', perf: 'total_tds', from: M.first_stats_season, to: M.last_complete_season, minatt: 500, part: 'reg', minstart: 0, sb: 'any' }, dash.params());
-      const PART_KEYS = ['starts', 'wins', 'wpa', 'turnovers'];
       const from = +p.from, to = +p.to, CAP = M.cap_current;
-      const scale = { passing_yards: 1000, attempts: 100 }[p.perf] || 1;
+      const scale = BG.PERF[p.perf].scale;
       const classOk = (c) => p.mode === 'all' || (p.mode === 'rookie' ? c === 'rookie' : c !== 'rookie');
       const rating = (cmp, att, yds, td, ints) => {
         if (!att) return null;
@@ -101,8 +100,7 @@
         r.cap_share = Math.round(r.cap_share * 100) / 100;
         r.cash_adj = Math.round(r.cash_adj);
         r.money = r[p.money];
-        r.perf = PART_KEYS.includes(p.perf)
-          ? (p.part === 'post' ? r['po_' + p.perf] : p.part === 'all' ? r[p.perf] + r['po_' + p.perf] : r[p.perf]) : r[p.perf];
+        r.perf = BG.perfOf(r, p.perf, p.part);
         if (p.perf === 'wpa') r.perf = Math.round(r.perf * 100) / 100;
         r.per_po_win = r.po_wins > 0 && r.money > 0 ? Math.round(r.money / r.po_wins) : null;
         const floor = p.perf === 'wpa' ? 0.5 : 0; // tiny WPA totals would give absurd rates
@@ -125,7 +123,7 @@
     params: ['perf', 'money'],
     fn: (leaders) => {
       const p = Object.assign({ perf: 'total_tds', money: 'cash' }, dash.params());
-      const scale = { passing_yards: 1000, attempts: 100 }[p.perf] || 1;
+      const scale = BG.PERF[p.perf].scale;
       const ranked = (leaders || []).filter((r) => r.ranked);
       const money = d3.sum(ranked, (r) => r.money), perf = d3.sum(ranked, (r) => r.perf);
       const rate = perf > 0 ? money / (perf / scale) : null;
