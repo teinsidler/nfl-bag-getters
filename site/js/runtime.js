@@ -1,9 +1,15 @@
 // Tiny runtime for the dashboard's views: the same dash.* API the page was written against
 // (calc, draw, data, params, setParams, onData), backed by static JSON in data/.
+// A page can set window.DASH_CONFIG (in a script loaded before this one) to name its own datasets,
+// default params and data folder; the NFL page uses the built-in values below.
 (function () {
-  const DATASETS = ['meta', 'seasons', 'dead_money', 'contracts', 'players', 'team_seasons', 'game_log'];
-  const DEFAULTS = { mode: 'all', money: 'cash', perf: 'total_tds', from: null, to: null, minatt: 500, sort: 'most', qb: '',
+  const CFG = window.DASH_CONFIG || {};
+  const DATASETS = CFG.datasets || ['meta', 'cap_history', 'seasons', 'dead_money', 'contracts', 'players', 'team_seasons', 'game_log'];
+  const DEFAULTS = CFG.defaults || { mode: 'all', money: 'cash', perf: 'total_tds', from: null, to: null, minatt: 500, sort: 'most', qb: '',
     csort: 'inflated_apy', view: 'qbs', part: 'reg', team: '', color: 'role', posort: 'po_wins', minstart: 0, sb: 'any' };
+  const DATA_DIR = CFG.dataDir || 'data/';
+  // rows arrive as objects, or column-packed ({ columns: [...], rows: [[...], ...] }) to keep big files small
+  const unpack = (j) => !j.columns ? j.rows : j.rows.map((r) => { const o = {}; j.columns.forEach((c, i) => { if (r[i] != null) o[c] = r[i]; }); return o; });
 
   const params = Object.assign({}, DEFAULTS);
   const data = {}, calcs = {}, cache = {}, draws = [], onDataFns = [], errors = [];
@@ -81,9 +87,9 @@
     try {
       await Promise.all(DATASETS.map(async (n) => {
         if (window.DASH_INLINE) { data[n] = window.DASH_INLINE[n]; return; } // offline single-file copy
-        const r = await fetch('data/' + n + '.json');
+        const r = await fetch(DATA_DIR + n + '.json');
         if (!r.ok) throw new Error(n + '.json: HTTP ' + r.status);
-        data[n] = (await r.json()).rows;
+        data[n] = unpack(await r.json());
       }));
     } catch (e) {
       errors.push('load: ' + e.message);

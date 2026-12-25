@@ -1,0 +1,1 @@
+{"rows":[{"sport":"nba","current_season":2026,"last_complete_season":2025,"first_season":1999,"first_stats_season":1999,"cap_current":164961000,"through_season":2026,"through_date":"2026-12-22","through_games":438,"refreshed":"2026-12-23","max_share":22,"min_share":2.4}],"meta":[{"label":"Built by","value":"nba/build_dashboard_data.py"},{"label":"Built","value":"2026-12-23"}]}
