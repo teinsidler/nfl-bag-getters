@@ -116,15 +116,15 @@ def season_rows(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def main(refresh: bool = False) -> None:
-    last = pd.Timestamp.today().year
+    today = pd.Timestamp.today()
+    last = today.year if today.month >= 9 else today.year - 1
     frames = []
     for year in range(FIRST, last + 1):
         t = time.time()
         try:
             df = load(year, refresh)
         except requests.HTTPError as e:
-            print(f"{year}: not available ({e})")
-            continue
+            raise RuntimeError(f"Missing play-by-play for {year}; keeping previous CSV") from e
         frames.append(season_rows(df))
         print(f"{year}: {len(frames[-1])} QB rows ({time.time() - t:.1f}s)")
     out = pd.concat(frames, ignore_index=True).rename(columns={"qb_id": "player_id", "posteam": "team"})

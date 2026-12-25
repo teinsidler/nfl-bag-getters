@@ -207,6 +207,8 @@ def main(refresh: bool = False) -> None:
         if i % 25 == 0:
             print(f"[{i}/{len(players)}] processed")
 
+    if failed or not info_rows:
+        raise RuntimeError(f"Incomplete profile collection; keeping previous CSVs. Failed: {failed}")
     pd.DataFrame(info_rows).to_csv(DATA / "otc_profile_players.csv", index=False)
 
     contracts = pd.concat(collected["contracts"], ignore_index=True)
@@ -235,8 +237,6 @@ def main(refresh: bool = False) -> None:
     print(f"\nParsed {len(info_rows)}/{len(players)} profiles; {len(contracts)} contract rows "
           f"({contracts.is_rookie_contract.sum()} rookie: Drafted/UDFA)")
     print("Contract types:", contracts["contract_type"].value_counts().to_dict())
-    if failed:
-        print("Failed:", ", ".join(failed))
 
 
 if __name__ == "__main__":

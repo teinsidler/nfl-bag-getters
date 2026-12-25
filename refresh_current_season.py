@@ -18,10 +18,13 @@ STEPS = [
     ["fetch_qb_pbp_stats.py"],           # WPA, turnovers, clutch drives (current season re-downloaded)
     ["fetch_weekly.py"],                 # game logs, current teams, trades
     ["build_dashboard_data.py"],         # site data
-    ["build_site.py"],                   # _site/ for a local look
 ]
 
-for step in STEPS:
-    print(f"\n=== {' '.join(step)}", flush=True)
-    subprocess.run([sys.executable, str(ROOT / step[0]), *step[1:]], check=True, cwd=ROOT)
+from refresh_guard import protect
+
+with protect(ROOT / "data", nba=False):
+    for step in STEPS:
+        print(f"\n=== {' '.join(step)}", flush=True)
+        subprocess.run([sys.executable, str(ROOT / step[0]), *step[1:]], check=True, cwd=ROOT)
+subprocess.run([sys.executable, str(ROOT / "build_site.py")], check=True, cwd=ROOT)
 print("\nDone. Review `git diff --stat data/`, then commit and push to publish.")

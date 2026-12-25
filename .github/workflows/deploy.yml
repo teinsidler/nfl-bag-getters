@@ -3,6 +3,8 @@
 name: Deploy site
 
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
     paths:
@@ -16,11 +18,9 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: pages-${{ github.event.pull_request.number || 'production' }}
   cancel-in-progress: false
 
 jobs:
@@ -43,16 +43,23 @@ jobs:
           pip install -r requirements-dev.txt
           python -m playwright install --with-deps chromium
 
-      - name: Smoke test
-        run: python -m pytest -q tests/test_site_smoke.py tests/test_site_links.py
+      - name: Check data, refresh safeguards and browser behavior
+        run: python -m pytest -q tests
 
       - uses: actions/configure-pages@v6
+        if: github.event_name != 'pull_request'
 
       - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'pull_request'
         with:
           path: _site
 
   deploy:
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     needs: build
     runs-on: ubuntu-latest
     environment:

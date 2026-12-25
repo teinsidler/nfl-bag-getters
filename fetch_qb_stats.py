@@ -72,6 +72,7 @@ def add_rate_stats(df: pd.DataFrame) -> pd.DataFrame:
 
 def main() -> None:
     frames = []
+    CACHE.mkdir(parents=True, exist_ok=True)
     for year in range(START_YEAR, current_season() + 1):
         cached = CACHE / f"stats_player_reg_{year}.parquet"
         try:
@@ -79,10 +80,17 @@ def main() -> None:
             src = cached if cached.exists() and year < current_season() else URL.format(year=year)
             df = pd.read_parquet(src)
         except Exception as e:
-            print(f"{year}: not available ({type(e).__name__}); skipping")
-            continue
+            raise RuntimeError(f"Missing NFL stats for {year}; keeping previous CSV") from e
+        if df.empty or not df["season"].eq(year).all():
+            raise ValueError(f"Invalid stats for {year}")
+        if src != cached and year < current_season():
+            tmp = cached.with_suffix(".tmp")
+            df.to_parquet(tmp, index=False)
+            tmp.replace(cached)
         df = df.drop(columns=["player_name"]).rename(columns=RENAMES)
         df = df[(df["position"] == "QB") & (df["attempts"].fillna(0) > 0)]
+        if df.empty:
+            raise ValueError(f"No quarterbacks for {year}")
         frames.append(df[ID_COLS + STAT_COLS])
         print(f"{year}: {len(df)} QBs")
 

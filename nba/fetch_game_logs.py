@@ -59,7 +59,12 @@ def main() -> None:
     box["opponent"] = box["opponent_team_display_name"].map(code)
     unmapped = sorted(set(box.loc[box.team.isna(), "team_display_name"]))
     if unmapped:
-        print("ESPN teams with no code:", unmapped)
+        raise ValueError(f"ESPN teams with no code: {unmapped}")
+    if box.empty or box["opponent"].isna().any():
+        raise ValueError("No NBA games or unmapped opponent")
+    types = box["season_type"].map({2: "REG", 3: "POST", 5: "PLAYIN"})
+    if types.isna().any():
+        raise ValueError(f"Unrecognized season types: {box.loc[types.isna(), 'season_type'].unique()}")
 
     # ESPN id -> NBA Stats id -> Basketball-Reference id
     xwalk["espn_athlete_id"] = xwalk["espn_athlete_id"].astype(str)
@@ -77,9 +82,12 @@ def main() -> None:
     print(f"Matched {played.pid.notna().mean():.1%} of player-games; unmatched players: {len(unmatched)}"
           + (f" ({', '.join(sorted(unmatched)[:10])})" if len(unmatched) else ""))
 
+    if played.empty or len(unmatched):
+        raise ValueError(f"Cannot replace NBA game log. Check player mappings: {unmatched}")
+
     out = pd.DataFrame({
         "pid": box["pid"], "season": season, "game_id": box["game_id"], "date": pd.to_datetime(box["game_date"]).dt.date.astype(str),
-        "season_type": box["season_type"].map({2: "REG", 3: "POST", 5: "PLAYIN"}).fillna("REG"),
+        "season_type": types,
         "team": box["team"], "opponent": box["opponent"], "home": box["home_away"].eq("home"),
         "started": box["starter"].fillna(False), "did_not_play": box["did_not_play"].fillna(False),
         "outcome": box["team_winner"].map({True: "W", False: "L"}),
