@@ -19,14 +19,18 @@ STEPS = [
     [HERE / "parse_bbref.py"],                # cached pages -> data/nba/*.csv
     [HERE / "fetch_game_logs.py"],            # this season, game by game
     [HERE / "build_dashboard_data.py"],       # site data
-    [ROOT / "build_site.py"],                 # _site/ for a local look
 ]
 
-for script, *args in STEPS:
-    print(f"\n=== {script.name} {' '.join(args)}", flush=True)
-    r = subprocess.run([sys.executable, str(script), *args], cwd=ROOT)
-    if r.returncode == 2 and script.name == "fetch_bbref.py":
-        sys.exit("Basketball-Reference is rate-limiting this client; wait and rerun (cached pages are kept).")
-    if r.returncode:
-        sys.exit(r.returncode)
+sys.path.insert(0, str(ROOT))
+from refresh_guard import protect
+
+with protect(ROOT / "data", nba=True):
+    for script, *args in STEPS:
+        print(f"\n=== {script.name} {' '.join(args)}", flush=True)
+        r = subprocess.run([sys.executable, str(script), *args], cwd=ROOT)
+        if r.returncode == 2 and script.name == "fetch_bbref.py":
+            sys.exit("Basketball-Reference is rate-limiting this client; wait and rerun (cached pages are kept).")
+        if r.returncode:
+            sys.exit(r.returncode)
+subprocess.run([sys.executable, str(ROOT / "build_site.py")], check=True, cwd=ROOT)
 print("\nDone. Review `git diff --stat data/`, then commit and push to publish.")
