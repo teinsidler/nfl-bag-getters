@@ -16,7 +16,7 @@ ROOT = Path(__file__).parent
 SRC, DATA, OUT = ROOT / "site", ROOT / "data" / "dashboard", ROOT / "_site"
 DATASETS = ["meta", "cap_history", "seasons", "dead_money", "contracts", "players", "team_seasons", "game_log"]
 NBA_DATASETS = ["meta", "cap_history", "seasons", "contracts", "players", "team_seasons", "game_log"]
-PAGES = ["index.html", "nba.html", "rb.html"]
+PAGES = ["index.html", "nba.html", "rb.html", "wr.html", "te.html"]
 
 
 def main() -> None:
@@ -24,7 +24,8 @@ def main() -> None:
         shutil.rmtree(OUT)
     shutil.copytree(SRC, OUT)
     (OUT / "data").mkdir()
-    shutil.copy2(DATA / "rb.json", OUT / "data/rb.json")
+    for position in ("rb", "wr", "te"):
+        shutil.copy2(DATA / f"{position}.json", OUT / "data")
     for name in DATASETS:
         shutil.copy2(DATA / f"{name}.json", OUT / "data" / f"{name}.json")
     (OUT / "data" / "nba").mkdir()

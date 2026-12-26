@@ -33,20 +33,28 @@ def dollars(value):
     return round(value * 1_000_000)
 
 
-def histories(contracts, players):
+def histories(contracts, players, position="RB"):
     links = {}
     for row in players.dropna(subset=["otc_id", "gsis_id"]).itertuples():
         links.setdefault(int(row.otc_id), set()).add(row.gsis_id)
-    pay, deals, seen = {}, {}, {}
-    backs = contracts[contracts.position == "RB"]
-    for otc, group in backs.groupby("otc_id"):
+    pay, deals = {}, {}
+    matched = contracts[contracts.position.isin([position] if isinstance(position, str) else position)]
+    groups = {}
+    for otc, group in matched.groupby("otc_id"):
+        if group.season_history.dropna().empty and not group.year_signed.gt(0).any():
+            continue
         ids = set(group.gsis_id.dropna()) | links.get(int(otc), set())
         if len(ids) != 1:
             continue
         pid = ids.pop()
-        if pid in seen:
-            raise ValueError(f"Multiple OTC IDs for {pid}")
-        seen[pid] = otc
+        groups.setdefault(pid, []).append((otc, group))
+    for pid, candidates in groups.items():
+        if len(candidates) != 1:
+            if position == "RB":
+                raise ValueError(f"Multiple OTC IDs for {pid}")
+            print(f"Skipping ambiguous contract IDs for {pid}")
+            continue
+        otc, group = candidates[0]
         # Each deal repeats the player's complete annual history.
         histories_available = group.season_history.dropna()
         if not histories_available.empty:
@@ -93,18 +101,22 @@ def main(refresh=False):
         print(year,count,len(cohort))
         if min(count,sum(bool(r.get("cap")) for r in cohort)) < .8*len(cohort):
             raise ValueError(f"Low coverage {year}")
+    save(OUT, rows, deals)
+
+
+def save(path, rows, deals):
     ids = {r["id"] for r in rows}
     payload = dict(rows=rows,deals={k:v for k,v in deals.items() if k in ids})
-    if OUT.exists():
-        old = json.loads(OUT.read_text())
+    if path.exists():
+        old = json.loads(path.read_text())
         def paid(records):
             return {(r["id"],r["year"]) for r in records if r.get("cash")}
         lost = paid(old["rows"]) - paid(rows)
         if lost:
             raise ValueError(f"Review {len(lost)} lost cash records before replacing the snapshot")
-    tmp = OUT.with_suffix(".tmp")
+    tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(payload,allow_nan=False,separators=(",",":")))
-    tmp.replace(OUT)
+    tmp.replace(path)
 
 
 if __name__ == "__main__":
