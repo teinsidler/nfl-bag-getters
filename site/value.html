@@ -4,11 +4,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
 <title>NFL value · Bag Getters</title>
+<link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/rb.css">
+<link rel="stylesheet" href="css/dashboard.css">
 <script defer src="js/value.js"></script>
-</head><body id="comparison"><main>
-<header><strong><i>◢</i> Bag Getters</strong><nav aria-label="Sport"><a href="value.html" aria-current="page">NFL value</a><a href="index.html">NFL QBs</a><a href="rb.html">NFL RBs</a><a href="wr.html">WRs</a><a href="te.html">TEs</a><a href="nba.html">NBA players</a></nav></header>
-<section class="hero"><div><small>NFL &nbsp; / &nbsp; REGULAR SEASON</small><h1>Who outplayed their pay?</h1></div>
+</head><body id="comparison">
+<!-- masthead -->
+<main class="standings">
+<section class="hero"><div><small>NFL &nbsp; / &nbsp; REGULAR SEASON</small><h1>Cross-position value</h1></div>
 <label>Season<select id="year"></select></label></section>
 <p>Value gap = production percentile − cost percentile. A +30 means the player ranked 30 percentile points higher in production than in pay among peers at their position.</p>
 <details><summary>How we compare positions</summary>
@@ -19,7 +22,7 @@
 <label>Contract cost<select id="cost"><option value="cap">Cap charge</option><option value="cash">Cash paid</option></select></label>
 <label>Position<select id="pos"><option value="">All positions</option><option>QB</option><option>RB</option><option>WR</option><option>TE</option></select></label>
 <label>Sort by<select id="sort"><option value="best">Best value</option><option value="worst">Lowest value</option><option value="price">Highest cost ($)</option><option value="output">Top production percentile</option></select></label>
-<label>Player or team<input type="search" id="search" placeholder="Name or team code"></label></form>
+<label>Player or team<input type="search" id="search" placeholder="Search"></label></form>
 <section id="leaders" aria-label="Best value at each position"></section>
 <section id="profile" hidden></section>
 <div class="row"><h2>Value rankings</h2></div>

@@ -19,6 +19,23 @@ NBA_DATASETS = ["meta", "cap_history", "seasons", "contracts", "players", "team_
 PAGES = ["index.html", "nba.html", "rb.html", "wr.html", "te.html", "value.html"]
 
 
+def masthead(current):
+    tabs = [
+        ("value.html", "NFL value", "Value"), ("index.html", "NFL QBs", "QB"),
+        ("rb.html", "NFL RBs", "RB"), ("wr.html", "NFL WRs", "WR"),
+        ("te.html", "NFL TEs", "TE"), ("nba.html", "NBA players", "NBA"),
+    ]
+    links = []
+    for path, label, short in tabs:
+        active = ' aria-current="page"' if path == current else ''
+        links.append(f'<a href="{path}" aria-label="{label}"{active}>'
+                     f'<span>{label}</span><span>{short}</span></a>')
+    return ('<header class="mast"><div class="mast-inner">'
+            '<div class="wordmark"><i aria-hidden="true"></i>Bag Getters</div>'
+            '<nav class="bg-sport" aria-label="Dashboards">' + ''.join(links) +
+            '</nav></div></header>')
+
+
 def main() -> None:
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -39,7 +56,8 @@ def main() -> None:
 
     for name in PAGES:
         page = OUT / name
-        page.write_text(re.sub(r'\b(src|href)="((?:css|js|vendor)/[^"?]+)"', bust, page.read_text()))
+        html = page.read_text().replace("<!-- masthead -->", masthead(name))
+        page.write_text(re.sub(r'\b(src|href)="((?:css|js|vendor)/[^"?]+)"', bust, html))
     (OUT / ".nojekyll").write_text("")  # serve files as-is
     size = sum(f.stat().st_size for f in OUT.rglob("*") if f.is_file())
     print(f"Built {OUT} ({size / 1e6:.1f} MB)")

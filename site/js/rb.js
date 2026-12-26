@@ -79,7 +79,7 @@ function draw(){
   const list=ranked.concat(eligible.filter(r=>!ranked.includes(r))).map((r,i)=>{
     if(!r.name.toLowerCase().includes(query)) return '';
     const valid=i<ranked.length;
-    return '<tr><td>'+(valid?i+1:'—')+'</td><td class="names"><button data-player="'+esc(r.id)+'">'+esc(r.name)+'</button> <span>'+esc(r.team)+'</span></td>'+
+    return '<tr><td>'+(valid?i+1:'—')+'</td><td class="names"><button data-player="'+esc(r.id)+'">'+esc(r.name)+'</button> <span>'+esc(r.team)+'</span><span class="mobile-pay">'+(c==='cash'?'Cash ':'Cap ')+usd(r[c])+'</span></td>'+
       '<td class="extra">'+fmt(m===volume?r.games:r[volume])+'</td><td>'+usd(r[c])+'</td><td>'+fmt(r[m])+'</td><td>'+(valid?usd(r[c]/r[m]):'—')+'</td></tr>';
   }).join('');
   const heading={targets:'Targets',receiving_tds:'TDs',receiving_first_downs:'1st downs',receiving_yards_after_catch:'YAC',scrimmage_yards:'Yds',rushing_yards:'Rush yds',receiving_yards:'Rec yds',total_tds:'TDs',first_downs:'1st downs',touches:'Touches',receptions:'Rec'}[m];

@@ -9,6 +9,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%B0%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/dashboard.css">
 <script defer src="vendor/d3.v7.8.5.min.js"></script>
 <script defer src="js/nba/config.js"></script>
 <script defer src="js/runtime.js"></script>
@@ -20,16 +21,13 @@
 <script defer src="js/nba/teams.js"></script>
 </head>
 <body>
+<!-- masthead -->
+
 <main id="dash-root">
 <p id="load-error" class="site-error" role="alert" hidden></p>
 <div class="bg">
   <header id="intro">
-    <h1><span class="bg-mark" aria-hidden="true"></span>Bag Getters</h1>
-    <nav class="bg-sport" aria-label="Sport"><a href="value.html">NFL value</a>
-      <a href="./">NFL QBs</a>
-      <a href="rb.html">NFL RBs</a><a href="wr.html">WRs</a><a href="te.html">TEs</a>
-      <a href="nba.html" aria-current="page">NBA players</a>
-    </nav>
+    <div class="page-title"><small>NBA &nbsp; / &nbsp; PAY &amp; PRODUCTION</small><h1>NBA players</h1></div>
     <p class="bg-fresh" data-draw="fresh" data-source="meta"></p>
     <p class="bg-lede bg-only-players" data-draw="lede">—</p>
     <p class="bg-sub bg-only-teams" hidden>Salaries from Basketball-Reference. Pick a team and a range of seasons to see where its payroll went: to starters, rotation players, the end of the bench, players who didn't play, or dead money for players it had already waived. Tap a player to open their profile.</p>

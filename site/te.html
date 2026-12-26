@@ -4,15 +4,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
 <title>Tight ends · Bag Getters</title>
+<link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/rb.css">
+<link rel="stylesheet" href="css/dashboard.css">
 <script defer src="js/rb.js"></script>
-</head><body data-position="te"><main>
-<header><strong><i>◢</i> Bag Getters</strong><nav aria-label="Sport"><a href="value.html">NFL value</a><a href="index.html">NFL QBs</a><a href="rb.html">NFL RBs</a><a href="wr.html">WRs</a><a href="te.html" aria-current="page">TEs</a><a href="nba.html">NBA players</a></nav></header>
+</head><body data-position="te">
+<!-- masthead -->
+<main class="standings">
 <section class="hero"><div><small>NFL &nbsp; / &nbsp; REGULAR SEASON</small><h1>Tight ends</h1></div>
 <label>Season<select id="year"></select></label></section>
 <form id="filters">
 <label>Find a player<input type="search" id="search" placeholder="Player name"></label>
-<label>Cost<select id="cost"><option value="cash">Cash paid</option><option value="cap">Cap charge</option></select></label>
+<label>Contract cost<select id="cost"><option value="cash">Cash paid</option><option value="cap">Cap charge</option></select></label>
 <label>Production<select id="metric"><option value="receiving_yards">Receiving yards</option><option value="receptions">Receptions</option><option value="receiving_tds">Receiving TDs</option><option value="receiving_first_downs">First downs</option><option value="receiving_yards_after_catch">Yards after catch</option><option value="targets">Targets</option></select></label>
 <label>Min. targets<select id="min"><option value="0">Any</option><option>10</option><option>30</option><option>50</option><option>75</option><option>100</option><option>150</option></select></label>
 </form>

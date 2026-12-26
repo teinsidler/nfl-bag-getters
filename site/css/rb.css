@@ -1,38 +1,58 @@
-*{box-sizing:border-box}body{background:#151715;color:#f4f3ea;font:15px system-ui;margin:0;color-scheme:dark}
-main{width:min(1080px,94%);margin:auto;padding:24px 0}
-header,.hero,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
-header{border-bottom:1px solid #383b37;padding-bottom:18px;flex-wrap:wrap}
-strong,h1,h2,b{font-family:Georgia,serif;font-weight:normal;letter-spacing:-.035em}
-strong{font-size:26px}i,small,a,button{color:#ace7c3}nav{gap:3px;background:#262925;padding:4px;border-radius:10px}
-nav a{font-size:13px;text-decoration:none;padding:8px;color:#ccc;border-radius:7px}
-[aria-current]{background:#ace7c3;color:#122319}
-.hero{margin:26px 0 18px}h1{font-size:clamp(32px,5vw,54px);margin:4px 0}h2{font-size:26px;margin:0}
-small,label{font-size:12px;letter-spacing:.04em}label,p,footer,details,span{color:#b7bcb5}
-form,#summary,.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-select,input{display:block;font:14px system-ui;padding:10px;border:1px solid #434740;background:#222520;border-radius:9px;width:100%;min-width:0;margin-top:5px}
-label{min-width:0}.row select{width:auto}#summary{grid-template-columns:repeat(3,1fr);margin:18px 0 25px}
-article,#profile{padding:18px;background:#212420;border:1px solid #343832;border-radius:14px;min-width:0}
-article:first-child{background:#20362d}b{display:block;font-size:clamp(20px,3vw,29px);margin:6px 0}
-#profile{margin-bottom:22px;border-color:#6ca784;scroll-margin:12px}
-button{background:none;border:none;font:inherit;cursor:pointer;padding:6px 0;text-align:left}
-button:hover{text-decoration:underline}p,footer,details,span{font-size:13px;line-height:1.55}
-#board,.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
-td,th{border-bottom:1px solid #343832;padding:11px 8px;text-align:right;white-space:nowrap}
-th{color:#b7bcb5;font-size:12px;font-weight:500}td:first-child,th:first-child,.names{text-align:left}
-tr:hover{background:#20241f}td:last-child{font-weight:600}summary{cursor:pointer}details,footer{margin:24px 0}
-.facts{margin:18px 0}.facts b{font:600 18px system-ui}
-@media(max-width:700px){main{padding-top:12px}form,.facts{grid-template-columns:1fr 1fr}
-#summary{gap:6px;margin:14px 0}article{padding:9px}article b{font-size:17px}article span,small{font-size:11px}
-.extra{display:none}td,th{padding:9px 3px;font-size:12px}.names{white-space:normal}h2{font-size:21px}nav a{font-size:11px;padding:7px 5px}strong{font-size:21px}.hero{margin:14px 0}header{padding-bottom:10px}.row select{font-size:12px}#profile{padding:12px}}
-nav{flex-wrap:wrap}
-#leaders{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0}
-#leaders button{padding:14px;background:#222621;border:1px solid #393f37;border-radius:12px}
-#leaders b{font-size:21px;color:#f4f3ea;overflow-wrap:anywhere}
-#leaders small{color:#ace7c3}
-.gain{color:#ace7c3}.loss{color:#ffb494}
-#comparison p{margin:4px 0}#comparison h1{font-size:clamp(30px,5vw,50px)}
-#comparison details{margin:14px 0}
-#comparison td span{display:block;font-size:12px}
-#comparison meter{display:block;width:100%;height:12px}
-#comparison .names button{padding:0}
-@media(max-width:700px){#leaders{grid-template-columns:1fr 1fr}#leaders button{padding:10px}#leaders b{font-size:18px}#comparison .hero{align-items:flex-end}#comparison .hero label{min-width:78px}}
+.standings { font-variant-numeric:tabular-nums }
+.hero,.row { display:flex; align-items:center; justify-content:space-between; gap:10px }
+.hero { margin-bottom:18px }
+.hero label { min-width:90px }
+.row { flex-wrap:wrap }
+.row select { width:auto }
+h2 { font-size:22px; letter-spacing:-.035em; margin:0 }
+label { min-width:0 }
+select,input { display:block; font:inherit; padding:8px; width:100%; min-width:0; margin-top:5px }
+form,#summary,.facts,#leaders { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px }
+#summary { grid-template-columns:repeat(3,minmax(0,1fr)) }
+#summary,#leaders,.facts { margin:16px 0 24px }
+b { display:block; font-size:19px; margin:6px 0 }
+.standings :is(p,footer,details,span) { color:var(--color-fg-muted); font-size:13px; line-height:1.55 }
+button,a,summary,.gain { color:var(--accent) }
+button { background:none; border:none; font:inherit; font-weight:600; cursor:pointer; padding:6px 0; text-align:left }
+button:hover,summary:hover { text-decoration:underline }
+#leaders button { font-weight:400; text-decoration:none }
+#leaders strong { font-size:20px }
+.loss { color:var(--color-bad) }
+#profile { padding:18px; margin-bottom:22px; scroll-margin:12px }
+.facts b { color:var(--color-fg); overflow-wrap:anywhere }
+table { border-collapse:collapse; width:100% }
+td,th { border-bottom:var(--line); padding:8px 12px; text-align:right; white-space:nowrap }
+th { color:var(--color-fg-muted); font-size:12px; font-weight:600; padding-block:12px }
+td:first-child,th:first-child,.names { text-align:left }
+td:last-child { font-weight:650 }
+tr:last-child td { border-bottom:none }
+summary { cursor:pointer; padding-block:8px; font-weight:600 }
+details,footer { margin:16px 0 }
+#coverage { margin:8px 0 12px }
+#comparison td span { display:block; font-size:12px }
+#comparison meter { display:block; width:100%; height:12px; accent-color:var(--accent) }
+#comparison .names button { padding:0 }
+@media(max-width:820px){
+  form,.facts,#leaders { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  #summary,#leaders { gap:8px; margin:12px 0 18px }
+  .extra { display:none }
+  td,th { padding:8px 5px; font-size:12px }
+  .names { white-space:normal; overflow-wrap:anywhere }
+  h2 { font-size:19px }
+  .hero { align-items:flex-end; margin-bottom:14px }
+  #profile { padding:12px }
+  #summary { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  #summary article:last-child { grid-column:1/-1; display:flex; gap:6px; align-items:center; flex-wrap:wrap }
+  #summary article:last-child b { margin:0 0 0 auto }
+  #board .names button { min-height:40px }
+}
+.mobile-pay { display:none }
+@media(max-width:560px){
+  .standings .mobile-pay { display:block; font-size:11px }
+  #board .names button { min-height:0; padding-block:8px }
+  #board .names { white-space:normal; min-width:90px }
+  #board td:last-child { font-size:13px }
+  body:not(#comparison) #board :is(td,th):nth-child(4) { display:none }
+  .row select { max-width:100% }
+  #board td,.scroll td { padding-inline:4px }
+}
