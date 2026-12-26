@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+<title>NFL value · Bag Getters</title>
+<link rel="stylesheet" href="css/rb.css">
+<script defer src="js/value.js"></script>
+</head><body id="comparison"><main>
+<header><strong><i>◢</i> Bag Getters</strong><nav aria-label="Sport"><a href="value.html" aria-current="page">NFL value</a><a href="index.html">NFL QBs</a><a href="rb.html">NFL RBs</a><a href="wr.html">WRs</a><a href="te.html">TEs</a><a href="nba.html">NBA players</a></nav></header>
+<section class="hero"><div><small>NFL &nbsp; / &nbsp; REGULAR SEASON</small><h1>Who outplayed their pay?</h1></div>
+<label>Season<select id="year"></select></label></section>
+<p>Value gap = production percentile − cost percentile. A +30 means the player ranked 30 percentile points higher in production than in pay among peers at their position.</p>
+<details><summary>How we compare positions</summary>
+<p>Production uses season expected points added (EPA). QBs combine passing and rushing, RBs combine rushing and receiving, and WRs and TEs use receiving only. Blocking and other off-ball contributions are outside this measure. Shared plays can credit multiple players, so these scores cannot be added to estimate team value.</p>
+<p>Each season includes QBs with 200+ attempts, RBs with 100+ touches, WRs with 50+ targets and TEs with 30+ targets. Only players with recorded EPA and positive selected cost are scored. Ties share the average rank on a 0–100 scale. Filters preserve the original peer groups.</p>
+<p>Cash paid reflects that year's payments. Cap charge reflects that year's cap accounting. Bonuses and restructures can move the two apart. The gap measures relative standing within a position and does not estimate dollar savings or absolute impact.</p></details>
+<form id="filters">
+<label>Contract cost<select id="cost"><option value="cap">Cap charge</option><option value="cash">Cash paid</option></select></label>
+<label>Position<select id="pos"><option value="">All positions</option><option>QB</option><option>RB</option><option>WR</option><option>TE</option></select></label>
+<label>Sort by<select id="sort"><option value="best">Best value</option><option value="worst">Lowest value</option><option value="price">Highest cost ($)</option><option value="output">Top production percentile</option></select></label>
+<label>Player or team<input type="search" id="search" placeholder="Name or team code"></label></form>
+<section id="leaders" aria-label="Best value at each position"></section>
+<section id="profile" hidden></section>
+<div class="row"><h2>Value rankings</h2></div>
+<p id="coverage" role="status">Loading seasons…</p>
+<div id="board"></div>
+<footer>Regular seasons 2013–2025 · nflverse and Over The Cap · Select a player to see their season history.</footer>
+</main></body></html>

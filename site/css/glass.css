@@ -492,3 +492,7 @@ details.bg-more > summary { cursor: pointer; color: var(--color-fg-muted); font-
   #intro { grid-template-columns: 1fr; }
   #intro .bg-sport { justify-self: start; }
 }
+#intro .bg-sport { flex-wrap: wrap; max-width: 100%; }
+@media (max-width: 760px) {
+  #intro .bg-sport { grid-column: 1 / -1; justify-self: start; }
+}
