@@ -320,3 +320,53 @@ def test_mobile_charts_and_team_tables(base_url, browser, path):
             assert not unreachable, (view, unreachable)
     finally:
         pg.close()
+
+
+def check_sticky_names(pg, expected):
+    for width in (320, 390, 430):
+        pg.set_viewport_size({"width": width, "height": 812})
+        tables = pg.locator('table:visible:has(th[data-field="player"]), #board table:visible')
+        assert tables.count() == expected
+        for table in tables.all():
+            result = table.evaluate("""table => {
+                const box = table.closest('#board,.bg-tablewrap');
+                const head = table.querySelector('th.names,th[data-field="player"]');
+                const cell = table.querySelector('td.names,td.bg-name');
+                if (!cell) return 'Missing player row';
+                const stat = cell.parentElement.lastElementChild;
+                box.scrollLeft = 0;
+                const start = stat.getBoundingClientRect().left;
+                box.scrollLeft = box.scrollWidth;
+                const bounds = box.getBoundingClientRect();
+                const name = cell.getBoundingClientRect();
+                const label = head.getBoundingClientRect();
+                const end = stat.getBoundingClientRect();
+                const ok = box.scrollLeft > 0 && end.left < start &&
+                    Math.abs(label.left - name.left) < 1 &&
+                    Math.abs(name.left - bounds.left) < 6 &&
+                    name.width <= bounds.width / 2 &&
+                    end.right <= bounds.right + 1 && end.left >= name.right - 1;
+                box.scrollLeft = 0;
+                return ok ? null : [table.tBodies[0].dataset.draw, bounds, name, label, end];
+            }""")
+            assert result is None, (width, result)
+
+
+@pytest.mark.parametrize("path", ["index", "nba", "rb", "wr", "te", "value"])
+def test_sticky_player_names(base_url, browser, path):
+    pg = browser.new_page(viewport={"width": 390, "height": 812}, has_touch=True, is_mobile=True)
+    try:
+        pg.goto(base_url + path + ".html")
+        pg.locator("#leaderboard tbody tr, #board tbody tr").first.wait_for()
+        if path in ("index", "nba"):
+            pg.locator('[data-draw="ctable"] td.bg-name').first.wait_for()
+            check_sticky_names(pg, 3)
+            selector = '.bg-sport a[aria-label="Teams"]' if path == "nba" else '[data-view="teams"]'
+            pg.locator(selector).click()
+            pg.locator('[data-draw="team-table"] td.bg-name').first.wait_for()
+            pg.evaluate("document.getAnimations().forEach(a => { if (a.effect.getTiming().iterations === 1) a.finish() })")
+            check_sticky_names(pg, 1)
+        else:
+            check_sticky_names(pg, 1)
+    finally:
+        pg.close()
