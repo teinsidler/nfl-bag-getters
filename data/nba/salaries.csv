@@ -2551,14 +2551,6 @@ sharpsh01,2022,Portland Trail Blazers,POR,6012960
 sharpsh01,2023,Portland Trail Blazers,POR,6313800
 sharpsh01,2024,Portland Trail Blazers,POR,6614160
 sharpsh01,2025,Portland Trail Blazers,POR,8399983
-divindo01,2018,Milwaukee Bucks,MIL,2481000
-divindo01,2019,Milwaukee Bucks,MIL,2905800
-divindo01,2020,Milwaukee Bucks,MIL,3044160
-divindo01,2021,Sacramento Kings,SAC,4675830
-divindo01,2022,Golden State Warriors,GSW,4500000
-divindo01,2023,New York Knicks,NYK,10900000
-divindo01,2024,Minnesota Timberwolves,MIN,11445000
-divindo01,2025,Minnesota Timberwolves,MIN,11990000
 westbru01,2008,Oklahoma City Thunder,OKC,3493680
 westbru01,2009,Oklahoma City Thunder,OKC,3755640
 westbru01,2010,Oklahoma City Thunder,OKC,4017720
@@ -2854,9 +2846,6 @@ liddeej01,2024,Phoenix Suns,PHO,706898
 liddeej01,2024,Chicago Bulls,CHI,
 liddeej01,2025,Phoenix Suns,PHO,706898
 liddeej01,2025,Brooklyn Nets,BRK,
-phillju01,2023,Chicago Bulls,CHI,1600000
-phillju01,2024,Chicago Bulls,CHI,1891857
-phillju01,2025,Minnesota Timberwolves,MIN,2221677
 isaacjo01,2017,Orlando Magic,ORL,4186320
 isaacjo01,2018,Orlando Magic,ORL,4969080
 isaacjo01,2019,Orlando Magic,ORL,5806440
@@ -17001,3 +16990,15 @@ rhodero01,1997,Houston Rockets,HOU,555900
 rhodero01,1998,Vancouver Grizzlies,VAN,639300
 rhodero01,1999,Orlando Magic,ORL,600000
 rhodero01,1999,Philadelphia 76ers,PHI,122000
+divindo01,2018,Milwaukee Bucks,MIL,2481000
+divindo01,2019,Milwaukee Bucks,MIL,2905800
+divindo01,2020,Milwaukee Bucks,MIL,3044160
+divindo01,2021,Sacramento Kings,SAC,4675830
+divindo01,2022,Golden State Warriors,GSW,4500000
+divindo01,2023,New York Knicks,NYK,10900000
+divindo01,2024,Minnesota Timberwolves,MIN,11445000
+divindo01,2025,Minnesota Timberwolves,MIN,11990000
+keyty01,2025,Toronto Raptors,TOR,51207
+phillju01,2023,Chicago Bulls,CHI,1600000
+phillju01,2024,Chicago Bulls,CHI,1891857
+phillju01,2025,Minnesota Timberwolves,MIN,2221677

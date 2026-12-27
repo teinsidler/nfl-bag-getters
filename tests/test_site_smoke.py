@@ -147,6 +147,7 @@ def test_nba_players_view(nba_page):
     assert page.locator('[data-draw="scatter"] circle').count() > 50
     assert page.locator("#to option").count() >= 27, "season options come from data/nba/meta.json"
     assert page.locator("#to option").first.inner_text() == "1999-00"
+    assert page.locator("#to").input_value() == page.locator("#to option").last.get_attribute("value")
     assert page.locator('[data-draw="fresh"]').inner_text().startswith("Data through"), "freshness label"
     assert page.locator('.bg-sport a[aria-current="page"]').inner_text() == "All players"
     assert page.outside == [], f"requests outside the site: {page.outside}"

@@ -212,7 +212,7 @@
     }
     const meta = data.meta[0] || {};
     if (params.from == null) params.from = meta.first_stats_season;
-    if (params.to == null) params.to = CFG.sport === "nba" ? meta.last_complete_season : meta.through_season;
+    if (params.to == null) params.to = meta.through_season;
     initUrl();
     Object.assign(params, readUrl());
     writeUrl(false); // tidy away anything invalid
