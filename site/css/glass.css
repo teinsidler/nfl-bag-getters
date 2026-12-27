@@ -219,7 +219,7 @@
         radial-gradient(200px 300px at 50% 760px, var(--aurora-2), transparent 70%),
         radial-gradient(200px 320px at 50% 1150px, var(--aurora-3), transparent 70%);
       --glass-radius: calc(var(--cds-radius, 8px) + 6px); --glass-radius-sm: calc(var(--cds-radius, 8px) + 2px); --glass-filter: blur(10px) saturate(170%); }
-    .bg-tiles, #summary.bg-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .bg-tiles .bg-big { font-size: 1.25rem; } .bg-hide-sm { display: none; } .bg-table td, .bg-table th { padding: 6px 5px; }
+    .bg-tiles, #summary.bg-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .bg-tiles .bg-big { font-size: 1.25rem; } .bg-table td, .bg-table th { padding: 6px 5px; }
     .bg-seg button { padding-inline: 4px; white-space: normal; line-height: 1.2; } /* equal columns; long labels wrap so the sliding pill stays aligned */
   }
   /* no backdrop-filter, or the viewer asked for less transparency: opaque panels, no blur.
