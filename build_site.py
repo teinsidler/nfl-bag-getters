@@ -26,7 +26,9 @@ def masthead(current):
         ("NFL", football, [("value.html", "Overall value"), ("index.html", "Quarterbacks"),
                            ("rb.html", "Running backs"), ("wr.html", "Wide receivers"),
                            ("te.html", "Tight ends")]),
-        ("NBA", basketball, [("nba.html", "NBA players"), ("nba.html?view=teams", "NBA teams")]),
+        ("NBA", basketball, [("nba.html", "NBA players"), ("nba.html?pos=G", "Guards"),
+                                ("nba.html?pos=F", "Forwards"), ("nba.html?pos=C", "Centers"),
+                                ("nba.html?view=teams", "NBA teams")]),
     ]
     menus = []
     for sport, icon, pages in groups:

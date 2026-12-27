@@ -256,8 +256,8 @@
     applyMeta();
     const p = P();
     for (const link of document.querySelectorAll('.mast details.current a')) {
-      const teams = link.search.includes('view=teams');
-      if (teams === (p.view === 'teams')) link.setAttribute('aria-current', 'page');
+      const view = p.view === 'teams' ? '?view=teams' : p.pos === 'any' ? '' : '?pos=' + p.pos;
+      if (link.search === view) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     }
     for (const k of ['mode', 'sort', 'view', 'part', 'color']) document.querySelectorAll('[data-' + k + ']').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset[k] === String(p[k]))));
