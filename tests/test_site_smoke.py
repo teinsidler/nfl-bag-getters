@@ -308,7 +308,11 @@ def test_mobile_charts_and_team_tables(base_url, browser, path):
                 selector = '.bg-sport a[aria-label="Teams"]' if path == "nba" else '[data-view="teams"]'
                 pg.locator(selector).click()
                 pg.locator('[data-draw="sankey"] rect').nth(5).wait_for()
-            assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth"), view
+            outside = pg.evaluate("""() => Array.from(document.querySelectorAll('body *'))
+                .filter(el => el.getBoundingClientRect().right > innerWidth + 1 &&
+                    !el.closest('.bg-tablewrap,.bg-chart'))
+                .slice(0, 8).map(el => [el.id || el.className, el.getBoundingClientRect().right])""")
+            assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth"), (view, outside)
             unreachable = pg.locator(".bg-chart:visible, .bg-tablewrap:visible, .bg-seg:visible, .bg-sport:visible").evaluate_all("""nodes =>
                 nodes.filter(el => el.scrollWidth > el.clientWidth + 1 &&
                     !['auto','scroll'].includes(getComputedStyle(el).overflowX))

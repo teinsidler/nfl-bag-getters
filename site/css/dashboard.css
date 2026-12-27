@@ -141,3 +141,10 @@
   #board :is(th,td), .scroll :is(th,td), .bg-tablewrap .bg-table :is(th,td) { padding-inline:8px }
   #leaderboard .bg-barcell { min-width:125px }
 }
+@media(max-width:620px) {
+  #teams > *, #teams .bg-field, #teams .bg-tile { min-width:0; overflow-wrap:anywhere }
+  #teams .bg-team-head { grid-template-columns:minmax(0,1fr) }
+  #teams .bg-seg button { white-space:normal; padding-inline:3px }
+  #teams .bg-chart { overflow-x:auto; overscroll-behavior-inline:contain }
+  #teams [data-draw="team-bars"] svg { min-width:360px }
+}
