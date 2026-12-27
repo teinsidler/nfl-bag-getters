@@ -148,7 +148,9 @@ def test_nba_players_view(nba_page):
     assert page.locator("#to option").count() >= 27, "season options come from data/nba/meta.json"
     assert page.locator("#to option").first.inner_text() == "1999-00"
     assert page.locator('[data-draw="fresh"]').inner_text().startswith("Data through"), "freshness label"
+    page.locator(".mast summary", has_text="NBA").click()
     assert page.locator('.bg-sport a[aria-current="page"]').inner_text() == "NBA players"
+    page.keyboard.press("Escape")
     assert page.outside == [], f"requests outside the site: {page.outside}"
 
 
