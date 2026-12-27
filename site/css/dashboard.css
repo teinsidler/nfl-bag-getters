@@ -146,5 +146,11 @@
   #teams .bg-team-head { grid-template-columns:minmax(0,1fr) }
   #teams .bg-seg button { white-space:normal; padding-inline:3px }
   #teams .bg-chart { overflow-x:auto; overscroll-behavior-inline:contain }
-  #teams [data-draw="team-bars"] svg { min-width:360px }
+}
+/* Horizontal entrances can widen the document while switching views. */
+@media(max-width:820px) {
+  .bg :is(.bg-only-teams,.bg-only-qbs,.bg-only-players):not([hidden]) {
+    animation-name:dashboard-fade;
+  }
+  @keyframes dashboard-fade { from { opacity:0 } to { opacity:1 } }
 }
