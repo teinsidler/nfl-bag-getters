@@ -19,7 +19,8 @@ def test_league_tables_join_by_player_and_team():
 def test_bad_game_feeds_are_rejected():
     row = dict(pid="p", game_id="a", season="2026", did_not_play="False", season_type="REG")
     validate_logs([row], [row], 2026, 1)
-    for bad in ([], [row, row], [dict(row, game_id="b")], [dict(row, season="2025")]):
+    for bad in ([], [row, row], [dict(row, game_id="b")], [dict(row, season="2025")],
+                [dict(row, did_not_play="True")]):
         with pytest.raises(ValueError):
             validate_logs([row], bad, 2026, 1)
     with pytest.raises(ValueError, match="out of sync"):

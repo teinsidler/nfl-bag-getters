@@ -79,11 +79,12 @@ def update_profiles(fetch, changed):
 
 def validate_logs(old, new, season, wins):
     games = {(r["pid"], r["game_id"]) for r in new}
+    played = {(r["pid"], r["game_id"]) for r in new if r["did_not_play"] == "False"}
     previous = {(r["pid"], r["game_id"]) for r in old
                 if r["season"] == str(season) and r["did_not_play"] == "False"}
     if any(r["season"] != str(season) for r in new):
         raise ValueError("Unexpected NBA season")
-    if not new or len(games) != len(new) or not previous.issubset(games):
+    if not new or len(games) != len(new) or not previous.issubset(played):
         raise ValueError("Missing or duplicate NBA player games")
     regular = {r["game_id"] for r in new if r["season_type"] == "REG"}
     # ESPN may include the NBA Cup final, which is outside regular standings.

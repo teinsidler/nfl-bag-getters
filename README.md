@@ -138,15 +138,25 @@ stops without touching `data/nba/` (`--allow-partial` overrides that).
 The fetcher never requests the game-log, splits, on/off, lineup or shooting pages that Basketball-Reference's
 robots.txt rules out; game logs come from sportsdataverse instead.
 
-**During the season:**
+**Daily updates**
+
+The Refresh NBA data workflow runs at 8:17 a.m. Eastern every day. It follows
+daylight saving time. For a catch-up, use Run workflow on main. For a local
+rebuild, use Python 3.11 with requirements.txt and requirements-dev.txt installed.
 
 ```bash
-python3 nba/refresh_current_season.py   # ~35 min; then commit data/ and push
+python3 nba/daily.py
 ```
 
-It re-downloads this season's league pages, every team's payroll page and the page of
-everyone who has played this season, then this season's game logs, and rebuilds
-`data/dashboard/nba/`. The salary cap comes from Basketball-Reference's cap history, so a new
+The daily job uses committed CSV history, league totals, advanced stats,
+standings, cap history, all 30 payrolls and sportsdataverse box scores. It
+requests player pages for new team appearances and changed payroll terms.
+It needs no archived HTML, paid API or model. Missing players, inconsistent
+feeds or failed tests block publication. The next run retries from the last
+committed snapshot. No changes means no data commit or Pages deployment.
+The older `nba/refresh_current_season.py` command remains available with a full cache.
+
+The salary cap comes from Basketball-Reference's cap history, so a new
 season needs no edits. The notes on what drove a big cap move are `CAP_NOTES` in
 `nba/build_dashboard_data.py`; add one when a new CBA or media deal moves the cap. `data/bbref_html/` and `data/sdv_cache/` are not committed.
 

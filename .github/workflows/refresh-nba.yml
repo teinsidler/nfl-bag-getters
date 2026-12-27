@@ -24,6 +24,8 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    outputs:
+      changed: ${{ steps.changes.outputs.changed }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -41,8 +43,15 @@ jobs:
         run: |
           python nba/daily.py
           python -m pytest -q tests
+      - id: changes
+        run: |
+          if git diff --quiet -- data/nba data/dashboard/nba; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/upload-artifact@v4
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && steps.changes.outputs.changed == 'true'
         with:
           name: nba-snapshots
           retention-days: 1
@@ -52,7 +61,7 @@ jobs:
 
   publish:
     needs: refresh
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: needs.refresh.outputs.changed == 'true' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
