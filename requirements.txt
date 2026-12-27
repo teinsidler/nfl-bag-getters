@@ -1,5 +1,6 @@
 pandas==1.5.3
-pyarrow
+numpy==1.26.4
+pyarrow==21.0.0
 lxml
 requests
 beautifulsoup4
