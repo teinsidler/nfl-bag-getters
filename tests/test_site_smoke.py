@@ -295,3 +295,24 @@ def test_phone_table_swipe(base_url, browser, path):
             })""")
     finally:
         pg.close()
+
+
+@pytest.mark.parametrize("path", ["nba", "index"])
+def test_mobile_charts_and_team_tables(base_url, browser, path):
+    pg = browser.new_page(viewport={"width": 320, "height": 812}, has_touch=True)
+    try:
+        pg.goto(base_url + path + ".html")
+        pg.locator('[data-draw="board"] tr').first.wait_for()
+        for view in ("players", "teams"):
+            if view == "teams":
+                selector = '.bg-sport a[aria-label="Teams"]' if path == "nba" else '[data-view="teams"]'
+                pg.locator(selector).click()
+                pg.locator('[data-draw="sankey"] rect').nth(5).wait_for()
+            assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth"), view
+            unreachable = pg.locator(".bg-chart:visible, .bg-tablewrap:visible, .bg-seg:visible, .bg-sport:visible").evaluate_all("""nodes =>
+                nodes.filter(el => el.scrollWidth > el.clientWidth + 1 &&
+                    !['auto','scroll'].includes(getComputedStyle(el).overflowX))
+                    .map(el => el.dataset.draw || el.className)""")
+            assert not unreachable, (view, unreachable)
+    finally:
+        pg.close()
