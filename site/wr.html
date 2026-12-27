@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+<title>Wide receivers · Bag Getters</title>
+<link rel="stylesheet" href="css/rb.css">
+<script defer src="js/rb.js"></script>
+</head><body data-position="wr"><main>
+<header><strong><i>◢</i> Bag Getters</strong><nav aria-label="Sport"><a href="index.html">NFL QBs</a><a href="rb.html">NFL RBs</a><a href="wr.html" aria-current="page">WRs</a><a href="te.html">TEs</a><a href="nba.html">NBA players</a></nav></header>
+<section class="hero"><div><small>NFL &nbsp; / &nbsp; REGULAR SEASON</small><h1>Wide receivers</h1></div>
+<label>Season<select id="year"></select></label></section>
+<form id="filters">
+<label>Find a player<input type="search" id="search" placeholder="Player name"></label>
+<label>Cost<select id="cost"><option value="cash">Cash paid</option><option value="cap">Cap charge</option></select></label>
+<label>Production<select id="metric"><option value="receiving_yards">Receiving yards</option><option value="receptions">Receptions</option><option value="receiving_tds">Receiving TDs</option><option value="receiving_first_downs">First downs</option><option value="receiving_yards_after_catch">Yards after catch</option><option value="targets">Targets</option></select></label>
+<label>Min. targets<select id="min"><option value="0">Any</option><option>10</option><option>30</option><option>50</option><option>75</option><option>100</option><option>150</option></select></label>
+</form>
+<div id="summary"></div>
+<section id="profile" hidden></section>
+<div class="row"><h2 id="title">Cost per yard</h2><select aria-label="Ranking order" id="order"><option value="low">Best bargains</option><option value="high">Biggest bags</option></select></div>
+<p id="coverage" role="status">Loading players…</p>
+<div id="board"></div>
+<details><summary>How the rankings work</summary>
+<p>Each row pairs regular-season production with that year's cash paid or cap charge. The league rate divides total cost by total production for ranked players at this position. Search narrows the table only. Select Any targets to find low-volume players. Missing or nonpositive costs and production receive no rank.</p>
+<p>Catch rate is receptions divided by targets. EPA per target divides receiving expected points added by targets. These comparisons exclude blocking and rushing. Team is the latest stats team. A trade can leave a different team on the pay record. Annual totals are player-level and exclude separate dead-money tables.</p>
+<p>Coverage includes WRs with at least one target, 2013–2025. Contract history includes deals outside the chosen year. Signing amounts are nominal, not annual earnings.</p></details>
+<footer>Stats and Over The Cap contract histories via <a href="https://github.com/nflverse/nflverse-data/releases">nflverse</a></footer>
+</main></body></html>
