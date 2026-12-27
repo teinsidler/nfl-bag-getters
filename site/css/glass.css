@@ -412,7 +412,7 @@ details.bg-more > summary { cursor: pointer; color: var(--color-fg-muted); font-
 #controls .bg-field-span2 { grid-column: auto; }
 #controls .bg-years select { min-width: 0; }
 #controls { z-index: 2; position: relative; }
-.bg-search { position: relative; }
+.bg-search { position: relative; z-index: 4; }
 .bg-search label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
 #pick {
   min-width: 0; width: 100%; border: 1px solid var(--glass-border); border-radius: 9px;
