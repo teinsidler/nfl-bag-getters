@@ -148,9 +148,7 @@ def test_nba_players_view(nba_page):
     assert page.locator("#to option").count() >= 27, "season options come from data/nba/meta.json"
     assert page.locator("#to option").first.inner_text() == "1999-00"
     assert page.locator('[data-draw="fresh"]').inner_text().startswith("Data through"), "freshness label"
-    page.locator(".mast summary", has_text="NBA").click()
-    assert page.locator('.bg-sport a[aria-current="page"]').inner_text() == "NBA players"
-    page.keyboard.press("Escape")
+    assert page.locator('.bg-sport a[aria-current="page"]').inner_text() == "All players"
     assert page.outside == [], f"requests outside the site: {page.outside}"
 
 
@@ -179,7 +177,7 @@ def test_nba_player_page(nba_page):
 
 def test_nba_teams_view(nba_page):
     page = nba_page
-    page.locator('[data-view="teams"]').click()
+    page.locator('.bg-sport a[aria-label="Teams"]').click()
     page.locator('[data-draw="sankey"] rect').nth(5).wait_for()
     assert "where the payroll went" in page.locator('[data-draw="team-title"]').inner_text()
     assert page.locator('[data-draw="team-table"] tr').count() >= 1
@@ -241,20 +239,26 @@ def test_contract_failure_is_local_and_retryable(base_url, browser):
 def test_mobile_sport_menus(base_url, browser):
     pg = browser.new_page(viewport={"width": 320, "height": 720})
     pg.goto(base_url + "value.html")
-    nav = pg.locator(".mast nav")
-    nav.get_by_text("NFL", exact=True).click()
-    assert nav.get_by_role("link").count() == 5
-    nav.get_by_text("NBA", exact=True).click()
-    assert not nav.get_by_text("Quarterbacks").is_visible()
-    nav.get_by_text("Guards").click()
+    sport = pg.locator(".switcher")
+    tabs = pg.locator(".bg-sport")
+    assert tabs.get_by_role("link").count() == 5
+    assert pg.locator("#year").input_value() == "2026"
+    sport.locator("summary").click()
+    sport.get_by_role("link", name="NBA").click()
+    assert "NBA" in sport.locator("summary").inner_text()
+    assert tabs.get_by_role("link", name="Quarterbacks").count() == 0
+    tabs.get_by_role("link", name="Guards").click()
     pg.locator('[data-draw="board"] tr').first.wait_for()
     assert pg.locator("#pos").input_value() == "G"
-    nav.get_by_text("NBA", exact=True).click()
-    assert nav.locator('[aria-current="page"]').inner_text() == "Guards"
+    assert tabs.locator('[aria-current="page"]').inner_text() == "Guards"
+    sport.locator("summary").click()
     pg.keyboard.press("Escape")
-    assert nav.locator("details[open]").count() == 0
-    nav.get_by_text("NFL", exact=True).click()
-    nav.get_by_text("Wide receivers").click()
-    pg.locator("#board tbody tr").first.wait_for()
-    assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    assert sport.locator("details[open]").count() == 0
+    sport.locator("summary").click()
+    sport.get_by_role("link", name="NFL").click()
+    for label in ["Running backs", "Wide receivers", "Tight ends"]:
+        tabs.get_by_role("link", name=label).click()
+        pg.locator("#board tbody tr").first.wait_for()
+        assert pg.locator("#year").input_value() == "2026"
+        assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth")
     pg.close()

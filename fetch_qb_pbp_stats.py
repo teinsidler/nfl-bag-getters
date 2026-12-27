@@ -115,11 +115,11 @@ def season_rows(df: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
-def main(refresh: bool = False) -> None:
+def main(refresh: bool = False, current_only=False) -> None:
     today = pd.Timestamp.today()
     last = today.year if today.month >= 9 else today.year - 1
     frames = []
-    for year in range(FIRST, last + 1):
+    for year in range(last if current_only else FIRST, last + 1):
         t = time.time()
         try:
             df = load(year, refresh)
@@ -136,6 +136,9 @@ def main(refresh: bool = False) -> None:
     cols = ["player_id", "player_name", "season", "season_type", "team", "plays", "wpa", "qb_epa",
             "interceptions", "fumbles_lost", "turnovers", "fourth_qtr_comebacks", "game_winning_drives"]
     out = out[cols].sort_values(["season", "season_type", "wpa"], ascending=[True, False, False])
+    if current_only:
+        prior = pd.read_csv(DATA / "qb_season_pbp.csv")
+        out = pd.concat([prior[prior.season < last], out], ignore_index=True)
     out.to_csv(DATA / "qb_season_pbp.csv", index=False)
     reg = out[out.season_type == "REG"]
     print(f"\n{len(out)} rows. Top regular-season WPA:")
@@ -147,4 +150,4 @@ def main(refresh: bool = False) -> None:
 
 
 if __name__ == "__main__":
-    main(refresh="--refresh" in sys.argv)
+    main(refresh="--refresh" in sys.argv, current_only="--current" in sys.argv)

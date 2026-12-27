@@ -82,11 +82,11 @@ def position_rows(df, position):
     return out
 
 
-def main(position=QB) -> None:
+def main(position=QB, current_only=False) -> None:
     target = OUT.with_name(position.filename)
     frames = []
     CACHE.mkdir(parents=True, exist_ok=True)
-    for year in range(START_YEAR, current_season() + 1):
+    for year in range(current_season() if current_only else START_YEAR, current_season() + 1):
         cached = CACHE / f"stats_player_reg_{year}.parquet"
         try:
             # past seasons don't change, so reuse a cached copy; always refetch the current one
@@ -96,7 +96,7 @@ def main(position=QB) -> None:
             raise RuntimeError(f"Missing NFL stats for {year}; keeping previous CSV") from e
         if df.empty or not df["season"].eq(year).all():
             raise ValueError(f"Invalid stats for {year}")
-        if src != cached and year < current_season():
+        if src != cached:
             tmp = cached.with_suffix(".tmp")
             df.to_parquet(tmp, index=False)
             tmp.replace(cached)
@@ -106,6 +106,9 @@ def main(position=QB) -> None:
     out = pd.concat(frames, ignore_index=True)
     if position == QB:
         out = add_rate_stats(out)
+    if current_only:
+        prior = pd.read_csv(target)
+        out = pd.concat([prior[prior.season < current_season()], out], ignore_index=True)
     if out.duplicated(["player_id", "season"]).any():
         raise ValueError("duplicate player-seasons")
     out = out.sort_values(["season", position.sort_stat], ascending=[True, False])
@@ -118,4 +121,6 @@ def main(position=QB) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--position", type=str.lower, choices=POSITIONS, default="qb")
-    main(POSITIONS[parser.parse_args().position])
+    parser.add_argument("--current", action="store_true")
+    args = parser.parse_args()
+    main(POSITIONS[args.position], args.current)

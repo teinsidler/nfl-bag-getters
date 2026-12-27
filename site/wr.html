@@ -13,6 +13,7 @@
 <main class="standings">
 <section class="hero"><div><small>NFL &nbsp; / &nbsp; REGULAR SEASON</small><h1>Wide receivers</h1></div>
 <label>Season<select id="year"></select></label></section>
+<div class="season-status">{{season_status}}</div>
 <form id="filters">
 <label>Find a player<input type="search" id="search" placeholder="Player name"></label>
 <label>Contract cost<select id="cost"><option value="cash">Cash paid</option><option value="cap">Cap charge</option></select></label>
@@ -27,6 +28,6 @@
 <details><summary>How the rankings work</summary>
 <p>Each row pairs regular-season production with that year's cash paid or cap charge. The league rate divides total cost by total production for ranked players at this position. Search narrows the table only. Select Any targets to find low-volume players. Missing or nonpositive costs and production receive no rank.</p>
 <p>Catch rate is receptions divided by targets. EPA per target divides receiving expected points added by targets. These comparisons exclude blocking and rushing. Team is the latest stats team. A trade can leave a different team on the pay record. Annual totals are player-level and exclude separate dead-money tables.</p>
-<p>Coverage includes WRs with at least one target, 2013–2025. Contract history includes deals outside the chosen year. Signing amounts are nominal, not annual earnings.</p></details>
+<p>Coverage includes WRs with at least one target, 2013–{{season}}. Contract history includes deals outside the chosen year. Signing amounts are nominal, not annual earnings.</p></details>
 <footer>Stats and Over The Cap contract histories via <a href="https://github.com/nflverse/nflverse-data/releases">nflverse</a></footer>
 </main></body></html>

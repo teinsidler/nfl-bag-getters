@@ -69,6 +69,7 @@
       const v = q.get(k);
       if (v == null) continue;
       if (k === ID) { if (idOf.has(v)) o[k] = idOf.get(v); }
+      else if (k === 'view' && CFG.sport === 'nba' && ['teams','players'].includes(v)) o.view = v;
       else if (k === 'team') { if (data.team_seasons.some((r) => r.franchise === v)) o[k] = v; }
       else if (k === 'from' || k === 'to') { if (/^\d{4}$/.test(v) && +v >= meta.first_stats_season && +v <= meta.current_season) o[k] = +v; }
       else if (offered(k).includes(v)) o[k] = typeof DEFAULTS[k] === 'number' ? +v : v;
@@ -211,7 +212,7 @@
     }
     const meta = data.meta[0] || {};
     if (params.from == null) params.from = meta.first_stats_season;
-    if (params.to == null) params.to = meta.last_complete_season;
+    if (params.to == null) params.to = CFG.sport === "nba" ? meta.last_complete_season : meta.through_season;
     initUrl();
     Object.assign(params, readUrl());
     writeUrl(false); // tidy away anything invalid

@@ -108,3 +108,22 @@
   .mast summary { padding:0 6px }
   .wordmark i { display:none }
 }
+.mast .switcher a { display:flex; gap:10px; align-items:center; min-height:44px; padding:0 12px; color:var(--color-fg); text-decoration:none; border-radius:8px }
+.mast .switcher a:hover { background:var(--wash) }
+.mast .switcher details div { z-index:2; width:150px }
+.mast .bg-sport { display:flex; margin:auto; max-width:1180px; padding:0 16px; border-radius:0; gap:12px }
+.mast .bg-sport a { border-radius:0; border-bottom:3px solid transparent; padding-inline:8px }
+.mast .bg-sport a[aria-current] { background:none; border-color:var(--accent); color:var(--accent) }
+.mast .bg-sport a span:last-child { display:none }
+.season-status { color:var(--color-fg-muted); font-size:12px; margin:-6px 0 12px }
+@media(max-width:820px) {
+  .mast .bg-sport { padding-inline:10px; gap:0 }
+  .mast .bg-sport a { flex:1; padding:0 3px; font-size:13px }
+  .mast .bg-sport a span:first-child { display:none }
+  .mast .bg-sport a span:last-child { display:inline }
+}
+@media(max-width:620px) {
+  #dash-root .bg { gap:6px }
+  #intro h1 { font-size:24px; margin:0 }
+  #summary .bg-tile { padding-block:4px }
+}

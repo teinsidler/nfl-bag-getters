@@ -22,7 +22,7 @@ def test_cost_eligibility():
 def test_snapshot_and_peer_groups():
     rows = build()
     assert rows == json.loads((DATA / "value.json").read_text())
-    for year in range(2013, 2026):
+    for year in range(2013, 2027):
         for pos in ("QB", "RB", "WR", "TE"):
             group = [r for r in rows if r["year"] == year and r["pos"] == pos]
             for cost in ("cap", "cash"):
