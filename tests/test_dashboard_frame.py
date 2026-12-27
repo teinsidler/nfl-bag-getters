@@ -35,7 +35,7 @@ def test_dashboard_frame(tmp_path, monkeypatch):
         page = Dashboard()
         page.feed((build_site.OUT / name).read_text())
         assert page.headings == 1
-        assert sorted(a["href"] for a in page.links) == sorted(build_site.PAGES)
+        assert sorted(a["href"] for a in page.links) == sorted(build_site.PAGES + ["nba.html?view=teams"])
         assert [a["href"] for a in page.links if a.get("aria-current") == "page"] == [name]
         assert all(a["aria-label"] for a in page.links)
         assert page.styles[0] == "css/tokens.css"
