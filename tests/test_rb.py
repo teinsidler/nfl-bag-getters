@@ -7,8 +7,8 @@ ROWS = DATA["rows"]
 
 def test_rb_snapshot():
     assert len({(r["id"], r["year"]) for r in ROWS}) == len(ROWS)
-    assert {r["year"] for r in ROWS} == set(range(2013, 2026))
-    for year in range(2013, 2026):
+    assert {r["year"] for r in ROWS} == set(range(2013, 2027))
+    for year in range(2013, 2027):
         cohort = [r for r in ROWS if r["year"] == year]
         for key in ("cash", "cap"):
             assert sum((r.get(key) or 0) > 0 for r in cohort) >= .8 * len(cohort)

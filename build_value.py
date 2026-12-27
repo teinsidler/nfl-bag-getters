@@ -36,11 +36,12 @@ def score(rows, cost):
 
 
 def build():
+    last = json.loads((DATA / "meta.json").read_text())["rows"][0]["through_season"]
     rows = []
     seen = set()
     for pos, (source, volume, floor, metric) in RULES.items():
         records = json.loads((DATA / (source + ".json")).read_text())["rows"]
-        for year in range(2013, 2026):
+        for year in range(2013, last + 1):
             cohort = []
             for r in records:
                 if r["year"] != year or (r[volume] or 0) < floor:

@@ -81,12 +81,25 @@ def histories(contracts, players, position="RB"):
     return pay, deals
 
 
-def main(refresh=False):
+def latest():
+    meta = json.loads(OUT.with_name("meta.json").read_text())["rows"][0]
+    if meta["current_season"] != meta["through_season"]:
+        raise ValueError("Schedule and contracts disagree on season")
+    return meta["through_season"]
+
+
+def history_rows(path, year):
+    prior = json.loads(path.read_text())["rows"]
+    return [row for row in prior if row["year"] < year]
+
+
+def main(refresh=False, current_only=False):
     CACHE.mkdir(exist_ok=True)
     pay, deals = histories(read(BASE+"contracts/historical_contracts.parquet",refresh),
                            read(BASE+"players/players.parquet",refresh))
-    rows = []
-    for year in range(2013, 2026):
+    last = latest()
+    rows = history_rows(OUT, last) if current_only else []
+    for year in range(last if current_only else 2013, last + 1):
         df = position_rows(read(URL.format(year=year),refresh), RB)
         if df.player_id.duplicated().any() or not df.season.eq(year).all():
             raise ValueError(year)
@@ -95,11 +108,11 @@ def main(refresh=False):
             record.update(id=r.player_id, name=r.player_name, team=r.team, year=year)
             record.update(pay.get((r.player_id,year), {}))
             rows.append(record)
-    for year in range(2013,2026):
+    for year in range(2013,last + 1):
         cohort = [r for r in rows if r["year"] == year]
         count = sum(bool(r.get("cash")) for r in cohort)
         print(year,count,len(cohort))
-        if min(count,sum(bool(r.get("cap")) for r in cohort)) < .8*len(cohort):
+        if not cohort or min(count,sum(bool(r.get("cap")) for r in cohort)) < .8*len(cohort):
             raise ValueError(f"Low coverage {year}")
     save(OUT, rows, deals)
 
@@ -122,4 +135,6 @@ def save(path, rows, deals):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--refresh",action="store_true")
-    main(parser.parse_args().refresh)
+    parser.add_argument("--current", action="store_true")
+    args = parser.parse_args()
+    main(args.refresh, args.current)

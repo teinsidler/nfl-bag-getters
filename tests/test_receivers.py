@@ -12,7 +12,7 @@ from build_receivers import OUT, pd, season
 def test_snapshot(pos, name, year, yards, cash):
     data = json.loads(OUT.with_name(pos + ".json").read_text())
     rows = data["rows"]
-    assert {r["year"] for r in rows} == set(range(2013, 2026))
+    assert {r["year"] for r in rows} == set(range(2013, 2027))
     assert len({(r["id"], r["year"]) for r in rows}) == len(rows)
     assert all(r["targets"] > 0 and r["name"] for r in rows)
     row, = [r for r in rows if r["year"] == year and r["name"] == name]

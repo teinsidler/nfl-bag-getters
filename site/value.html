@@ -13,6 +13,7 @@
 <main class="standings">
 <section class="hero"><div><small>NFL &nbsp; / &nbsp; REGULAR SEASON</small><h1>Cross-position value</h1></div>
 <label>Season<select id="year"></select></label></section>
+<div class="season-status">{{season_status}}</div>
 <p>Value gap = production percentile − cost percentile. A +30 means the player ranked 30 percentile points higher in production than in pay among peers at their position.</p>
 <details><summary>How we compare positions</summary>
 <p>Production uses season expected points added (EPA). QBs combine passing and rushing, RBs combine rushing and receiving, and WRs and TEs use receiving only. Blocking and other off-ball contributions are outside this measure. Shared plays can credit multiple players, so these scores cannot be added to estimate team value.</p>
@@ -28,5 +29,5 @@
 <div class="row"><h2>Value rankings</h2></div>
 <p id="coverage" role="status">Loading seasons…</p>
 <div id="board"></div>
-<footer>Regular seasons 2013–2025 · nflverse and Over The Cap · Select a player to see their season history.</footer>
+<footer>Regular seasons 2013–{{season}} · nflverse and Over The Cap · Select a player to see their season history.</footer>
 </main></body></html>

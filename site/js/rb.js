@@ -5,7 +5,7 @@ const pos = document.body.dataset.position || 'rb';
 const receiver = pos !== 'rb';
 const volume = receiver ? 'targets' : 'touches';
 const label = {wr:'Wide receiver',te:'Tight end',rb:'Running back'}[pos];
-const defaults = {year:'2025',cost:'cash',metric:receiver?'receiving_yards':'scrimmage_yards',min:{wr:'50',te:'30',rb:'100'}[pos],order:'low'};
+const defaults = {year:'',cost:'cash',metric:receiver?'receiving_yards':'scrimmage_yards',min:{wr:'50',te:'30',rb:'100'}[pos],order:'low'};
 const units = {receiving_tds:'receiving TD',receiving_first_downs:'first down',receiving_yards_after_catch:'YAC yard',targets:'target',scrimmage_yards:'yard',rushing_yards:'rush yard',receiving_yards:'receiving yard',total_tds:'TD',first_downs:'first down',touches:'touch',receptions:'catch'};
 const fmt = n => n == null ? '—' : n.toLocaleString('en-US',{maximumFractionDigits:2});
 const usd = n => n == null ? '—' : '$'+fmt(Math.round(n));
@@ -96,6 +96,7 @@ async function start(){
     data=await res.json();
   }
   for(const y of [...new Set(data.rows.map(r=>r.year))].reverse()) $('year').add(new Option(y,y));
+  defaults.year = String(Math.max(...data.rows.map(r=>r.year)));
   $('filters').onsubmit=e=>e.preventDefault();
   $('search').oninput=draw;
   controls.forEach(k=>$(k).onchange=()=>{draw();sync();});

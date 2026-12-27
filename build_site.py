@@ -8,6 +8,7 @@ browsers pick up new versions after each deploy.
     python build_site.py            # then: python -m http.server -d _site 8000
 """
 import hashlib
+import json
 import re
 import shutil
 from pathlib import Path
@@ -22,28 +23,34 @@ PAGES = ["index.html", "nba.html", "rb.html", "wr.html", "te.html", "value.html"
 def masthead(current):
     football = '<path d="M3 18C2 8 9 2 21 3c1 11-6 19-18 18Zm2-7 8 8m-2-14 8 8M9 15l6-6m-5 2 3 3"/>'
     basketball = '<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5v19M5 5q8 7 0 14M19 5q-8 7 0 14"/>'
-    groups = [
-        ("NFL", football, [("value.html", "Overall value"), ("index.html", "Quarterbacks"),
-                           ("rb.html", "Running backs"), ("wr.html", "Wide receivers"),
-                           ("te.html", "Tight ends")]),
-        ("NBA", basketball, [("nba.html", "NBA players"), ("nba.html?pos=G", "Guards"),
-                                ("nba.html?pos=F", "Forwards"), ("nba.html?pos=C", "Centers"),
-                                ("nba.html?view=teams", "NBA teams")]),
+    nba = current == "nba.html"
+    sport = "NBA" if nba else "NFL"
+    pages = [
+        ("nba.html", "All players", "All"), ("nba.html?pos=G", "Guards", "Guards"),
+        ("nba.html?pos=F", "Forwards", "Fwd"), ("nba.html?pos=C", "Centers", "Ctr"),
+        ("nba.html?view=teams", "Teams", "Teams"),
+    ] if nba else [
+        ("value.html", "Overall value", "Value"), ("index.html", "Quarterbacks", "QB"),
+        ("rb.html", "Running backs", "RB"), ("wr.html", "Wide receivers", "WR"),
+        ("te.html", "Tight ends", "TE"),
     ]
-    menus = []
-    for sport, icon, pages in groups:
-        active = ' class="current"' if any(path == current for path, _ in pages) else ''
-        links = []
-        for path, label in pages:
-            selected = ' aria-current="page"' if path == current else ''
-            links.append(f'<a href="{path}" aria-label="{label}"{selected}>{label}</a>')
-        menus.append(f'<details name="league"{active}><summary>'
-                     f'<svg viewBox="0 0 24 24" aria-hidden="true">{icon}</svg>{sport}</summary>'
-                     f'<div>{"".join(links)}</div></details>')
+    links = []
+    for path, label, short in pages:
+        active = ' aria-current="page"' if path == current else ''
+        links.append(f'<a href="{path}" aria-label="{label}"{active}>'
+                     f'<span>{label}</span><span>{short}</span></a>')
+
+    def icon(shape):
+        return f'<svg viewBox="0 0 24 24" aria-hidden="true">{shape}</svg>'
+
     return ('<header class="mast"><div class="mast-inner">'
             '<div class="wordmark"><i aria-hidden="true"></i>Bag Getters</div>'
-            '<nav class="bg-sport" aria-label="Dashboards">' + ''.join(menus) +
-            '</nav></div></header><script defer src="js/menus.js"></script>')
+            '<nav class="switcher" aria-label="Sport"><details class="current">'
+            f'<summary>Sport {icon(basketball if nba else football)}{sport}</summary>'
+            f'<div><a href="value.html">{icon(football)}NFL</a>'
+            f'<a href="nba.html">{icon(basketball)}NBA</a></div></details></nav></div>'
+            f'<nav class="bg-sport" aria-label="{sport} evaluations">' + ''.join(links) +
+            '</nav></header><script defer src="js/menus.js"></script>')
 
 
 def main() -> None:
@@ -64,9 +71,15 @@ def main() -> None:
         digest = hashlib.sha256((OUT / path).read_bytes()).hexdigest()[:10]
         return f'{m.group(1)}="{path}?v={digest}"'
 
+    meta = json.loads((DATA / "meta.json").read_text())["rows"][0]
+    year = meta["through_season"]
+    note = f'{year} · Stats through {meta["through_date"]}'
+    if year > meta["last_complete_season"]:
+        note += " · In progress · Annual costs vs. stats to date"
     for name in PAGES:
         page = OUT / name
         html = page.read_text().replace("<!-- masthead -->", masthead(name))
+        html = html.replace("{{season_status}}", note).replace("{{season}}", str(year))
         page.write_text(re.sub(r'\b(src|href)="((?:css|js|vendor)/[^"?]+)"', bust, html))
     (OUT / ".nojekyll").write_text("")  # serve files as-is
     size = sum(f.stat().st_size for f in OUT.rglob("*") if f.is_file())

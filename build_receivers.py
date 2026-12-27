@@ -1,7 +1,7 @@
 """Build WR and TE snapshots from the same cached nflverse releases as RB."""
 import argparse
 
-from build_rb import BASE, CACHE, OUT, URL, histories, pd, read, save
+from build_rb import BASE, CACHE, OUT, URL, histories, history_rows, latest, pd, read, save
 
 FIELDS = (
     "games targets receptions receiving_yards receiving_tds receiving_first_downs "
@@ -29,7 +29,7 @@ def season(frame, position, year, pay):
     return rows
 
 
-def main(refresh=False):
+def main(refresh=False, current_only=False):
     CACHE.mkdir(exist_ok=True)
     contracts = read(BASE + "contracts/historical_contracts.parquet", refresh)
     players = read(BASE + "players/players.parquet", refresh)
@@ -40,8 +40,10 @@ def main(refresh=False):
     for p in positions:
         pay, deals = histories(contracts, players, p)
         costs[p] = (fallback | pay, other | deals)
-    rows = {p: [] for p in positions}
-    for year in range(2013, 2026):
+    last = latest()
+    rows = {p: history_rows(OUT.with_name(p.lower() + ".json"), last) if current_only else []
+            for p in positions}
+    for year in range(last if current_only else 2013, last + 1):
         frame = read(URL.format(year=year), refresh)
         for p in positions:
             rows[p].extend(season(frame, p, year, costs[p][0]))
@@ -52,4 +54,6 @@ def main(refresh=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--refresh", action="store_true")
-    main(parser.parse_args().refresh)
+    parser.add_argument("--current", action="store_true")
+    args = parser.parse_args()
+    main(args.refresh, args.current)

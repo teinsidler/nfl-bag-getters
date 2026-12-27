@@ -211,3 +211,22 @@ game-winning drives are detected.
   [Basketball-Reference](https://www.basketball-reference.com) (Sports Reference)
 - NBA box scores and player id crosswalk: [sportsdataverse](https://github.com/sportsdataverse)
   (CC BY 4.0)
+
+## NFL refresh and publishing
+
+Run `python refresh_current_season.py` from the repository root using Python 3.11
+with `python -m pip install -r requirements.txt -r requirements-dev.txt`.
+The job uses public nflverse releases and existing QB contract tables. It does not
+call an AI service. It reuses historical season and play-by-play summaries, fetches
+current stats once for all four positions and updates RB, WR and TE costs from
+bulk contract histories. QB contract corrections still use the separate OTC profile process.
+
+The Refresh NFL data workflow runs Tuesdays and Fridays at 15:35 UTC from
+September through February. Run it manually on main for a catch-up. If games,
+weekly stats and play-by-play disagree, review the log and retry once the feeds
+have caught up. Final scores ahead of both stats feeds wait until those games appear.
+The workflow tests the site before committing tracked data and explicitly dispatches
+Deploy site because a bot push does not trigger a push workflow. Pull requests
+cannot run the publishing job. The 2026 dashboards use annual costs and
+season-to-date regular-season production with the same workload thresholds
+as prior seasons. Review the QB contract year and thresholds before the 2027 rollover.
