@@ -263,3 +263,35 @@ def test_mobile_sport_menus(base_url, browser):
         assert pg.locator("#year").input_value() == "2026"
         assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth")
     pg.close()
+
+
+@pytest.mark.parametrize("path", ["index", "nba", "rb", "wr", "te", "value"])
+def test_phone_table_swipe(base_url, browser, path):
+    pg = browser.new_page(viewport={"width": 375, "height": 812}, has_touch=True, is_mobile=True)
+    try:
+        pg.goto(base_url + path + ".html")
+        row = pg.locator("#leaderboard tbody tr, #board tbody tr").first
+        row.wait_for()
+        row.evaluate("el => el.scrollIntoView({block:'center'})")
+        area = pg.locator("#leaderboard .bg-tablewrap, #board").first
+        assert area.evaluate("el => el.scrollWidth > el.clientWidth")
+        client = pg.context.new_cdp_session(pg)
+        y = row.bounding_box()["y"] + 10
+        for i, x in enumerate(range(290, 59, -20)):
+            client.send("Input.dispatchTouchEvent", {
+                "type": "touchMove" if i else "touchStart",
+                "touchPoints": [{"x": x, "y": y}],
+            })
+        client.send("Input.dispatchTouchEvent", {"type": "touchEnd", "touchPoints": []})
+        pg.wait_for_function("el => el.scrollLeft > 20", arg=area.element_handle(), timeout=3000)
+        for width in (320, 375, 430):
+            pg.set_viewport_size({"width": width, "height": 812})
+            assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth")
+            assert pg.locator("table:visible").evaluate_all("""tables => tables.every(table => {
+                const box = table.closest('#board,.scroll,.bg-tablewrap');
+                if (!box) return table.getBoundingClientRect().right <= innerWidth;
+                return box.getBoundingClientRect().right <= innerWidth + 1 &&
+                    (box.scrollWidth <= box.clientWidth || ['auto','scroll'].includes(getComputedStyle(box).overflowX));
+            })""")
+    finally:
+        pg.close()

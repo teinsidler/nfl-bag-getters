@@ -127,3 +127,17 @@
   #intro h1 { font-size:24px; margin:0 }
   #summary .bg-tile { padding-block:4px }
 }
+
+/* Keep wide data inside its own swipe area, including nested profile tables. */
+#board, .scroll, .bg-tablewrap, .bg-sankey {
+  min-width:0;
+  max-width:100%;
+  box-sizing:border-box;
+}
+@media(max-width:820px) {
+  #board table, .scroll table, .bg-tablewrap table { min-width:max-content }
+  .bg-tablewrap .bg-name { max-width:190px; white-space:normal }
+  #board .names { min-width:135px }
+  #board :is(th,td), .scroll :is(th,td), .bg-tablewrap .bg-table :is(th,td) { padding-inline:8px }
+  #leaderboard .bg-barcell { min-width:125px }
+}
