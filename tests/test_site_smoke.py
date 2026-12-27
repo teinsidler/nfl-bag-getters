@@ -148,7 +148,9 @@ def test_nba_players_view(nba_page):
     assert page.locator("#to option").count() >= 27, "season options come from data/nba/meta.json"
     assert page.locator("#to option").first.inner_text() == "1999-00"
     assert page.locator('[data-draw="fresh"]').inner_text().startswith("Data through"), "freshness label"
+    page.locator(".mast summary", has_text="NBA").click()
     assert page.locator('.bg-sport a[aria-current="page"]').inner_text() == "NBA players"
+    page.keyboard.press("Escape")
     assert page.outside == [], f"requests outside the site: {page.outside}"
 
 
@@ -234,3 +236,25 @@ def test_contract_failure_is_local_and_retryable(base_url, browser):
     assert not retry.is_visible()
     assert page.evaluate("window.__errors") == []
     page.close()
+
+
+def test_mobile_sport_menus(base_url, browser):
+    pg = browser.new_page(viewport={"width": 320, "height": 720})
+    pg.goto(base_url + "value.html")
+    nav = pg.locator(".mast nav")
+    nav.get_by_text("NFL", exact=True).click()
+    assert nav.get_by_role("link").count() == 5
+    nav.get_by_text("NBA", exact=True).click()
+    assert not nav.get_by_text("Quarterbacks").is_visible()
+    nav.get_by_text("Guards").click()
+    pg.locator('[data-draw="board"] tr').first.wait_for()
+    assert pg.locator("#pos").input_value() == "G"
+    nav.get_by_text("NBA", exact=True).click()
+    assert nav.locator('[aria-current="page"]').inner_text() == "Guards"
+    pg.keyboard.press("Escape")
+    assert nav.locator("details[open]").count() == 0
+    nav.get_by_text("NFL", exact=True).click()
+    nav.get_by_text("Wide receivers").click()
+    pg.locator("#board tbody tr").first.wait_for()
+    assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    pg.close()

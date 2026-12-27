@@ -1,0 +1,110 @@
+/* Shared frame and controls for every sport. */
+:root {
+  --accent: light-dark(#126143,#9be6bb);
+  --wash: color-mix(in srgb,var(--accent) 8%,var(--color-panel));
+  --line: 1px solid var(--color-border-line);
+}
+.mast, .mast *, .standings, .standings * { box-sizing:border-box }
+.mast { background:var(--color-panel); border-bottom:var(--line) }
+.mast-inner, #dash-root, .standings {
+  max-width:1180px; margin:auto; padding:22px 16px;
+}
+.mast-inner, .wordmark, .mast .bg-sport, .mast .bg-sport a {
+  display:flex; align-items:center;
+}
+.mast-inner { justify-content:space-between; padding-block:12px; gap:12px }
+.wordmark { font-size:22px; font-weight:780; letter-spacing:-.055em; gap:10px; white-space:nowrap }
+.wordmark i {
+  width:24px; height:22px; background:var(--accent); transform:skewX(-10deg);
+  clip-path:polygon(0 62%,26% 62%,26% 100%,37% 100%,37% 31%,63% 31%,63% 100%,74% 100%,74% 0,100% 0,100% 100%,0 100%);
+}
+.mast .bg-sport { padding:0; gap:3px; margin:0; background:none; border:0; box-shadow:none }
+.mast .bg-sport a {
+  text-decoration:none; justify-content:center; padding:0 14px; min-height:44px;
+  color:var(--color-fg-muted); font-size:13px; font-weight:650; border-radius:9px;
+}
+.mast { position:relative; z-index:10 }
+.mast details { position:relative; margin:0; font:inherit }
+.mast summary {
+  display:flex; align-items:center; gap:8px; list-style:none; cursor:pointer;
+  padding:0 14px; min-height:44px; border-radius:10px; font:650 14px system-ui; color:var(--color-fg);
+}
+.mast summary::-webkit-details-marker { display:none }
+.mast summary::after { content:""; width:6px; height:6px; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:translateY(-2px) rotate(45deg) }
+.mast details[open] summary::after { transform:translateY(2px) rotate(225deg) }
+.mast summary:hover, .mast details[open] summary { background:var(--wash); text-decoration:none }
+.mast .current summary { background:var(--accent); color:var(--color-panel) }
+.mast svg { width:21px; height:21px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round }
+.mast details div { position:absolute; top:calc(100% + 6px); right:0; width:190px; padding:5px; border:var(--line); border-radius:13px; background:var(--color-panel); box-shadow:var(--cds-shadow-popover) }
+.mast .bg-sport details a { justify-content:start; padding-inline:12px }
+.mast .bg-sport a:hover { background:var(--wash); color:var(--accent) }
+.mast .bg-sport a[aria-current] { background:var(--accent); color:var(--color-panel) }
+#dash-root .bg { padding:0; --ink:var(--accent); --glass-border:var(--color-border-line) }
+#intro { grid-template-columns:minmax(0,1fr) auto }
+#intro h1, .hero h1 {
+  margin:4px 0 0; font:730 clamp(28px,4vw,42px)/1.1 var(--font-anthropic-sans);
+  letter-spacing:-.05em; text-wrap:balance;
+}
+.page-title small, .hero small, #leaders small, #summary article small, #summary .bg-tile-label {
+  font:650 11px/1.4 ui-monospace,monospace; text-transform:uppercase; letter-spacing:.07em;
+  color:var(--accent);
+}
+#controls, #filters, #summary .bg-tile, #summary article, #leaders button,
+#board, #profile, .bg .bg-card {
+  border:var(--line); border-radius:14px; box-shadow:none; background:var(--color-panel);
+}
+#controls, #filters { padding:16px; gap:12px }
+#controls .dash-select, #pick, .standings :is(select,input) {
+  min-height:44px; border:var(--line); border-radius:9px; color:var(--color-fg);
+  background-color:var(--color-bg); box-shadow:none; font-size:14px;
+}
+#controls .bg-field>span, #controls label, .standings label {
+  font-size:12px; color:var(--color-fg-muted); font-weight:550;
+}
+#summary .bg-tile, #summary article, #leaders button { padding:16px; overflow-wrap:anywhere }
+#summary .bg-big, #summary article b, #leaders b {
+  font:680 clamp(18px,2.2vw,26px)/1.18 var(--font-anthropic-sans);
+  color:var(--color-fg); letter-spacing:-.035em;
+}
+#leaders button:hover, #board tbody tr:hover, .bg .bg-table tbody tr:hover { background:var(--wash) }
+#board, .scroll, .bg-tablewrap { overflow-x:auto; overscroll-behavior-inline:contain }
+#board th, #leaderboard .bg-table th { background:var(--color-bg); color:var(--color-fg-muted) }
+#board td, #leaderboard .bg-table td { height:52px }
+:focus-visible { outline:2px solid var(--accent); outline-offset:2px }
+@media (prefers-reduced-motion:no-preference) {
+  .mast a, #leaders button, #board tr { transition:background-color .15s,color .15s }
+  #profile:not([hidden]) { animation:reveal .16s ease-out }
+  @keyframes reveal { from { opacity:.4; transform:translateY(4px) } }
+}
+@media (max-width:820px) {
+  .mast-inner { gap:4px; padding-block:7px }
+  .mast summary { padding:0 9px; gap:6px; font-size:13px }
+  .mast svg { width:18px; height:18px }
+  .wordmark { font-size:17px; gap:6px }
+  .wordmark i { width:20px; height:18px }
+  .mast-inner, #dash-root, .standings { padding-inline:12px }
+  #dash-root, .standings { padding-top:16px }
+  #controls, #filters { padding:10px; gap:10px }
+  #controls .dash-select, #controls .bg-years select, #pick, .standings :is(select,input) { font-size:16px }
+  #controls .bg-filter-actions button, .bg .bg-seg button, .standings summary { min-height:44px }
+  #summary .bg-tile, #summary article, #leaders button { padding:11px }
+  #summary .bg-tile-label, #summary article small, #leaders small { font-size:10px }
+  #intro .bg-fresh { grid-column:1/-1; text-align:left }
+  #leaderboard .bg-tablewrap { padding:0 }
+}
+@media(max-width:620px) {
+  #intro { display:contents }
+  #intro .page-title, .bg-viewseg, #controls, .bg-detail-status, #qb, #player, #summary, #leaderboard { order:-1 }
+  #intro .page-title small, #leaderboard > div:first-child .bg-sub { display:none }
+  #intro .bg-fresh, #intro .bg-lede { font-size:12px }
+  #dash-root .bg { gap:8px }
+  #dash-root { padding-top:10px }
+  #summary .bg-tile { padding:7px 9px }
+  #summary .bg-big { font-size:15px }
+  #controls { gap:6px }
+  #leaderboard { gap:6px }
+}
+@media(max-width:350px) {
+  .mast summary { padding:0 6px }
+  .wordmark i { display:none }
+}

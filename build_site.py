@@ -19,6 +19,33 @@ NBA_DATASETS = ["meta", "cap_history", "seasons", "contracts", "players", "team_
 PAGES = ["index.html", "nba.html", "rb.html", "wr.html", "te.html", "value.html"]
 
 
+def masthead(current):
+    football = '<path d="M3 18C2 8 9 2 21 3c1 11-6 19-18 18Zm2-7 8 8m-2-14 8 8M9 15l6-6m-5 2 3 3"/>'
+    basketball = '<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5v19M5 5q8 7 0 14M19 5q-8 7 0 14"/>'
+    groups = [
+        ("NFL", football, [("value.html", "Overall value"), ("index.html", "Quarterbacks"),
+                           ("rb.html", "Running backs"), ("wr.html", "Wide receivers"),
+                           ("te.html", "Tight ends")]),
+        ("NBA", basketball, [("nba.html", "NBA players"), ("nba.html?pos=G", "Guards"),
+                                ("nba.html?pos=F", "Forwards"), ("nba.html?pos=C", "Centers"),
+                                ("nba.html?view=teams", "NBA teams")]),
+    ]
+    menus = []
+    for sport, icon, pages in groups:
+        active = ' class="current"' if any(path == current for path, _ in pages) else ''
+        links = []
+        for path, label in pages:
+            selected = ' aria-current="page"' if path == current else ''
+            links.append(f'<a href="{path}" aria-label="{label}"{selected}>{label}</a>')
+        menus.append(f'<details name="league"{active}><summary>'
+                     f'<svg viewBox="0 0 24 24" aria-hidden="true">{icon}</svg>{sport}</summary>'
+                     f'<div>{"".join(links)}</div></details>')
+    return ('<header class="mast"><div class="mast-inner">'
+            '<div class="wordmark"><i aria-hidden="true"></i>Bag Getters</div>'
+            '<nav class="bg-sport" aria-label="Dashboards">' + ''.join(menus) +
+            '</nav></div></header><script defer src="js/menus.js"></script>')
+
+
 def main() -> None:
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -39,7 +66,8 @@ def main() -> None:
 
     for name in PAGES:
         page = OUT / name
-        page.write_text(re.sub(r'\b(src|href)="((?:css|js|vendor)/[^"?]+)"', bust, page.read_text()))
+        html = page.read_text().replace("<!-- masthead -->", masthead(name))
+        page.write_text(re.sub(r'\b(src|href)="((?:css|js|vendor)/[^"?]+)"', bust, html))
     (OUT / ".nojekyll").write_text("")  # serve files as-is
     size = sum(f.stat().st_size for f in OUT.rglob("*") if f.is_file())
     print(f"Built {OUT} ({size / 1e6:.1f} MB)")
