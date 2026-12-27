@@ -257,13 +257,7 @@
   });
 
   // ---- quarterback picker ----
-  dash.draw('pick', (sel) => {
-    const pl = dash.data('players');
-    const rows = pl.status === 'ok' && Array.isArray(pl.data) ? pl.data.filter((r) => r.has_season_history).sort((a, b) => a.player.localeCompare(b.player)) : [];
-    sel.replaceChildren(new Option(rows.length ? 'Choose a quarterback' : 'Loading…', ''), ...rows.map((r) => new Option(r.player, r.player_url)));
-    sel.value = P().qb || '';
-    sel.onchange = () => { if (sel.value) BG.open(sel.value); else dash.setParams({ qb: '' }); };
-  });
+  dash.draw('pick', BG.playerSearch('qb', r => r.has_season_history, r => r.player));
 
   // ---- playoffs ----
   dash.draw('po-th-money', (el) => { el.textContent = MONEY[P().money].short; });
