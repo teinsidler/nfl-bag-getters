@@ -45,6 +45,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from nfl_positions import player_index
+
 DATA = Path(__file__).parent / "data"
 OUT = DATA / "dashboard"
 ROOKIE_TYPES = {"Drafted", "UDFA"}
@@ -201,7 +203,9 @@ def main() -> None:
     contracts = pd.read_csv(DATA / "otc_profile_contracts_clean.csv")
     dead = pd.read_csv(DATA / "otc_profile_dead_money.csv")
     players = pd.read_csv(DATA / "otc_profile_players_clean.csv")
-    xwalk = pd.read_csv(DATA / "qb_players.csv")[["player_url", "gsis_id"]]
+    identities = player_index(DATA)
+    xwalk = pd.DataFrame([(p["urls"]["QB"], p["gsis_id"]) for p in identities.values()],
+                         columns=["player_url", "gsis_id"])
     summary = pd.read_csv(DATA / "qb_contracts.csv")
     stats = pd.read_csv(DATA / "qb_season_stats.csv")
     starts = pd.read_csv(DATA / "qb_game_starts.csv")
@@ -429,7 +433,7 @@ def main() -> None:
         gl = gl.sort_values(["player_url", "order"])
         # team changes during the season, and whether each was a trade
         trades = pd.read_csv(DATA / "trades.csv") if (DATA / "trades.csv").exists() else pd.DataFrame(columns=["season", "gave", "received", "pfr_id"])
-        pfr_of = pd.read_csv(DATA / "qb_pfr_ids.csv").set_index("gsis_id").pfr_id if (DATA / "qb_pfr_ids.csv").exists() else pd.Series(dtype=str)
+        pfr_of = {p["gsis_id"]: p["pfr_id"] for p in identities.values() if p["pfr_id"]}
         tset = set(zip(trades.pfr_id, trades.season, trades.gave.map(NOW_NAME), trades.received.map(NOW_NAME)))
         now_of = lambda t: "Commanders" if OTC_FRANCHISE.get(t, t) == "Washington" else OTC_FRANCHISE.get(t, t)
         ctr = c.assign(fr=c.team.map(now_of))
