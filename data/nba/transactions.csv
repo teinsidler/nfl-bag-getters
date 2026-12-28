@@ -2495,16 +2495,6 @@ kornelu01,2022-03-20,2021,gleague,,,Recalled from the Maine Celtics of the G-Lea
 kornelu01,2022-07-09,2022,signed,,BOS,Signed a multi-year contract with the Boston Celtics.
 kornelu01,2024-07-02,2024,signed,,BOS,Signed a contract with the Boston Celtics.
 kornelu01,2025-07-07,2025,signed,,SAS,Signed a multi-year contract with the San Antonio Spurs.
-trentga02,2018-06-21,2017,drafted,,SAC,Drafted by the Sacramento Kings in the 2nd round (37th pick) of the 2018 NBA Draft.
-trentga02,2018-06-21,2017,traded,SAC,POR,"Traded by the Sacramento Kings to the Portland Trail Blazers for cash, a 2019 2nd round draft pick ( Justin James was later selected) and a 2021 2nd round draft pick ( Sharife Cooper was later selected). (2019 2nd-rd pick is from either MIN or LAL, whichever is more favorable.) 2021 2nd-rd pick is MIA own $1.5MM"
-trentga02,2018-07-06,2018,signed,,POR,Signed a multi-year contract with the Portland Trail Blazers.
-trentga02,2019-01-20,2018,gleague,,,Assigned to the Texas Legends of the G-League.
-trentga02,2019-02-02,2018,gleague,,,Recalled from the Texas Legends of the G-League.
-trentga02,2021-03-25,2020,traded,POR,TOR,Traded by the Portland Trail Blazers with Rodney Hood to the Toronto Raptors for Norman Powell. Portland received a trade exception.
-trentga02,2021-08-07,2021,signed,,TOR,Signed a multi-year contract with the Toronto Raptors.
-trentga02,2024-07-20,2024,signed,,MIL,Signed a contract with the Milwaukee Bucks.
-trentga02,2025-07-07,2025,signed,,MIL,Signed a multi-year contract with the Milwaukee Bucks.
-trentga02,2026-07-15,2026,signed,,MIL,Signed a multi-year contract with the Milwaukee Bucks.
 carrica01,2019-07-07,2019,traded,GSW,MEM,Traded by the Golden State Warriors (as a future 2024 1st round draft pick) with Andre Iguodala and cash to the Memphis Grizzlies for Julian Washburn. (top-4 protected) $2MM
 carrica01,2023-06-23,2022,traded,MEM,BOS,"As part of a 3-team trade, traded by the Memphis Grizzlies (as a future 2024 1st round draft pick) with Marcus Sasser to the Boston Celtics; the Boston Celtics traded Marcus Smart to the Memphis Grizzlies; the Boston Celtics traded Danilo Gallinari, Mike Muscala and Julian Phillips to the Washington Wizards; the Memphis Grizzlies traded Tyus Jones to the Washington Wizards; and the Washington Wiza"
 carrica01,2023-10-01,2023,traded,BOS,POR,"Traded by the Boston Celtics (as a future 2024 1st round draft pick) with Malcolm Brogdon, Robert Williams and a 2029 1st round draft pick to the Portland Trail Blazers for Jrue Holiday. 2024 conditional 1st-rd pick is GSW own Portland received a trade exception."
@@ -3595,10 +3585,6 @@ mogbojo01,2023-12-30,2023,traded,NYK,TOR,"Traded by the New York Knicks (as a fu
 mogbojo01,2024-06-27,2023,drafted,,TOR,Drafted by the Toronto Raptors in the 2nd round (31st pick) of the 2024 NBA Draft.
 mogbojo01,2024-07-04,2024,signed,,TOR,Signed a multi-year contract with the Toronto Raptors.
 mogbojo01,2026-07-02,2026,two_way,,SAC,Signed a two-way contract with the Sacramento Kings.
-nnajize01,2020-02-05,2019,traded,HOU,DEN,"As part of a 4-team trade, traded by the Houston Rockets (as a future 2020 1st round draft pick) with Gerald Green to the Denver Nuggets; the Atlanta Hawks traded a 2024 2nd round draft pick ( Pelle Larsson was later selected) to the Houston Rockets; the Atlanta Hawks traded Evan Turner and a 2020 1st round draft pick ( Aleksej Pokusevski was later selected) to the Minnesota Timberwolves; the Denv"
-nnajize01,2020-11-18,2020,drafted,,DEN,Drafted by the Denver Nuggets in the 1st round (22nd pick) of the 2020 NBA Draft.
-nnajize01,2020-11-30,2020,signed,,DEN,Signed a multi-year contract with the Denver Nuggets.
-nnajize01,2026-12-17,2026,traded,DEN,LAC,"Traded by the Denver Nuggets with Aaron Gordon to the Los Angeles Clippers for Kris Dunn, Rui Hachimura and Derrick Jones. Denver received multiple trade exceptions"
 castlco01,2023-07-03,2023,two_way,,LAL,Signed a two-way contract with the Los Angeles Lakers.
 castlco01,2024-07-06,2024,two_way,,LAL,Signed a two-way contract with the Los Angeles Lakers.
 castlco01,2024-10-19,2024,waived,LAL,,Waived by the Los Angeles Lakers.
@@ -27608,3 +27594,22 @@ phillju01,2023-07-12,2023,signed,,CHI,Signed a multi-year contract with the Chic
 phillju01,2026-02-05,2025,traded,CHI,MIN,"Traded by the Chicago Bulls with Ayo Dosunmu to the Minnesota Timberwolves for Rob Dillingham, Leonard Miller, a 2026 2nd round draft pick ( Vsevolod Ishchenko was later selected), a 2027 2nd round draft pick, a 2031 2nd round draft pick and a 2032 2nd round draft pick. 2031 2nd-rd pick is a right to swap 2026 2nd-rd pick was least favorable of DEN and GSW, became DEN 2026 2nd-rd pick 2027 2nd-rd "
 phillju01,2026-07-24,2026,signed,,HOU,Signed a contract with the Houston Rockets.
 phillju01,2026-10-19,2026,two_way,,HOU,Signed a two-way contract with the Houston Rockets.
+castrra01,2026-08-26,2026,two_way,,HOU,Signed a two-way contract with the Houston Rockets.
+castrra01,2026-10-01,2026,waived,HOU,,Waived by the Houston Rockets.
+castrra01,2026-10-09,2026,signed,,LAL,Signed an Exhibit 10 contract with the Los Angeles Lakers.
+castrra01,2026-10-17,2026,waived,LAL,,Waived by the Los Angeles Lakers.
+castrra01,2026-11-16,2026,two_way,,ATL,Signed a two-way contract with the Atlanta Hawks.
+nnajize01,2020-02-05,2019,traded,HOU,DEN,"As part of a 4-team trade, traded by the Houston Rockets (as a future 2020 1st round draft pick) with Gerald Green to the Denver Nuggets; the Atlanta Hawks traded a 2024 2nd round draft pick ( Pelle Larsson was later selected) to the Houston Rockets; the Atlanta Hawks traded Evan Turner and a 2020 1st round draft pick ( Aleksej Pokusevski was later selected) to the Minnesota Timberwolves; the Denv"
+nnajize01,2020-11-18,2020,drafted,,DEN,Drafted by the Denver Nuggets in the 1st round (22nd pick) of the 2020 NBA Draft.
+nnajize01,2020-11-30,2020,signed,,DEN,Signed a multi-year contract with the Denver Nuggets.
+nnajize01,2026-12-17,2026,traded,DEN,LAC,"Traded by the Denver Nuggets with Aaron Gordon to the Los Angeles Clippers for Kris Dunn, Rui Hachimura and Derrick Jones. Denver received multiple trade exceptions"
+trentga02,2018-06-21,2017,drafted,,SAC,Drafted by the Sacramento Kings in the 2nd round (37th pick) of the 2018 NBA Draft.
+trentga02,2018-06-21,2017,traded,SAC,POR,"Traded by the Sacramento Kings to the Portland Trail Blazers for cash, a 2019 2nd round draft pick ( Justin James was later selected) and a 2021 2nd round draft pick ( Sharife Cooper was later selected). (2019 2nd-rd pick is from either MIN or LAL, whichever is more favorable.) 2021 2nd-rd pick is MIA own $1.5MM"
+trentga02,2018-07-06,2018,signed,,POR,Signed a multi-year contract with the Portland Trail Blazers.
+trentga02,2019-01-20,2018,gleague,,,Assigned to the Texas Legends of the G-League.
+trentga02,2019-02-02,2018,gleague,,,Recalled from the Texas Legends of the G-League.
+trentga02,2021-03-25,2020,traded,POR,TOR,Traded by the Portland Trail Blazers with Rodney Hood to the Toronto Raptors for Norman Powell. Portland received a trade exception.
+trentga02,2021-08-07,2021,signed,,TOR,Signed a multi-year contract with the Toronto Raptors.
+trentga02,2024-07-20,2024,signed,,MIL,Signed a contract with the Milwaukee Bucks.
+trentga02,2025-07-07,2025,signed,,MIL,Signed a multi-year contract with the Milwaukee Bucks.
+trentga02,2026-07-15,2026,signed,,MIL,Signed a multi-year contract with the Milwaukee Bucks.

@@ -1794,14 +1794,6 @@ kornelu01,2022,Boston Celtics,BOS,2133278
 kornelu01,2023,Boston Celtics,BOS,2413304
 kornelu01,2024,Boston Celtics,BOS,2087519
 kornelu01,2025,San Antonio Spurs,SAS,11000000
-trentga02,2018,Portland Trail Blazers,POR,838464
-trentga02,2019,Portland Trail Blazers,POR,1416852
-trentga02,2020,Toronto Raptors,TOR,1663861
-trentga02,2021,Toronto Raptors,TOR,16000000
-trentga02,2022,Toronto Raptors,TOR,17505000
-trentga02,2023,Toronto Raptors,TOR,18560000
-trentga02,2024,Milwaukee Bucks,MIL,2087519
-trentga02,2025,Milwaukee Bucks,MIL,3697105
 carrica01,2024,Washington Wizards,WAS,4454880
 carrica01,2025,Washington Wizards,WAS,4677600
 kolekty01,2024,New York Knicks,NYK,2087519
@@ -2388,12 +2380,6 @@ manntr01,2024,Charlotte Hornets,CHO,4908373
 manntr01,2025,Charlotte Hornets,CHO,8000000
 mogbojo01,2024,Toronto Raptors,TOR,1862265
 mogbojo01,2025,Toronto Raptors,TOR,1955377
-nnajize01,2020,Denver Nuggets,DEN,2379840
-nnajize01,2021,Denver Nuggets,DEN,2498760
-nnajize01,2022,Denver Nuggets,DEN,2617800
-nnajize01,2023,Denver Nuggets,DEN,4306281
-nnajize01,2024,Denver Nuggets,DEN,8888889
-nnajize01,2025,Denver Nuggets,DEN,8177778
 castlco01,2023,Los Angeles Lakers,LAL,
 castlco01,2024,Philadelphia 76ers,PHI,107027
 castlco01,2024,Toronto Raptors,TOR,107027
@@ -17002,3 +16988,17 @@ keyty01,2025,Toronto Raptors,TOR,51207
 phillju01,2023,Chicago Bulls,CHI,1600000
 phillju01,2024,Chicago Bulls,CHI,1891857
 phillju01,2025,Minnesota Timberwolves,MIN,2221677
+nnajize01,2020,Denver Nuggets,DEN,2379840
+nnajize01,2021,Denver Nuggets,DEN,2498760
+nnajize01,2022,Denver Nuggets,DEN,2617800
+nnajize01,2023,Denver Nuggets,DEN,4306281
+nnajize01,2024,Denver Nuggets,DEN,8888889
+nnajize01,2025,Denver Nuggets,DEN,8177778
+trentga02,2018,Portland Trail Blazers,POR,838464
+trentga02,2019,Portland Trail Blazers,POR,1416852
+trentga02,2020,Toronto Raptors,TOR,1663861
+trentga02,2021,Toronto Raptors,TOR,16000000
+trentga02,2022,Toronto Raptors,TOR,17505000
+trentga02,2023,Toronto Raptors,TOR,18560000
+trentga02,2024,Milwaukee Bucks,MIL,2087519
+trentga02,2025,Milwaukee Bucks,MIL,3697105
