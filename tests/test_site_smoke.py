@@ -343,7 +343,7 @@ def check_sticky_names(pg, expected):
                 const end = stat.getBoundingClientRect();
                 const ok = box.scrollLeft > 0 && end.left < start &&
                     Math.abs(label.left - name.left) < 1 &&
-                    Math.abs(name.left - bounds.left) < 6 &&
+                    Math.abs(name.left - bounds.left - box.clientLeft - parseFloat(getComputedStyle(box).paddingLeft)) < 1 &&
                     name.width <= bounds.width / 2 &&
                     end.right <= bounds.right + 1 && end.left >= name.right - 1;
                 box.scrollLeft = 0;
