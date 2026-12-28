@@ -359,6 +359,7 @@ def test_sticky_player_names(base_url, browser, path):
         pg.goto(base_url + path + ".html")
         pg.locator("#leaderboard tbody tr, #board tbody tr").first.wait_for()
         if path in ("index", "nba"):
+            pg.locator("#contracts").scroll_into_view_if_needed()
             pg.locator('[data-draw="ctable"] td.bg-name').first.wait_for()
             check_sticky_names(pg, 3)
             selector = '.bg-sport a[aria-label="Teams"]' if path == "nba" else '[data-view="teams"]'
