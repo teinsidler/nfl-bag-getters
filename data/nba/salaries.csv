@@ -193,17 +193,6 @@ sengual01,2022,Houston Rockets,HOU,3375360
 sengual01,2023,Houston Rockets,HOU,3536280
 sengual01,2024,Houston Rockets,HOU,5424654
 sengual01,2025,Houston Rockets,HOU,33944954
-townska01,2015,Minnesota Timberwolves,MIN,5703600
-townska01,2016,Minnesota Timberwolves,MIN,5960160
-townska01,2017,Minnesota Timberwolves,MIN,6216840
-townska01,2018,Minnesota Timberwolves,MIN,7839435
-townska01,2019,Minnesota Timberwolves,MIN,27285000
-townska01,2020,Minnesota Timberwolves,MIN,29467800
-townska01,2021,Minnesota Timberwolves,MIN,31650600
-townska01,2022,Minnesota Timberwolves,MIN,33833400
-townska01,2023,Minnesota Timberwolves,MIN,36016200
-townska01,2024,New York Knicks,NYK,49205800
-townska01,2025,New York Knicks,NYK,53142264
 wagnefr01,2021,Orlando Magic,ORL,5007840
 wagnefr01,2022,Orlando Magic,ORL,5258280
 wagnefr01,2023,Orlando Magic,ORL,5508720
@@ -2485,9 +2474,6 @@ wilsoja03,2024,Brooklyn Nets,BRK,1891857
 wilsoja03,2025,Brooklyn Nets,BRK,2221677
 joneska03,2025,Indiana Pacers,IND,1272870
 manonch01,2025,Los Angeles Lakers,LAL,
-peterdr01,2023,Boston Celtics,BOS,
-peterdr01,2024,Boston Celtics,BOS,
-peterdr01,2025,Charlotte Hornets,CHO,
 plumlma01,2013,Brooklyn Nets,BRK,1298640
 plumlma01,2014,Brooklyn Nets,BRK,1357080
 plumlma01,2015,Portland Trail Blazers,POR,1415520
@@ -3447,7 +3433,6 @@ evbuoto01,2023,Detroit Pistons,DET,
 evbuoto01,2024,Brooklyn Nets,BRK,
 evbuoto01,2025,Charlotte Hornets,CHO,
 evbuoto01,2025,New York Knicks,NYK,
-hepbuch01,2025,Toronto Raptors,TOR,
 beaslma01,2016,Denver Nuggets,DEN,1627320
 beaslma01,2017,Denver Nuggets,DEN,1700640
 beaslma01,2018,Denver Nuggets,DEN,1773840
@@ -16994,6 +16979,21 @@ nnajize01,2022,Denver Nuggets,DEN,2617800
 nnajize01,2023,Denver Nuggets,DEN,4306281
 nnajize01,2024,Denver Nuggets,DEN,8888889
 nnajize01,2025,Denver Nuggets,DEN,8177778
+hepbuch01,2025,Toronto Raptors,TOR,
+peterdr01,2023,Boston Celtics,BOS,
+peterdr01,2024,Boston Celtics,BOS,
+peterdr01,2025,Charlotte Hornets,CHO,
+townska01,2015,Minnesota Timberwolves,MIN,5703600
+townska01,2016,Minnesota Timberwolves,MIN,5960160
+townska01,2017,Minnesota Timberwolves,MIN,6216840
+townska01,2018,Minnesota Timberwolves,MIN,7839435
+townska01,2019,Minnesota Timberwolves,MIN,27285000
+townska01,2020,Minnesota Timberwolves,MIN,29467800
+townska01,2021,Minnesota Timberwolves,MIN,31650600
+townska01,2022,Minnesota Timberwolves,MIN,33833400
+townska01,2023,Minnesota Timberwolves,MIN,36016200
+townska01,2024,New York Knicks,NYK,49205800
+townska01,2025,New York Knicks,NYK,53142264
 trentga02,2018,Portland Trail Blazers,POR,838464
 trentga02,2019,Portland Trail Blazers,POR,1416852
 trentga02,2020,Toronto Raptors,TOR,1663861

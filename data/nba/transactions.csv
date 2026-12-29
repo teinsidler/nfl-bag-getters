@@ -155,11 +155,6 @@ sengual01,2021-07-29,2021,drafted,,OKC,Drafted by the Oklahoma City Thunder in t
 sengual01,2021-07-30,2021,traded,OKC,HOU,"Traded by the Oklahoma City Thunder to the Houston Rockets for a 2025 1st round draft pick ( Joan Beringer was later selected), a 2026 2nd round draft pick ( Bruce Thornton was later selected) and a 2027 2nd round draft pick. 2022 conditional 1st-rd pick was DET own, did not convey; became 2025 1st-rd pick 1st-rd pick was protected 2023-26, did not convey and became 2026 and 2027 WAS 2nd-rd picks"
 sengual01,2021-08-06,2021,signed,,HOU,Signed a multi-year contract with the Houston Rockets.
 sengual01,2024-10-21,2024,extension,,HOU,Signed a contract extension with the Houston Rockets.
-townska01,2015-06-25,2014,drafted,,MIN,Drafted by the Minnesota Timberwolves in the 1st round (1st pick) of the 2015 NBA Draft.
-townska01,2015-07-07,2015,signed,,MIN,Signed a multi-year contract with the Minnesota Timberwolves.
-townska01,2018-09-22,2018,signed,,MIN,Signed a multi-year contract with the Minnesota Timberwolves.
-townska01,2022-07-07,2022,extension,,MIN,Signed a contract extension with the Minnesota Timberwolves.
-townska01,2024-10-02,2024,traded,MIN,NYK,"As part of a 3-team trade, traded by the Minnesota Timberwolves to the New York Knicks; the Charlotte Hornets traded James Nnaji to the New York Knicks; the Minnesota Timberwolves traded a 2025 2nd round draft pick ( Alex Toohey was later selected) to the Charlotte Hornets; the New York Knicks traded Charlie Brown Jr., DaQuan Jeffries, Duane Washington Jr., cash, a 2026 2nd round draft pick ( Oteg"
 wagnefr01,2021-03-25,2020,traded,CHI,ORL,"Traded by the Chicago Bulls (as a future 2021 1st round draft pick) with Wendell Carter Jr., Otto Porter and a 2023 1st round draft pick ( Jett Howard was later selected) to the Orlando Magic for Al-Farouq Aminu and Nikola Vučević. 2021 1st-rd pick (CHI own) was top-4 protected 2023 1st-rd pick is CHI own Orlando received a trade exception."
 wagnefr01,2021-07-29,2021,drafted,,ORL,Drafted by the Orlando Magic in the 1st round (8th pick) of the 2021 NBA Draft.
 wagnefr01,2021-08-03,2021,signed,,ORL,Signed a multi-year contract with the Orlando Magic.
@@ -3831,15 +3826,6 @@ mitchdi01,2020-11-18,2020,traded,MIL,ORL,"Traded by the Milwaukee Bucks (as a fu
 mitchdi01,2025-06-26,2024,traded,ORL,BOS,"Traded by the Orlando Magic (as a future 2026 2nd round draft pick) with Max Shulga, Amari Williams and a 2027 2nd round draft pick to the Boston Celtics for Noah Penda. 2026 2nd-rd pick was most favorable of MIL, ORL, and DET, became MIL 2026 2nd-rd pick 2027 2nd-rd pick is most favorable"
 mitchdi01,2026-06-24,2025,drafted,,BOS,Drafted by the Boston Celtics in the 2nd round (40th pick) of the 2026 NBA Draft.
 mitchdi01,2026-08-05,2026,two_way,,BOS,Signed a two-way contract with the Boston Celtics.
-peterdr01,2023-08-11,2023,signed,,MIA,Signed an Exhibit 10 contract with the Miami Heat.
-peterdr01,2023-10-14,2023,waived,MIA,,Waived by the Miami Heat.
-peterdr01,2023-12-14,2023,two_way,,BOS,Signed a two-way contract with the Boston Celtics.
-peterdr01,2024-07-03,2024,two_way,,BOS,Signed a two-way contract with the Boston Celtics.
-peterdr01,2025-07-16,2025,two_way,,CHO,Signed a two-way contract with the Charlotte Hornets.
-peterdr01,2025-12-24,2025,waived,CHO,,Waived by the Charlotte Hornets.
-peterdr01,2026-09-25,2026,signed,,CHI,Signed an Exhibit 10 contract with the Chicago Bulls.
-peterdr01,2026-10-17,2026,waived,CHI,,Waived by the Chicago Bulls.
-peterdr01,2026-12-13,2026,signed,,CHI,Signed a contract with the Chicago Bulls.
 plumlma01,2013-06-27,2012,drafted,,BRK,Drafted by the Brooklyn Nets in the 1st round (22nd pick) of the 2013 NBA Draft.
 plumlma01,2015-06-25,2014,traded,BRK,POR,Traded by the Brooklyn Nets with Pat Connaughton to the Portland Trail Blazers for Steve Blake and Rondae Hollis-Jefferson.
 plumlma01,2017-02-13,2016,traded,POR,DEN,Traded by the Portland Trail Blazers with cash and a 2018 2nd round draft pick ( Shake Milton was later selected) to the Denver Nuggets for Jusuf Nurkić and a 2017 1st round draft pick ( Harry Giles was later selected). (2017 1st-Rd pick sent to POR is MEM's pick)
@@ -5584,9 +5570,6 @@ evbuoto01,2025-09-16,2025,two_way,,NYK,Signed a two-way contract with the New Yo
 evbuoto01,2026-01-07,2025,waived,NYK,,Waived by the New York Knicks.
 evbuoto01,2026-02-06,2025,two_way,,CHO,Signed a two-way contract with the Charlotte Hornets.
 evbuoto01,2026-07-06,2026,waived,CHO,,Waived by the Charlotte Hornets.
-hepbuch01,2025-07-01,2025,two_way,,TOR,Signed a two-way contract with the Toronto Raptors.
-hepbuch01,2026-06-25,2025,two_way,,TOR,Signed a two-way contract with the Toronto Raptors.
-hepbuch01,2026-10-12,2026,waived,TOR,,Waived by the Toronto Raptors.
 beaslma01,2015-02-19,2014,traded,POR,DEN,"Traded by the Portland Trail Blazers (as a future 2016 1st round draft pick) with Will Barton, Victor Claver and Thomas Robinson to the Denver Nuggets for Arron Afflalo and Alonzo Gee. (DEN 2016 1st round pick received from POR is lottery protected.)"
 beaslma01,2016-06-23,2015,drafted,,DEN,Drafted by the Denver Nuggets in the 1st round (19th pick) of the 2016 NBA Draft.
 beaslma01,2016-07-11,2016,signed,,DEN,Signed a multi-year contract with the Denver Nuggets.
@@ -27603,6 +27586,26 @@ nnajize01,2020-02-05,2019,traded,HOU,DEN,"As part of a 4-team trade, traded by t
 nnajize01,2020-11-18,2020,drafted,,DEN,Drafted by the Denver Nuggets in the 1st round (22nd pick) of the 2020 NBA Draft.
 nnajize01,2020-11-30,2020,signed,,DEN,Signed a multi-year contract with the Denver Nuggets.
 nnajize01,2026-12-17,2026,traded,DEN,LAC,"Traded by the Denver Nuggets with Aaron Gordon to the Los Angeles Clippers for Kris Dunn, Rui Hachimura and Derrick Jones. Denver received multiple trade exceptions"
+hepbuch01,2025-07-01,2025,two_way,,TOR,Signed a two-way contract with the Toronto Raptors.
+hepbuch01,2026-06-25,2025,two_way,,TOR,Signed a two-way contract with the Toronto Raptors.
+hepbuch01,2026-10-12,2026,waived,TOR,,Waived by the Toronto Raptors.
+hepbuch01,2026-12-26,2026,two_way,,UTA,Signed a two-way contract with the Utah Jazz.
+peterdr01,2023-08-11,2023,signed,,MIA,Signed an Exhibit 10 contract with the Miami Heat.
+peterdr01,2023-10-14,2023,waived,MIA,,Waived by the Miami Heat.
+peterdr01,2023-12-14,2023,two_way,,BOS,Signed a two-way contract with the Boston Celtics.
+peterdr01,2024-07-03,2024,two_way,,BOS,Signed a two-way contract with the Boston Celtics.
+peterdr01,2025-07-16,2025,two_way,,CHO,Signed a two-way contract with the Charlotte Hornets.
+peterdr01,2025-12-24,2025,waived,CHO,,Waived by the Charlotte Hornets.
+peterdr01,2026-09-25,2026,signed,,CHI,Signed an Exhibit 10 contract with the Chicago Bulls.
+peterdr01,2026-10-17,2026,waived,CHI,,Waived by the Chicago Bulls.
+peterdr01,2026-12-13,2026,signed,,CHI,Signed a contract with the Chicago Bulls.
+peterdr01,2026-12-26,2026,waived,CHI,,Waived by the Chicago Bulls.
+townska01,2015-06-25,2014,drafted,,MIN,Drafted by the Minnesota Timberwolves in the 1st round (1st pick) of the 2015 NBA Draft.
+townska01,2015-07-07,2015,signed,,MIN,Signed a multi-year contract with the Minnesota Timberwolves.
+townska01,2018-09-22,2018,signed,,MIN,Signed a multi-year contract with the Minnesota Timberwolves.
+townska01,2022-07-07,2022,extension,,MIN,Signed a contract extension with the Minnesota Timberwolves.
+townska01,2024-10-02,2024,traded,MIN,NYK,"As part of a 3-team trade, traded by the Minnesota Timberwolves to the New York Knicks; the Charlotte Hornets traded James Nnaji to the New York Knicks; the Minnesota Timberwolves traded a 2025 2nd round draft pick ( Alex Toohey was later selected) to the Charlotte Hornets; the New York Knicks traded Charlie Brown Jr., DaQuan Jeffries, Duane Washington Jr., cash, a 2026 2nd round draft pick ( Oteg"
+townska01,2026-12-25,2026,extension,,NYK,Signed a contract extension with the New York Knicks.
 trentga02,2018-06-21,2017,drafted,,SAC,Drafted by the Sacramento Kings in the 2nd round (37th pick) of the 2018 NBA Draft.
 trentga02,2018-06-21,2017,traded,SAC,POR,"Traded by the Sacramento Kings to the Portland Trail Blazers for cash, a 2019 2nd round draft pick ( Justin James was later selected) and a 2021 2nd round draft pick ( Sharife Cooper was later selected). (2019 2nd-rd pick is from either MIN or LAL, whichever is more favorable.) 2021 2nd-rd pick is MIA own $1.5MM"
 trentga02,2018-07-06,2018,signed,,POR,Signed a multi-year contract with the Portland Trail Blazers.
@@ -27613,3 +27616,5 @@ trentga02,2021-08-07,2021,signed,,TOR,Signed a multi-year contract with the Toro
 trentga02,2024-07-20,2024,signed,,MIL,Signed a contract with the Milwaukee Bucks.
 trentga02,2025-07-07,2025,signed,,MIL,Signed a multi-year contract with the Milwaukee Bucks.
 trentga02,2026-07-15,2026,signed,,MIL,Signed a multi-year contract with the Milwaukee Bucks.
+trentga02,2026-12-25,2026,waived,MIL,,Waived by the Milwaukee Bucks.
+trentga02,2026-12-25,2026,signed,,POR,Signed a contract with the Portland Trail Blazers.
