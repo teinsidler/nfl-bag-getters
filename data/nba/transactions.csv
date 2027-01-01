@@ -5287,13 +5287,6 @@ labissk01,2025-10-12,2025,waived,WAS,,Waived by the Washington Wizards.
 labissk01,2026-01-27,2025,ten_day,,WAS,Signed a 10-day contract with the Washington Wizards.
 labissk01,2026-10-05,2026,signed,,WAS,Signed an Exhibit 10 contract with the Washington Wizards.
 labissk01,2026-10-11,2026,waived,WAS,,Waived by the Washington Wizards.
-pedulse01,2025-10-07,2025,signed,,POR,Signed an Exhibit 10 contract with the Portland Trail Blazers.
-pedulse01,2025-10-07,2025,waived,POR,,Waived by the Portland Trail Blazers.
-pedulse01,2026-02-19,2025,two_way,,LAC,Signed a two-way contract with the Los Angeles Clippers.
-pedulse01,2026-08-08,2026,waived,LAC,,Waived by the Los Angeles Clippers.
-pedulse01,2026-08-17,2026,two_way,,HOU,Signed a two-way contract with the Houston Rockets.
-pedulse01,2026-10-19,2026,waived,HOU,,Waived by the Houston Rockets.
-pedulse01,2026-10-23,2026,two_way,,SAC,Signed a two-way contract with the Sacramento Kings.
 dickihu01,2025-07-03,2025,two_way,,NOP,Signed a two-way contract with the New Orleans Pelicans.
 dickihu01,2026-07-07,2026,two_way,,NOP,Signed a two-way contract with the New Orleans Pelicans.
 dickihu01,2026-08-18,2026,waived,NOP,,Waived by the New Orleans Pelicans.
@@ -27618,3 +27611,10 @@ trentga02,2025-07-07,2025,signed,,MIL,Signed a multi-year contract with the Milw
 trentga02,2026-07-15,2026,signed,,MIL,Signed a multi-year contract with the Milwaukee Bucks.
 trentga02,2026-12-25,2026,waived,MIL,,Waived by the Milwaukee Bucks.
 trentga02,2026-12-25,2026,signed,,POR,Signed a contract with the Portland Trail Blazers.
+pedulse01,2025-10-07,2025,signed,,POR,Signed an Exhibit 10 contract with the Portland Trail Blazers.
+pedulse01,2025-10-07,2025,waived,POR,,Waived by the Portland Trail Blazers.
+pedulse01,2026-02-19,2025,two_way,,LAC,Signed a two-way contract with the Los Angeles Clippers.
+pedulse01,2026-08-08,2026,waived,LAC,,Waived by the Los Angeles Clippers.
+pedulse01,2026-08-17,2026,two_way,,HOU,Signed a two-way contract with the Houston Rockets.
+pedulse01,2026-10-19,2026,waived,HOU,,Waived by the Houston Rockets.
+pedulse01,2026-10-23,2026,two_way,,SAC,Signed a two-way contract with the Sacramento Kings.
